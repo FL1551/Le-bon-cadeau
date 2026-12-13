@@ -18,6 +18,12 @@ const I={
  flacon:'<rect x="14" y="16" width="20" height="24" rx="6" fill="#fff"/><rect x="19" y="8" width="10" height="9" rx="2" fill="#f2c14e"/>',
  gourde:'<rect x="16" y="12" width="16" height="30" rx="7" fill="#fff"/><rect x="19" y="5" width="10" height="8" rx="2" fill="#f2c14e"/>',
  plaid:'<path d="M8 12h32v20l-6 6H8z" fill="#fff"/><path d="M8 20h32M8 28h32M18 12v26M28 12v26" stroke="#e23b3b" stroke-width="2"/>',
+ plante:'<path d="M14 30h20l-3 12H17z" fill="#c9971c"/><path d="M24 30V16M24 22c-6 0-10-4-10-10 6 0 10 4 10 10zM24 18c0-6 4-10 10-10 0 6-4 10-10 10z" fill="#fff" stroke="#fff" stroke-width="2"/>',
+ patte:'<circle cx="24" cy="31" r="8" fill="#fff"/><circle cx="13" cy="21" r="4" fill="#fff"/><circle cx="35" cy="21" r="4" fill="#fff"/><circle cx="19" cy="13" r="4" fill="#fff"/><circle cx="29" cy="13" r="4" fill="#fff"/>',
+ valise:'<rect x="8" y="16" width="32" height="24" rx="5" fill="#fff"/><path d="M18 16v-5h12v5" fill="none" stroke="#fff" stroke-width="3"/><path d="M8 26h32" stroke="#0f3d2e" stroke-width="2"/>',
+ coeur:'<path d="M24 40S8 30 8 18a8 8 0 0 1 16-2 8 8 0 0 1 16 2c0 12-16 22-16 22z" fill="#fff"/>',
+ crayon:'<path d="M10 38l4-12 18-18 8 8-18 18z" fill="#fff"/><path d="M10 38l4-12 8 8z" fill="#f2c14e"/>',
+ velo:'<circle cx="13" cy="32" r="7" fill="none" stroke="#fff" stroke-width="3"/><circle cx="35" cy="32" r="7" fill="none" stroke="#fff" stroke-width="3"/><path d="M13 32l8-14h10l4 14M21 18l-3-6h-4" fill="none" stroke="#fff" stroke-width="3"/>',
  drone:'<rect x="18" y="20" width="12" height="8" rx="3" fill="#fff"/><path d="M18 22L9 14M30 22l9-8M18 26l-9 8M30 26l9 8" stroke="#fff" stroke-width="3"/><circle cx="9" cy="14" r="4" fill="#fff"/><circle cx="39" cy="14" r="4" fill="#fff"/><circle cx="9" cy="34" r="4" fill="#fff"/><circle cx="39" cy="34" r="4" fill="#fff"/>'
 };
 
@@ -37,12 +43,12 @@ const amz=q=>'https://www.amazon.fr/s?k='+encodeURIComponent(q)+(AFF.amazonTag?'
 const fnac=q=>'https://www.fnac.com/SearchResult/ResultList.aspx?Search='+encodeURIComponent(q);
 const darty=q=>'https://www.darty.com/nav/recherche?text='+encodeURIComponent(q);
 const L=(u,t,c)=>'<a class="btn'+(c?' '+c:'')+'" href="'+esc(u)+'" target="_blank" rel="sponsored nofollow noopener">'+t+'</a>';
-const card=x=>'<article class="card"><div class="ic"><svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true">'+(I[x.ic]||I.maison)+'</svg></div><h3>'+esc(x.n)+'</h3><div class="price">'+esc(x.p)+'</div><p>'+esc(x.w)+'</p><div class="shops">'+L(amz(x.q),'Voir sur Amazon')+L(fnac(x.q),'Fnac','o')+(/\b(tech|maison)\b/.test(x.t)?L(darty(x.q),'Darty','o'):'')+'</div></article>';
+const card=x=>'<article class="card"><div class="ic"><svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true">'+(I[x.ic]||I.maison)+'</svg></div>'+(x.b?'<span class="badge">'+esc(x.b)+'</span>':'')+'<h3>'+esc(x.n)+'</h3><div class="price">'+esc(x.p)+'</div><p>'+esc(x.w)+'</p><div class="shops">'+L(amz(x.q),'Voir sur Amazon')+L(fnac(x.q),'Fnac','o')+(/\b(tech|maison)\b/.test(x.t)?L(darty(x.q),'Darty','o'):'')+'</div></article>';
 
 const $=id=>document.getElementById(id);
 $('btiles').innerHTML=[['budget-20','20 €'],['budget-30','30 €'],['budget-50','50 €'],['budget-100','100 €'],['budget-200','200 €']].map(([h,v])=>'<a class="tile" href="#'+h+'">Moins de<span>'+v+'</span></a>').join('');
-$('utiles').innerHTML=[['tech','High-tech'],['maison','Maison et cuisine'],['beaute','Beauté et bien-être'],['sport','Sport et plein air'],['jeux','Jeux et loisirs']].map(([h,v])=>'<a class="tile" href="#'+h+'">'+v+'</a>').join('');
-$('ptiles').innerHTML=[['homme','Homme'],['femme','Femme'],['ado','Ado'],['gamer','Gamer'],['grands-parents','Grands-parents'],['teletravail','Télétravail'],['saint-valentin','Saint-Valentin'],['derniere-minute','Dernière minute']].map(([h,v])=>'<a class="tile" href="#'+h+'">'+v+'</a>').join('');
+$('utiles').innerHTML=[['tech','High-tech'],['maison','Maison et cuisine'],['beaute','Beauté et bien-être'],['sport','Sport et plein air'],['jeux','Jeux et loisirs'],['gourmand','Gourmand'],['voyage','Voyage'],['nature','Nature et jardin'],['animaux','Animaux'],['ecolo','Écolo'],['personnalise','Personnalisé'],['original','Original']].map(([h,v])=>'<a class="tile" href="#'+h+'">'+v+'</a>').join('');
+$('ptiles').innerHTML=[['homme','Homme'],['femme','Femme'],['ado','Ado'],['gamer','Gamer'],['enfant','Enfant'],['grands-parents','Grands-parents'],['teletravail','Télétravail'],['secret-santa','Secret Santa'],['saint-valentin','Saint-Valentin'],['derniere-minute','Dernière minute']].map(([h,v])=>'<a class="tile" href="#'+h+'">'+v+'</a>').join('');
 
 let CUR=PG.accueil,B='';
 const BUD=[['','Tous les prix'],['b20','− 20 €'],['b30','− 30 €'],['b50','− 50 €'],['b100','− 100 €'],['b200','− 200 €']];
@@ -51,6 +57,7 @@ function draw(){
  const q=norm($('q').value.trim());
  const r=P.filter(x=>{const t=x.t.split(' ');return t.includes(CUR.f)&&(!B||t.includes(B))&&(!q||norm(x.n+' '+x.w).includes(q))});
  $('grid').innerHTML=r.length?r.map(card).join(''):'<p class="empty">Aucune idée ne correspond. Essayez un autre mot ou un autre budget.</p>';
+ $('tips').innerHTML=CUR.c&&CUR.c.length?'<h3>Nos conseils pour bien choisir</h3><ul>'+CUR.c.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul>':'';$('tips').hidden=!(CUR.c&&CUR.c.length);
  $('count').textContent=r.length+(r.length>1?' idées':' idée');
  $('chips').innerHTML=BUD.map(([k,v])=>'<button type="button" data-b="'+k+'" aria-pressed="'+(k===B)+'">'+v+'</button>').join('');
 }
@@ -86,8 +93,8 @@ addEventListener('keydown',e=>{if(e.key==='Escape'&&document.body.classList.cont
  try{
   const get=async f=>{const r=await fetch(f,{cache:"no-cache"});if(!r.ok)throw new Error(f);return r.json()};
   const d=window.DATA||{produits:await get("data/produits.json"),pages:await get("data/pages.json")};
-  P=d.produits.map(x=>({n:x.nom,ic:x.icone,p:x.prix,q:x.recherche,w:x.pourquoi,t:x.tags.join(" ")}));
-  for(const [k,v] of Object.entries(d.pages))PG[k]={h:v.titre,i:v.intro,f:v.filtre,l:v.sousTitre};
+  P=d.produits.map(x=>({n:x.nom,ic:x.icone,p:x.prix,q:x.recherche,w:x.pourquoi,t:x.tags.join(" "),b:x.badge||''})).sort((a,b)=>(b.b?1:0)-(a.b?1:0));
+  for(const [k,v] of Object.entries(d.pages))PG[k]={h:v.titre,i:v.intro,f:v.filtre,l:v.sousTitre,c:v.conseils||[]};
   CUR=PG.accueil;addEventListener("hashchange",route);route();
  }catch(e){$("grid").innerHTML="<p class=\"empty\">Les idées n'ont pas pu se charger. Rechargez la page.</p>";}
 })();

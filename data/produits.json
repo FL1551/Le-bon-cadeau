@@ -43,7 +43,9 @@
    "femme",
    "derniere",
    "noel",
-   "tech"
+   "tech",
+   "voyage",
+   "secretsanta"
   ]
  },
  {
@@ -60,7 +62,8 @@
    "derniere",
    "noel",
    "tech"
-  ]
+  ],
+  "badge": "Coup de cœur"
  },
  {
   "nom": "Ruban LED gaming",
@@ -105,7 +108,8 @@
    "ado",
    "noel",
    "tech"
-  ]
+  ],
+  "badge": "Coup de cœur"
  },
  {
   "nom": "Chargeur sans fil 3 en 1",
@@ -207,7 +211,8 @@
    "noel",
    "tech",
    "valentin"
-  ]
+  ],
+  "badge": "Coup de cœur"
  },
  {
   "nom": "Imprimante photo portable",
@@ -222,7 +227,8 @@
    "noel",
    "tech",
    "grandsparents",
-   "valentin"
+   "valentin",
+   "perso"
   ]
  },
  {
@@ -236,7 +242,8 @@
    "ado",
    "homme",
    "noel",
-   "tech"
+   "tech",
+   "original"
   ]
  },
  {
@@ -251,7 +258,8 @@
    "homme",
    "noel",
    "tech",
-   "grandsparents"
+   "grandsparents",
+   "voyage"
   ]
  },
  {
@@ -267,7 +275,8 @@
    "teletravail",
    "noel",
    "tech",
-   "valentin"
+   "valentin",
+   "voyage"
   ]
  },
  {
@@ -313,7 +322,8 @@
    "maison",
    "derniere",
    "noel",
-   "valentin"
+   "valentin",
+   "secretsanta"
   ]
  },
  {
@@ -330,7 +340,8 @@
    "noel",
    "grandsparents",
    "valentin"
-  ]
+  ],
+  "badge": "Coup de cœur"
  },
  {
   "nom": "Coffret de thés ou de cafés",
@@ -346,7 +357,9 @@
    "derniere",
    "noel",
    "maison",
-   "grandsparents"
+   "grandsparents",
+   "gourmand",
+   "secretsanta"
   ]
  },
  {
@@ -362,7 +375,8 @@
    "beaute",
    "noel",
    "derniere"
-  ]
+  ],
+  "badge": "Coup de cœur"
  },
  {
   "nom": "Coffret rasage et soin de la barbe",
@@ -421,7 +435,10 @@
    "sport",
    "ado",
    "homme",
-   "femme"
+   "femme",
+   "ecolo",
+   "secretsanta",
+   "voyage"
   ]
  },
  {
@@ -434,7 +451,8 @@
    "b30",
    "b50",
    "femme",
-   "sport"
+   "sport",
+   "beaute"
   ]
  },
  {
@@ -447,7 +465,9 @@
    "b50",
    "b100",
    "homme",
-   "sport"
+   "sport",
+   "nature",
+   "voyage"
   ]
  },
  {
@@ -463,7 +483,8 @@
    "jeux",
    "derniere",
    "noel"
-  ]
+  ],
+  "badge": "Coup de cœur"
  },
  {
   "nom": "Puzzle de 1 000 pièces",
@@ -476,7 +497,8 @@
    "b30",
    "femme",
    "jeux",
-   "grandsparents"
+   "grandsparents",
+   "secretsanta"
   ]
  },
  {
@@ -519,7 +541,8 @@
    "b100",
    "maison",
    "homme",
-   "noel"
+   "noel",
+   "gourmand"
   ]
  },
  {
@@ -532,7 +555,8 @@
    "b50",
    "b100",
    "homme",
-   "maison"
+   "maison",
+   "gourmand"
   ]
  },
  {
@@ -548,7 +572,8 @@
    "valentin",
    "tech",
    "noel"
-  ]
+  ],
+  "badge": "Coup de cœur"
  },
  {
   "nom": "Plaid chauffant",
@@ -601,7 +626,9 @@
    "b50",
    "valentin",
    "ado",
-   "tech"
+   "tech",
+   "enfant",
+   "original"
   ]
  },
  {
@@ -629,7 +656,9 @@
    "b50",
    "valentin",
    "derniere",
-   "grandsparents"
+   "grandsparents",
+   "gourmand",
+   "secretsanta"
   ]
  },
  {
@@ -642,7 +671,8 @@
    "b20",
    "b30",
    "valentin",
-   "jeux"
+   "jeux",
+   "original"
   ]
  },
  {
@@ -654,7 +684,8 @@
   "tags": [
    "b20",
    "b30",
-   "valentin"
+   "valentin",
+   "perso"
   ]
  },
  {
@@ -667,6 +698,937 @@
    "b50",
    "b100",
    "grandsparents",
+   "tech",
+   "maison"
+  ]
+ },
+ {
+  "nom": "Jeu de construction magnétique",
+  "icone": "de",
+  "prix": "≈ 25 à 50 €",
+  "recherche": "jeu construction magnétique enfant",
+  "pourquoi": "Des pièces aimantées qui s'assemblent en un geste : idéal dès 3 ans pour développer l'imagination. Vérifiez l'âge conseillé sur la boîte.",
+  "tags": [
+   "b30",
+   "b50",
+   "enfant",
+   "jeux",
+   "noel"
+  ],
+  "badge": "Coup de cœur"
+ },
+ {
+  "nom": "Kit d'expériences scientifiques",
+  "icone": "de",
+  "prix": "≈ 20 à 35 €",
+  "recherche": "kit expériences scientifiques enfant",
+  "pourquoi": "Volcans, cristaux, slime : la science en s'amusant. Choisissez un kit adapté à l'âge et prévoyez un adulte pour superviser.",
+  "tags": [
+   "b30",
+   "b50",
+   "enfant",
+   "jeux",
+   "original"
+  ]
+ },
+ {
+  "nom": "Appareil photo pour enfant",
+  "icone": "photo",
+  "prix": "≈ 30 à 50 €",
+  "recherche": "appareil photo enfant",
+  "pourquoi": "Robuste et simple à utiliser, pour que les enfants fassent leurs propres photos sans abîmer le téléphone des parents.",
+  "tags": [
+   "b50",
+   "enfant",
+   "tech",
+   "noel"
+  ]
+ },
+ {
+  "nom": "Draisienne",
+  "icone": "velo",
+  "prix": "≈ 40 à 80 €",
+  "recherche": "draisienne enfant",
+  "pourquoi": "Le meilleur moyen d'apprendre l'équilibre avant le vélo, dès 2 ans. Choisissez une selle réglable en hauteur.",
+  "tags": [
+   "b50",
+   "b100",
+   "enfant",
+   "sport",
+   "noel"
+  ]
+ },
+ {
+  "nom": "Veilleuse projecteur",
+  "icone": "lampe",
+  "prix": "≈ 15 à 30 €",
+  "recherche": "veilleuse enfant projecteur",
+  "pourquoi": "Des étoiles ou des animaux projetés au plafond pour rassurer au coucher. Préférez un modèle avec minuterie.",
+  "tags": [
+   "b20",
+   "b30",
+   "enfant"
+  ]
+ },
+ {
+  "nom": "Jeu de société coopératif pour enfant",
+  "icone": "de",
+  "prix": "≈ 15 à 30 €",
+  "recherche": "jeu coopératif enfant",
+  "pourquoi": "Tout le monde joue ensemble contre le jeu : pas de perdant ni de larmes. Parfait pour jouer en famille.",
+  "tags": [
+   "b20",
+   "b30",
+   "enfant",
+   "jeux",
+   "derniere"
+  ]
+ },
+ {
+  "nom": "Kit de loisirs créatifs",
+  "icone": "crayon",
+  "prix": "≈ 15 à 30 €",
+  "recherche": "kit loisirs créatifs enfant",
+  "pourquoi": "Perles, scoubidous, peinture ou pâte à modeler : des heures d'activité au calme pendant les vacances.",
+  "tags": [
+   "b20",
+   "b30",
+   "enfant",
+   "jeux"
+  ]
+ },
+ {
+  "nom": "Talkies-walkies pour enfant",
+  "icone": "son",
+  "prix": "≈ 20 à 35 €",
+  "recherche": "talkie walkie enfant",
+  "pourquoi": "Pour jouer aux espions dans le jardin ou entre deux chambres. Vérifiez la portée et l'autonomie des piles.",
+  "tags": [
+   "b30",
+   "b50",
+   "enfant",
+   "tech",
+   "original"
+  ]
+ },
+ {
+  "nom": "Livre personnalisé au prénom de l'enfant",
+  "icone": "livre",
+  "prix": "≈ 20 à 35 €",
+  "recherche": "livre personnalisé enfant prénom",
+  "pourquoi": "Une histoire dont l'enfant est le héros, avec son prénom. Commandez tôt : la fabrication prend quelques jours.",
+  "tags": [
+   "b30",
+   "b50",
+   "perso",
+   "enfant"
+  ],
+  "badge": "Coup de cœur"
+ },
+ {
+  "nom": "Mug isotherme",
+  "icone": "tasse",
+  "prix": "≈ 12 à 20 €",
+  "recherche": "mug isotherme",
+  "pourquoi": "Le café reste chaud pendant le trajet ou la réunion. Un petit cadeau utile qui plaît à presque tout le monde.",
+  "tags": [
+   "b20",
+   "secretsanta",
+   "derniere",
+   "homme",
+   "femme"
+  ]
+ },
+ {
+  "nom": "Jeu de cartes pour l'apéro",
+  "icone": "de",
+  "prix": "≈ 10 à 20 €",
+  "recherche": "jeu de cartes apéro",
+  "pourquoi": "Des parties courtes et des fous rires entre amis ou collègues. Facile à glisser dans un sac.",
+  "tags": [
+   "b20",
+   "secretsanta",
+   "jeux",
+   "original",
+   "derniere"
+  ]
+ },
+ {
+  "nom": "Carnet de notes élégant",
+  "icone": "livre",
+  "prix": "≈ 10 à 20 €",
+  "recherche": "carnet notes couverture rigide",
+  "pourquoi": "Une belle couverture rigide et un papier épais pour les listes, les idées et les réunions.",
+  "tags": [
+   "b20",
+   "secretsanta",
+   "teletravail"
+  ]
+ },
+ {
+  "nom": "Plante grasse en pot",
+  "icone": "plante",
+  "prix": "≈ 10 à 20 €",
+  "recherche": "plante succulente pot",
+  "pourquoi": "Jolie sur un bureau et presque impossible à faire mourir : un arrosage toutes les deux ou trois semaines suffit.",
+  "tags": [
+   "b20",
+   "secretsanta",
+   "nature",
+   "ecolo"
+  ]
+ },
+ {
+  "nom": "Chaussettes fantaisie",
+  "icone": "plaid",
+  "prix": "≈ 8 à 15 €",
+  "recherche": "chaussettes fantaisie originales",
+  "pourquoi": "Le petit cadeau rigolo et sans risque pour un Secret Santa. Choisissez des motifs en lien avec ses passions.",
+  "tags": [
+   "b20",
+   "secretsanta",
+   "original",
+   "derniere"
+  ]
+ },
+ {
+  "nom": "Mini lampe de bureau LED",
+  "icone": "lampe",
+  "prix": "≈ 15 à 20 €",
+  "recherche": "mini lampe bureau led usb",
+  "pourquoi": "Elle se branche sur l'ordinateur et éclaire juste ce qu'il faut. Pratique au bureau comme à la maison.",
+  "tags": [
+   "b20",
+   "secretsanta",
+   "teletravail",
+   "tech"
+  ]
+ },
+ {
+  "nom": "Porte-clés multifonction",
+  "icone": "batt",
+  "prix": "≈ 10 à 20 €",
+  "recherche": "porte clé multifonction",
+  "pourquoi": "Tournevis, décapsuleur et petit outil toujours dans la poche. Le cadeau malin pour les bricoleurs.",
+  "tags": [
+   "b20",
+   "secretsanta",
+   "homme"
+  ]
+ },
+ {
+  "nom": "Pèse-bagage numérique",
+  "icone": "valise",
+  "prix": "≈ 8 à 15 €",
+  "recherche": "pèse bagage numérique",
+  "pourquoi": "Pour éviter les mauvaises surprises au comptoir de l'aéroport. Petit, léger et très utile.",
+  "tags": [
+   "b20",
+   "voyage",
+   "secretsanta"
+  ]
+ },
+ {
+  "nom": "Kit pour brasser sa propre bière",
+  "icone": "tasse",
+  "prix": "≈ 35 à 60 €",
+  "recherche": "kit brassage bière maison",
+  "pourquoi": "Une activité originale pour les curieux : la bière est prête à déguster en quelques semaines. Pour les adultes uniquement.",
+  "tags": [
+   "b50",
+   "b100",
+   "homme",
+   "original",
+   "gourmand"
+  ],
+  "badge": "Coup de cœur"
+ },
+ {
+  "nom": "Escape game en boîte",
+  "icone": "de",
+  "prix": "≈ 20 à 35 €",
+  "recherche": "escape game boîte jeu",
+  "pourquoi": "Des énigmes à résoudre en équipe en une heure environ, autour de la table du salon.",
+  "tags": [
+   "b30",
+   "b50",
+   "jeux",
+   "original",
+   "noel"
+  ]
+ },
+ {
+  "nom": "Enquête policière à résoudre",
+  "icone": "livre",
+  "prix": "≈ 25 à 40 €",
+  "recherche": "jeu enquête policière boîte",
+  "pourquoi": "Indices, témoignages et pièces à conviction : jouez au détective à la maison, seul ou à plusieurs.",
+  "tags": [
+   "b30",
+   "b50",
+   "jeux",
+   "original"
+  ]
+ },
+ {
+  "nom": "Kit pour faire pousser ses champignons",
+  "icone": "plante",
+  "prix": "≈ 20 à 30 €",
+  "recherche": "kit culture champignons",
+  "pourquoi": "Une récolte en quelques jours dans sa cuisine. Surprenant, éducatif et délicieux.",
+  "tags": [
+   "b30",
+   "original",
+   "nature",
+   "ecolo",
+   "gourmand"
+  ]
+ },
+ {
+  "nom": "Carte du monde à gratter",
+  "icone": "valise",
+  "prix": "≈ 15 à 30 €",
+  "recherche": "carte monde à gratter",
+  "pourquoi": "On gratte chaque pays visité pour révéler ses couleurs. Une jolie déco pour les amoureux du voyage.",
+  "tags": [
+   "b20",
+   "b30",
+   "voyage",
+   "original"
+  ],
+  "badge": "Coup de cœur"
+ },
+ {
+  "nom": "Globe terrestre lumineux",
+  "icone": "lampe",
+  "prix": "≈ 30 à 60 €",
+  "recherche": "globe terrestre lumineux",
+  "pourquoi": "Une lampe d'ambiance et un outil pour apprendre la géographie, pour les petits comme pour les grands.",
+  "tags": [
+   "b50",
+   "b100",
+   "voyage",
+   "enfant",
+   "original"
+  ]
+ },
+ {
+  "nom": "Coffret d'épices du monde",
+  "icone": "tasse",
+  "prix": "≈ 20 à 40 €",
+  "recherche": "coffret épices du monde",
+  "pourquoi": "Un tour du monde des saveurs pour les cuisiniers curieux. Choisissez un coffret avec des idées de recettes.",
+  "tags": [
+   "b30",
+   "b50",
+   "gourmand",
+   "maison"
+  ]
+ },
+ {
+  "nom": "Machine à pop-corn",
+  "icone": "maison",
+  "prix": "≈ 25 à 45 €",
+  "recherche": "machine pop corn",
+  "pourquoi": "Pour des soirées film comme au cinéma. Les modèles à air chaud fonctionnent sans huile.",
+  "tags": [
+   "b30",
+   "b50",
+   "gourmand",
+   "maison",
+   "original"
+  ]
+ },
+ {
+  "nom": "Coffret de miels à déguster",
+  "icone": "tasse",
+  "prix": "≈ 20 à 35 €",
+  "recherche": "coffret miel dégustation",
+  "pourquoi": "Plusieurs miels de fleurs différentes à comparer. Un cadeau simple et raffiné.",
+  "tags": [
+   "b30",
+   "b50",
+   "gourmand",
+   "grandsparents"
+  ]
+ },
+ {
+  "nom": "Kit à cocktails",
+  "icone": "tasse",
+  "prix": "≈ 25 à 50 €",
+  "recherche": "kit cocktail shaker",
+  "pourquoi": "Shaker, doseur et cuillère pour préparer des cocktails comme un pro, avec ou sans alcool.",
+  "tags": [
+   "b30",
+   "b50",
+   "gourmand",
+   "homme"
+  ]
+ },
+ {
+  "nom": "Gaufrier",
+  "icone": "maison",
+  "prix": "≈ 30 à 60 €",
+  "recherche": "gaufrier électrique",
+  "pourquoi": "Des gaufres maison pour le goûter en quelques minutes. Préférez des plaques amovibles, plus faciles à nettoyer.",
+  "tags": [
+   "b50",
+   "b100",
+   "gourmand",
+   "maison",
+   "noel"
+  ]
+ },
+ {
+  "nom": "Livre de cuisine du monde",
+  "icone": "livre",
+  "prix": "≈ 15 à 30 €",
+  "recherche": "livre cuisine du monde",
+  "pourquoi": "Des recettes faciles venues des quatre coins du monde pour sortir de la routine.",
+  "tags": [
+   "b20",
+   "b30",
+   "gourmand",
+   "maison"
+  ]
+ },
+ {
+  "nom": "Moulins à sel et poivre électriques",
+  "icone": "maison",
+  "prix": "≈ 20 à 40 €",
+  "recherche": "moulin sel poivre électrique",
+  "pourquoi": "Un geste d'une seule main et une petite lumière pour bien doser. Un bel objet sur la table.",
+  "tags": [
+   "b30",
+   "b50",
+   "gourmand",
+   "homme",
+   "maison"
+  ]
+ },
+ {
+  "nom": "Oreiller de voyage à mémoire de forme",
+  "icone": "plaid",
+  "prix": "≈ 15 à 30 €",
+  "recherche": "oreiller voyage mémoire de forme",
+  "pourquoi": "Pour dormir enfin confortablement en avion, en train ou en voiture.",
+  "tags": [
+   "b20",
+   "b30",
+   "voyage"
+  ]
+ },
+ {
+  "nom": "Organisateurs de valise",
+  "icone": "valise",
+  "prix": "≈ 15 à 25 €",
+  "recherche": "organisateur valise cubes",
+  "pourquoi": "Des pochettes pour ranger sa valise par catégorie et tout retrouver en un instant.",
+  "tags": [
+   "b20",
+   "b30",
+   "voyage",
+   "femme"
+  ]
+ },
+ {
+  "nom": "Adaptateur de voyage universel",
+  "icone": "batt",
+  "prix": "≈ 15 à 30 €",
+  "recherche": "adaptateur prise universel voyage",
+  "pourquoi": "Une seule prise pour brancher ses appareils dans la plupart des pays, avec des ports USB en plus.",
+  "tags": [
+   "b20",
+   "b30",
+   "voyage",
+   "tech",
+   "derniere"
+  ]
+ },
+ {
+  "nom": "Sac à dos cabine",
+  "icone": "valise",
+  "prix": "≈ 30 à 60 €",
+  "recherche": "sac à dos cabine avion",
+  "pourquoi": "Aux dimensions des bagages cabine, pour voyager léger. Vérifiez les tailles acceptées par les compagnies.",
+  "tags": [
+   "b50",
+   "b100",
+   "voyage",
+   "homme",
+   "femme"
+  ]
+ },
+ {
+  "nom": "Kit de potager d'intérieur",
+  "icone": "plante",
+  "prix": "≈ 20 à 40 €",
+  "recherche": "kit potager intérieur herbes aromatiques",
+  "pourquoi": "Basilic, persil et ciboulette sur le rebord de la fenêtre, toute l'année.",
+  "tags": [
+   "b30",
+   "b50",
+   "nature",
+   "ecolo",
+   "maison"
+  ],
+  "badge": "Coup de cœur"
+ },
+ {
+  "nom": "Hôtel à insectes",
+  "icone": "plante",
+  "prix": "≈ 20 à 35 €",
+  "recherche": "hôtel à insectes",
+  "pourquoi": "Un abri pour les abeilles et les coccinelles du jardin. Un cadeau utile et pédagogique pour toute la famille.",
+  "tags": [
+   "b30",
+   "b50",
+   "nature",
+   "ecolo",
+   "enfant"
+  ]
+ },
+ {
+  "nom": "Mangeoire à oiseaux",
+  "icone": "plante",
+  "prix": "≈ 15 à 30 €",
+  "recherche": "mangeoire oiseaux",
+  "pourquoi": "Pour observer les mésanges et les rouges-gorges depuis la fenêtre en hiver.",
+  "tags": [
+   "b20",
+   "b30",
+   "nature",
+   "grandsparents"
+  ]
+ },
+ {
+  "nom": "Kit de graines de fleurs",
+  "icone": "plante",
+  "prix": "≈ 10 à 20 €",
+  "recherche": "kit graines fleurs",
+  "pourquoi": "Des fleurs faciles à semer au printemps, pour un balcon ou un jardin plein de couleurs.",
+  "tags": [
+   "b20",
+   "nature",
+   "ecolo",
+   "secretsanta"
+  ]
+ },
+ {
+  "nom": "Jumelles compactes",
+  "icone": "cam",
+  "prix": "≈ 30 à 70 €",
+  "recherche": "jumelles compactes",
+  "pourquoi": "Pour la randonnée, l'observation des oiseaux ou les concerts. Un grossissement de 8 ou 10 fois est idéal.",
+  "tags": [
+   "b50",
+   "b100",
+   "nature",
+   "sport",
+   "grandsparents"
+  ]
+ },
+ {
+  "nom": "Lampe frontale rechargeable",
+  "icone": "lampe",
+  "prix": "≈ 20 à 40 €",
+  "recherche": "lampe frontale rechargeable",
+  "pourquoi": "Les mains libres pour la randonnée, le camping ou la course à pied le soir.",
+  "tags": [
+   "b30",
+   "b50",
+   "sport",
+   "nature",
+   "voyage"
+  ]
+ },
+ {
+  "nom": "Jouet interactif pour chat",
+  "icone": "patte",
+  "prix": "≈ 15 à 30 €",
+  "recherche": "jouet interactif chat",
+  "pourquoi": "Des plumes ou une balle qui bougent seules pour occuper le chat pendant votre absence.",
+  "tags": [
+   "b20",
+   "b30",
+   "animaux"
+  ]
+ },
+ {
+  "nom": "Panier douillet lavable",
+  "icone": "patte",
+  "prix": "≈ 25 à 50 €",
+  "recherche": "panier chien chat lavable",
+  "pourquoi": "Un coin bien à lui, moelleux et lavable en machine. Mesurez l'animal couché pour choisir la taille.",
+  "tags": [
+   "b30",
+   "b50",
+   "animaux"
+  ],
+  "badge": "Coup de cœur"
+ },
+ {
+  "nom": "Fontaine à eau pour chat",
+  "icone": "patte",
+  "prix": "≈ 20 à 35 €",
+  "recherche": "fontaine eau chat",
+  "pourquoi": "L'eau qui coule encourage les chats à boire davantage. Choisissez un modèle silencieux avec filtre.",
+  "tags": [
+   "b30",
+   "b50",
+   "animaux",
+   "tech"
+  ]
+ },
+ {
+  "nom": "Jouet à mâcher résistant pour chien",
+  "icone": "patte",
+  "prix": "≈ 10 à 20 €",
+  "recherche": "jouet chien résistant",
+  "pourquoi": "Pour les chiens qui détruisent tout. Choisissez la taille selon le gabarit de l'animal.",
+  "tags": [
+   "b20",
+   "animaux"
+  ]
+ },
+ {
+  "nom": "Brosse de toilettage",
+  "icone": "patte",
+  "prix": "≈ 10 à 25 €",
+  "recherche": "brosse toilettage chien chat",
+  "pourquoi": "Moins de poils sur le canapé et un moment de complicité avec l'animal.",
+  "tags": [
+   "b20",
+   "b30",
+   "animaux"
+  ]
+ },
+ {
+  "nom": "Coffret de cosmétiques solides",
+  "icone": "flacon",
+  "prix": "≈ 15 à 30 €",
+  "recherche": "coffret cosmétiques solides",
+  "pourquoi": "Shampoing et savon solides : moins d'emballages et ils durent longtemps.",
+  "tags": [
+   "b20",
+   "b30",
+   "ecolo",
+   "beaute",
+   "femme"
+  ]
+ },
+ {
+  "nom": "Emballages alimentaires à la cire d'abeille",
+  "icone": "maison",
+  "prix": "≈ 12 à 20 €",
+  "recherche": "emballage cire abeille",
+  "pourquoi": "Pour remplacer le film plastique dans la cuisine. Lavables et réutilisables.",
+  "tags": [
+   "b20",
+   "ecolo",
+   "maison",
+   "secretsanta"
+  ]
+ },
+ {
+  "nom": "Batterie externe solaire",
+  "icone": "batt",
+  "prix": "≈ 25 à 50 €",
+  "recherche": "batterie externe solaire",
+  "pourquoi": "Elle se recharge au soleil, pratique en randonnée et en voyage. La recharge solaire reste lente : c'est un appoint.",
+  "tags": [
+   "b30",
+   "b50",
+   "ecolo",
+   "tech",
+   "voyage"
+  ]
+ },
+ {
+  "nom": "Mug personnalisé avec photo",
+  "icone": "tasse",
+  "prix": "≈ 12 à 20 €",
+  "recherche": "mug personnalisé photo",
+  "pourquoi": "Une photo de famille ou un message sur le mug du matin. Comptez quelques jours de fabrication.",
+  "tags": [
+   "b20",
+   "perso",
+   "secretsanta",
+   "grandsparents"
+  ]
+ },
+ {
+  "nom": "Coussin photo personnalisé",
+  "icone": "plaid",
+  "prix": "≈ 15 à 30 €",
+  "recherche": "coussin personnalisé photo",
+  "pourquoi": "Un souvenir à câliner sur le canapé, très apprécié des grands-parents.",
+  "tags": [
+   "b20",
+   "b30",
+   "perso",
+   "grandsparents",
+   "valentin"
+  ]
+ },
+ {
+  "nom": "Collier avec prénom",
+  "icone": "coeur",
+  "prix": "≈ 20 à 45 €",
+  "recherche": "collier prénom personnalisé",
+  "pourquoi": "Un bijou unique avec un prénom ou une date gravés. Vérifiez la matière et les délais de fabrication.",
+  "tags": [
+   "b30",
+   "b50",
+   "perso",
+   "femme",
+   "valentin"
+  ],
+  "badge": "Coup de cœur"
+ },
+ {
+  "nom": "Planche à découper gravée",
+  "icone": "maison",
+  "prix": "≈ 20 à 40 €",
+  "recherche": "planche à découper gravée personnalisée",
+  "pourquoi": "Le nom de la famille gravé dans le bois, pour la cuisine ou pour servir l'apéro.",
+  "tags": [
+   "b30",
+   "b50",
+   "perso",
+   "gourmand",
+   "maison"
+  ]
+ },
+ {
+  "nom": "Puzzle photo personnalisé",
+  "icone": "de",
+  "prix": "≈ 20 à 40 €",
+  "recherche": "puzzle photo personnalisé",
+  "pourquoi": "Votre photo transformée en puzzle : un cadeau souvenir et une activité en même temps.",
+  "tags": [
+   "b30",
+   "b50",
+   "perso",
+   "jeux",
+   "grandsparents"
+  ]
+ },
+ {
+  "nom": "Masque de nuit en soie",
+  "icone": "plaid",
+  "prix": "≈ 10 à 20 €",
+  "recherche": "masque de nuit soie",
+  "pourquoi": "Pour mieux dormir en voyage ou faire la grasse matinée. La soie est douce pour la peau.",
+  "tags": [
+   "b20",
+   "beaute",
+   "femme",
+   "voyage"
+  ]
+ },
+ {
+  "nom": "Coffret manucure",
+  "icone": "flacon",
+  "prix": "≈ 15 à 30 €",
+  "recherche": "coffret manucure",
+  "pourquoi": "Tous les outils dans une trousse compacte, pour lui comme pour elle.",
+  "tags": [
+   "b20",
+   "b30",
+   "beaute",
+   "femme",
+   "homme"
+  ]
+ },
+ {
+  "nom": "Peignoir tout doux",
+  "icone": "plaid",
+  "prix": "≈ 30 à 60 €",
+  "recherche": "peignoir polaire doux",
+  "pourquoi": "Le confort absolu au sortir de la douche ou pour les dimanches cocooning.",
+  "tags": [
+   "b50",
+   "b100",
+   "beaute",
+   "femme",
+   "homme",
+   "maison"
+  ]
+ },
+ {
+  "nom": "Bandes élastiques de musculation",
+  "icone": "gourde",
+  "prix": "≈ 15 à 25 €",
+  "recherche": "bandes élastiques musculation",
+  "pourquoi": "Pour faire du renforcement musculaire à la maison ou en voyage, avec plusieurs niveaux de résistance.",
+  "tags": [
+   "b20",
+   "b30",
+   "sport"
+  ]
+ },
+ {
+  "nom": "Rouleau de massage",
+  "icone": "gourde",
+  "prix": "≈ 15 à 30 €",
+  "recherche": "rouleau de massage mousse",
+  "pourquoi": "Pour détendre les muscles après le sport. Simple, efficace et peu encombrant.",
+  "tags": [
+   "b20",
+   "b30",
+   "sport",
+   "beaute"
+  ]
+ },
+ {
+  "nom": "Clavier mécanique gaming",
+  "icone": "jeu",
+  "prix": "≈ 40 à 90 €",
+  "recherche": "clavier mécanique gaming",
+  "pourquoi": "Des touches précises et agréables, rétroéclairées. Choisissez la disposition AZERTY pour un clavier français.",
+  "tags": [
+   "b50",
+   "b100",
+   "gamer",
+   "ado",
+   "tech"
+  ]
+ },
+ {
+  "nom": "Tapis de souris XXL",
+  "icone": "jeu",
+  "prix": "≈ 12 à 25 €",
+  "recherche": "tapis de souris xxl",
+  "pourquoi": "Il couvre tout le bureau, pour le clavier et la souris. Confortable pour jouer comme pour travailler.",
+  "tags": [
+   "b20",
+   "b30",
+   "gamer",
+   "teletravail",
+   "tech",
+   "secretsanta"
+  ]
+ },
+ {
+  "nom": "Souris gaming sans fil",
+  "icone": "jeu",
+  "prix": "≈ 30 à 60 €",
+  "recherche": "souris gaming sans fil",
+  "pourquoi": "Précise et réactive, sans câble qui traîne. Vérifiez l'autonomie de la batterie.",
+  "tags": [
+   "b50",
+   "gamer",
+   "tech",
+   "teletravail"
+  ]
+ },
+ {
+  "nom": "Support pour casque",
+  "icone": "casque",
+  "prix": "≈ 15 à 30 €",
+  "recherche": "support casque gaming",
+  "pourquoi": "Pour ranger son casque proprement sur le bureau. Certains modèles ajoutent des ports USB.",
+  "tags": [
+   "b20",
+   "b30",
+   "gamer",
+   "tech"
+  ]
+ },
+ {
+  "nom": "Fauteuil gaming",
+  "icone": "jeu",
+  "prix": "≈ 120 à 200 €",
+  "recherche": "fauteuil gaming",
+  "pourquoi": "Pour les longues sessions de jeu ou de travail. Vérifiez la taille et le poids maximum conseillés.",
+  "tags": [
+   "b200",
+   "gamer",
+   "teletravail"
+  ]
+ },
+ {
+  "nom": "Support pour ordinateur portable",
+  "icone": "maison",
+  "prix": "≈ 20 à 35 €",
+  "recherche": "support ordinateur portable réglable",
+  "pourquoi": "L'écran à hauteur des yeux pour soulager le cou. Indispensable en télétravail.",
+  "tags": [
+   "b30",
+   "b50",
+   "teletravail",
+   "tech"
+  ]
+ },
+ {
+  "nom": "Repose-pieds ergonomique",
+  "icone": "maison",
+  "prix": "≈ 20 à 35 €",
+  "recherche": "repose pieds ergonomique bureau",
+  "pourquoi": "Une meilleure posture au bureau, surtout si la chaise est un peu haute.",
+  "tags": [
+   "b30",
+   "b50",
+   "teletravail"
+  ]
+ },
+ {
+  "nom": "Hub USB-C",
+  "icone": "batt",
+  "prix": "≈ 25 à 50 €",
+  "recherche": "hub usb c",
+  "pourquoi": "Pour brancher écran, clé USB et chargeur sur un ordinateur qui manque de ports. Vérifiez la compatibilité.",
+  "tags": [
+   "b30",
+   "b50",
+   "teletravail",
+   "tech"
+  ]
+ },
+ {
+  "nom": "Gamelle anti-glouton",
+  "icone": "patte",
+  "prix": "≈ 10 à 20 €",
+  "recherche": "gamelle anti glouton chien",
+  "pourquoi": "Elle ralentit les animaux qui mangent trop vite et rend le repas plus ludique.",
+  "tags": [
+   "b20",
+   "animaux"
+  ]
+ },
+ {
+  "nom": "Arbre à chat compact",
+  "icone": "patte",
+  "prix": "≈ 40 à 90 €",
+  "recherche": "arbre à chat",
+  "pourquoi": "Pour grimper, se faire les griffes et dormir en hauteur. Choisissez un modèle stable avec une base large.",
+  "tags": [
+   "b50",
+   "b100",
+   "animaux"
+  ]
+ },
+ {
+  "nom": "Machine expresso compacte",
+  "icone": "tasse",
+  "prix": "≈ 100 à 200 €",
+  "recherche": "machine expresso compacte",
+  "pourquoi": "Un vrai café à la maison chaque matin. Pensez au moulin si vous choisissez une machine à café moulu.",
+  "tags": [
+   "b200",
+   "maison",
+   "gourmand"
+  ]
+ },
+ {
+  "nom": "Enceinte connectée pour le salon",
+  "icone": "son",
+  "prix": "≈ 100 à 200 €",
+  "recherche": "enceinte connectée wifi",
+  "pourquoi": "Un son ample pour toute la pièce, pilotable depuis le téléphone ou à la voix.",
+  "tags": [
+   "b200",
    "tech",
    "maison"
   ]

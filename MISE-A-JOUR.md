@@ -28,19 +28,22 @@ Ajouter un objet à la liste de `data/produits.json` :
 }
 ```
 
-- **Icônes disponibles :** casque, son, montre, batt, photo, lampe, jeu, livre, cam, maison, tasse, de, flacon, gourde, plaid, drone.
+- **Icônes disponibles :** casque, son, montre, batt, photo, lampe, jeu, livre, cam, maison, tasse, de, flacon, gourde, plaid, plante, patte, valise, coeur, crayon, velo, drone.
+- **Badge (facultatif) :** `"badge": "Coup de cœur"`. Les produits avec badge s'affichent en premier. En garder environ 1 sur 6.
 - **Tags de budget (au moins un) :** b20, b30, b50, b100, b200. Mettre tous les budgets dont le plafond couvre la fourchette.
-- **Tags de page :** homme, femme, ado, grandsparents, gamer, teletravail, tech, maison, beaute, sport, jeux, valentin, noel, derniere.
+- **Tags de page :** homme, femme, ado, enfant, grandsparents, gamer, teletravail, secretsanta, tech, maison, beaute, sport, jeux, gourmand, voyage, nature, animaux, ecolo, perso, original, valentin, noel, derniere.
 - **« recherche »** doit donner de bons résultats sur Amazon.fr : 2 à 5 mots, sans marque.
 
 ## Ajouter une page
 
 1. Ajouter une entrée dans `data/pages.json`. La clé est l'adresse de la page (minuscules et tirets, par exemple `fete-des-meres`) :
    ```json
-   "fete-des-meres": {"titre": "Idées cadeaux pour la fête des mères", "intro": "…", "filtre": "fetemeres", "sousTitre": "Pour la fête des mères"}
+   "fete-des-meres": {"titre": "Idées cadeaux pour la fête des mères", "intro": "…", "filtre": "fetemeres", "sousTitre": "Pour la fête des mères", "conseils": ["Conseil 1", "Conseil 2", "Conseil 3"]}
    ```
-2. Donner ce tag à au moins 6 produits (le vérificateur exige au moins 3).
-3. Si la page est saisonnière, ajouter le lien dans le menu de `index.html` 6 à 8 semaines avant la date, et le retirer après.
+2. Ajouter 3 conseils courts et concrets dans « conseils » (affichés sous la sélection, utiles pour Google).
+3. Donner ce tag à au moins 6 produits (le vérificateur exige au moins 3).
+4. Ajouter la page dans le menu latéral et le pied de page de `index.html`.
+5. Si la page est saisonnière, ajouter le lien dans le menu de `index.html` 6 à 8 semaines avant la date, et le retirer après.
 
 ## Règles à respecter
 
