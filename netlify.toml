@@ -1,0 +1,5 @@
+# Netlify lance le vérificateur avant chaque mise en ligne.
+# S'il trouve une erreur, la mise en ligne est annulée et l'ancienne version reste visible.
+[build]
+  publish = "."
+  command = "node outils/verifier.js"

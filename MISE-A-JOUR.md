@@ -1,0 +1,73 @@
+# Procédure de mise à jour – Le Bon Cadeau (leboncadeau.net)
+
+Ce fichier décrit comment ajouter des produits et des pages. Il sert aux mises à jour faites à la main comme aux mises à jour automatiques.
+
+## Où se trouve quoi
+
+| Fichier | Contenu | Qui le modifie |
+| --- | --- | --- |
+| `data/produits.json` | Toutes les idées cadeaux | Mises à jour courantes |
+| `data/pages.json` | Les pages (titre, introduction, filtre) | Ajout de pages |
+| `index.html` | Structure, menu, pied de page | Rarement (nouveau lien de menu) |
+| `script.js` | Affichage, recherche, icônes, identifiant Amazon | Rarement |
+| `_headers` | Règles de sécurité | Ne pas toucher |
+| `outils/verifier.js` | Contrôle avant publication | Ne pas toucher |
+
+## Ajouter un produit
+
+Ajouter un objet à la liste de `data/produits.json` :
+
+```json
+{
+ "nom": "Nom court et descriptif, sans marque",
+ "icone": "une icône existante",
+ "prix": "≈ 20 à 35 €",
+ "recherche": "mots tapés dans la recherche Amazon",
+ "pourquoi": "Une ou deux phrases : à qui ça plaît et le conseil pour bien choisir.",
+ "tags": ["b30", "b50", "homme", "tech", "noel"]
+}
+```
+
+- **Icônes disponibles :** casque, son, montre, batt, photo, lampe, jeu, livre, cam, maison, tasse, de, flacon, gourde, plaid, drone.
+- **Tags de budget (au moins un) :** b20, b30, b50, b100, b200. Mettre tous les budgets dont le plafond couvre la fourchette.
+- **Tags de page :** homme, femme, ado, grandsparents, gamer, teletravail, tech, maison, beaute, sport, jeux, valentin, noel, derniere.
+- **« recherche »** doit donner de bons résultats sur Amazon.fr : 2 à 5 mots, sans marque.
+
+## Ajouter une page
+
+1. Ajouter une entrée dans `data/pages.json`. La clé est l'adresse de la page (minuscules et tirets, par exemple `fete-des-meres`) :
+   ```json
+   "fete-des-meres": {"titre": "Idées cadeaux pour la fête des mères", "intro": "…", "filtre": "fetemeres", "sousTitre": "Pour la fête des mères"}
+   ```
+2. Donner ce tag à au moins 6 produits (le vérificateur exige au moins 3).
+3. Si la page est saisonnière, ajouter le lien dans le menu de `index.html` 6 à 8 semaines avant la date, et le retirer après.
+
+## Règles à respecter
+
+- Aucun avis, note, témoignage ou chiffre de vente inventé.
+- Prix toujours en fourchette indicative avec « ≈ ». Jamais de prix exact ni de promo inventée.
+- Pas de produit dangereux, médical, alcool, tabac ou réservé aux adultes.
+- Pas de marque déposée dans le champ « nom ».
+- Ton simple, chaleureux, « vous ». Phrases courtes.
+- Ne jamais retirer la mention d'affiliation du pied de page ni l'identifiant Amazon `leboncadeau0e-21`.
+- Ne pas supprimer une page existante : la vider ou la masquer du menu, mais garder son adresse.
+
+## Avant de publier
+
+```
+node outils/verifier.js
+```
+
+Il doit afficher « OK ». Netlify relance le même contrôle à chaque publication et annule la mise en ligne s'il trouve une erreur.
+
+## Calendrier des pages saisonnières
+
+| Page | Prête pour | Fête |
+| --- | --- | --- |
+| saint-valentin | fin décembre | 14 février |
+| fete-des-grands-meres | début janvier | début mars |
+| fete-des-meres | début avril | fin mai |
+| fete-des-peres | début mai | mi-juin |
+| rentree | début juillet | septembre |
+| black-friday | début octobre | fin novembre |
+| noel | septembre (mise à jour) | 25 décembre |

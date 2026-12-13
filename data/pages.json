@@ -1,0 +1,122 @@
+{
+ "accueil": {
+  "titre": "Des idées cadeaux qui font vraiment plaisir",
+  "intro": "Des sélections par budget, par personne et par occasion. Chaque idée explique pour qui elle est faite, et vous comparez les prix entre plusieurs boutiques.",
+  "filtre": "noel",
+  "sousTitre": "La sélection de Noël"
+ },
+ "noel": {
+  "titre": "Idées cadeaux de Noël",
+  "intro": "Nos idées préférées à glisser sous le sapin, de 10 à 200 € : high-tech, cocooning, beauté, sport et jeux. Pensez au retrait en magasin si vous commandez après le 20 décembre.",
+  "filtre": "noel",
+  "sousTitre": "Toute la sélection de Noël"
+ },
+ "derniere-minute": {
+  "titre": "Cadeaux de dernière minute",
+  "intro": "Des produits courants, presque toujours en stock en magasin, et des cadeaux dématérialisés qui arrivent tout de suite.",
+  "filtre": "derniere",
+  "sousTitre": "À trouver vite"
+ },
+ "saint-valentin": {
+  "titre": "Idées cadeaux pour la Saint-Valentin",
+  "intro": "Romantiques, utiles ou à partager à deux : nos idées pour le 14 février, de 15 à 200 €.",
+  "filtre": "valentin",
+  "sousTitre": "Pour la Saint-Valentin"
+ },
+ "budget-20": {
+  "titre": "Cadeaux à moins de 20 €",
+  "intro": "Des petits cadeaux utiles pour un collègue, un Secret Santa ou pour compléter un autre cadeau.",
+  "filtre": "b20",
+  "sousTitre": "Moins de 20 €"
+ },
+ "budget-30": {
+  "titre": "Cadeaux à moins de 30 €",
+  "intro": "Le budget idéal pour faire plaisir sans se ruiner : des cadeaux utiles plutôt que des objets qui finissent au fond d'un tiroir.",
+  "filtre": "b30",
+  "sousTitre": "Moins de 30 €"
+ },
+ "budget-50": {
+  "titre": "Cadeaux à moins de 50 €",
+  "intro": "Le budget le plus recherché à Noël. On y trouve du très bon audio, des coffrets bien-être, des jeux et des objets pour la maison.",
+  "filtre": "b50",
+  "sousTitre": "Moins de 50 €"
+ },
+ "budget-100": {
+  "titre": "Cadeaux à moins de 100 €",
+  "intro": "De quoi offrir un vrai bel objet : photo instantanée, casque, pistolet de massage, jeu de construction.",
+  "filtre": "b100",
+  "sousTitre": "Moins de 100 €"
+ },
+ "budget-200": {
+  "titre": "Cadeaux à moins de 200 €",
+  "intro": "Pour un cadeau commun ou une grande occasion : liseuse, montre connectée, casque à réduction de bruit.",
+  "filtre": "b200",
+  "sousTitre": "Moins de 200 €"
+ },
+ "homme": {
+  "titre": "Idées cadeaux pour homme",
+  "intro": "Des idées pour un conjoint, un père, un frère ou un ami qui aime les objets utiles et bien pensés.",
+  "filtre": "homme",
+  "sousTitre": "Pour lui"
+ },
+ "femme": {
+  "titre": "Idées cadeaux pour femme",
+  "intro": "Bien-être, cocooning, photo, lecture : des cadeaux jolis et vraiment utilisés.",
+  "filtre": "femme",
+  "sousTitre": "Pour elle"
+ },
+ "ado": {
+  "titre": "Idées cadeaux pour ado",
+  "intro": "Des idées pour les 12-17 ans : son, lumière, photo, jeux et sport.",
+  "filtre": "ado",
+  "sousTitre": "Pour les ados"
+ },
+ "gamer": {
+  "titre": "Cadeaux pour gamer",
+  "intro": "Des accessoires qui améliorent le confort de jeu, sans avoir à racheter une console.",
+  "filtre": "gamer",
+  "sousTitre": "Pour les joueurs"
+ },
+ "tech": {
+  "titre": "Idées cadeaux high-tech",
+  "intro": "Gadgets utiles, audio, objets connectés et photo : la tech qui fait plaisir.",
+  "filtre": "tech",
+  "sousTitre": "High-tech"
+ },
+ "maison": {
+  "titre": "Idées cadeaux pour la maison et la cuisine",
+  "intro": "Cocooning, déco et cuisine : des cadeaux qui servent tous les jours.",
+  "filtre": "maison",
+  "sousTitre": "Maison et cuisine"
+ },
+ "beaute": {
+  "titre": "Idées cadeaux beauté et bien-être",
+  "intro": "Des coffrets et des objets pour prendre soin de soi, pour elle comme pour lui.",
+  "filtre": "beaute",
+  "sousTitre": "Beauté et bien-être"
+ },
+ "sport": {
+  "titre": "Idées cadeaux pour les sportifs",
+  "intro": "Pour la salle, le yoga, la randonnée ou la récupération.",
+  "filtre": "sport",
+  "sousTitre": "Sport et plein air"
+ },
+ "jeux": {
+  "titre": "Idées cadeaux jeux et loisirs",
+  "intro": "Jeux de société, puzzles, construction et loisirs créatifs : des cadeaux qui rassemblent.",
+  "filtre": "jeux",
+  "sousTitre": "Jeux et loisirs"
+ },
+ "teletravail": {
+  "titre": "Cadeaux pour télétravailleur",
+  "intro": "Pour mieux s'équiper à la maison : image, son, calme et confort.",
+  "filtre": "teletravail",
+  "sousTitre": "Pour le bureau"
+ },
+ "grands-parents": {
+  "titre": "Idées cadeaux pour les grands-parents",
+  "intro": "Des cadeaux simples à utiliser, qui rapprochent la famille : photos, confort et petits plaisirs.",
+  "filtre": "grandsparents",
+  "sousTitre": "Pour les grands-parents"
+ }
+}

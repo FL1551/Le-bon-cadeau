@@ -1,0 +1,674 @@
+[
+ {
+  "nom": "Prise connectée",
+  "icone": "maison",
+  "prix": "≈ 10 à 20 €",
+  "recherche": "prise connectée wifi",
+  "pourquoi": "Pour piloter une lampe ou un radiateur depuis son téléphone. Un premier pas simple vers la maison connectée.",
+  "tags": [
+   "b20",
+   "b30",
+   "b50",
+   "homme",
+   "teletravail",
+   "noel",
+   "tech"
+  ]
+ },
+ {
+  "nom": "Veilleuse ou lampe LED d'ambiance",
+  "icone": "lampe",
+  "prix": "≈ 15 à 25 €",
+  "recherche": "lampe led ambiance chambre",
+  "pourquoi": "Des couleurs qui changent, pour une chambre d'ado ou un coin lecture.",
+  "tags": [
+   "b30",
+   "b50",
+   "ado",
+   "femme",
+   "noel",
+   "tech"
+  ]
+ },
+ {
+  "nom": "Traceur d'objets Bluetooth",
+  "icone": "batt",
+  "prix": "≈ 20 à 35 €",
+  "recherche": "traceur objet bluetooth",
+  "pourquoi": "Pour ceux qui perdent toujours leurs clés. Vérifiez qu'il est compatible avec leur téléphone (iPhone ou Android).",
+  "tags": [
+   "b30",
+   "b50",
+   "homme",
+   "femme",
+   "derniere",
+   "noel",
+   "tech"
+  ]
+ },
+ {
+  "nom": "Batterie externe 10 000 mAh",
+  "icone": "batt",
+  "prix": "≈ 20 à 35 €",
+  "recherche": "batterie externe 10000 mah usb c",
+  "pourquoi": "Le cadeau utile par excellence : environ deux recharges complètes de smartphone, et elle tient dans une poche.",
+  "tags": [
+   "b30",
+   "b50",
+   "homme",
+   "ado",
+   "derniere",
+   "noel",
+   "tech"
+  ]
+ },
+ {
+  "nom": "Ruban LED gaming",
+  "icone": "lampe",
+  "prix": "≈ 15 à 30 €",
+  "recherche": "ruban led gaming rgb",
+  "pourquoi": "Pour transformer un bureau ou une chambre en coin de jeu. Les ados adorent.",
+  "tags": [
+   "b20",
+   "b30",
+   "b50",
+   "ado",
+   "gamer",
+   "tech"
+  ]
+ },
+ {
+  "nom": "Écouteurs sans fil d'entrée de gamme",
+  "icone": "casque",
+  "prix": "≈ 25 à 50 €",
+  "recherche": "écouteurs sans fil bluetooth",
+  "pourquoi": "Il existe d'excellentes marques à petit prix. Regardez l'autonomie et la qualité du boîtier.",
+  "tags": [
+   "b50",
+   "ado",
+   "femme",
+   "derniere",
+   "noel",
+   "tech"
+  ]
+ },
+ {
+  "nom": "Enceinte Bluetooth étanche",
+  "icone": "son",
+  "prix": "≈ 35 à 60 €",
+  "recherche": "enceinte bluetooth étanche",
+  "pourquoi": "Elle va partout : à la douche, à la plage, en randonnée. Visez une protection IP67.",
+  "tags": [
+   "b50",
+   "b100",
+   "homme",
+   "ado",
+   "noel",
+   "tech"
+  ]
+ },
+ {
+  "nom": "Chargeur sans fil 3 en 1",
+  "icone": "batt",
+  "prix": "≈ 30 à 60 €",
+  "recherche": "chargeur sans fil 3 en 1",
+  "pourquoi": "Il recharge en même temps le téléphone, la montre et les écouteurs, et range la table de nuit.",
+  "tags": [
+   "b50",
+   "b100",
+   "homme",
+   "femme",
+   "noel",
+   "tech"
+  ]
+ },
+ {
+  "nom": "Bracelet connecté sport",
+  "icone": "montre",
+  "prix": "≈ 30 à 60 €",
+  "recherche": "bracelet connecté sport",
+  "pourquoi": "Il compte les pas, mesure le sommeil et les séances de sport. Idéal pour les bonnes résolutions de janvier.",
+  "tags": [
+   "b50",
+   "b100",
+   "femme",
+   "homme",
+   "noel",
+   "tech"
+  ]
+ },
+ {
+  "nom": "Manette sans fil pour PC",
+  "icone": "jeu",
+  "prix": "≈ 30 à 60 €",
+  "recherche": "manette sans fil pc",
+  "pourquoi": "Pour jouer depuis le canapé, sur PC ou sur une télé reliée à un PC.",
+  "tags": [
+   "b50",
+   "b100",
+   "gamer",
+   "ado",
+   "tech"
+  ]
+ },
+ {
+  "nom": "Casque gaming",
+  "icone": "casque",
+  "prix": "≈ 30 à 70 €",
+  "recherche": "casque gaming micro",
+  "pourquoi": "Avec un micro intégré pour discuter avec les amis pendant les parties. Vérifiez qu'il est compatible avec sa console.",
+  "tags": [
+   "b50",
+   "b100",
+   "gamer",
+   "ado",
+   "noel",
+   "tech"
+  ]
+ },
+ {
+  "nom": "Webcam Full HD",
+  "icone": "cam",
+  "prix": "≈ 30 à 60 €",
+  "recherche": "webcam full hd 1080p",
+  "pourquoi": "Une image bien plus nette en visio que la caméra intégrée d'un ordinateur portable.",
+  "tags": [
+   "b50",
+   "b100",
+   "teletravail",
+   "tech"
+  ]
+ },
+ {
+  "nom": "Ampoules connectées (lot)",
+  "icone": "lampe",
+  "prix": "≈ 25 à 60 €",
+  "recherche": "ampoule connectée lot",
+  "pourquoi": "Pour régler l'ambiance à la voix ou depuis une appli. Choisissez des ampoules qui fonctionnent sans boîtier supplémentaire.",
+  "tags": [
+   "b50",
+   "b100",
+   "femme",
+   "homme",
+   "noel",
+   "tech"
+  ]
+ },
+ {
+  "nom": "Appareil photo instantané",
+  "icone": "photo",
+  "prix": "≈ 70 à 110 €",
+  "recherche": "appareil photo instantané",
+  "pourquoi": "Une photo imprimée en quelques secondes, parfait pour les soirées. Ajoutez une recharge de papier.",
+  "tags": [
+   "b100",
+   "ado",
+   "femme",
+   "noel",
+   "tech",
+   "valentin"
+  ]
+ },
+ {
+  "nom": "Imprimante photo portable",
+  "icone": "photo",
+  "prix": "≈ 80 à 130 €",
+  "recherche": "imprimante photo portable smartphone",
+  "pourquoi": "Elle imprime les photos du téléphone en format carte postale. Un cadeau qui plaît beaucoup aux grands-parents.",
+  "tags": [
+   "b100",
+   "b200",
+   "femme",
+   "noel",
+   "tech",
+   "grandsparents",
+   "valentin"
+  ]
+ },
+ {
+  "nom": "Mini drone pour débutant",
+  "icone": "drone",
+  "prix": "≈ 50 à 120 €",
+  "recherche": "mini drone débutant caméra",
+  "pourquoi": "Pour découvrir le pilotage sans risque. Sous 250 g, les règles à respecter sont plus simples.",
+  "tags": [
+   "b100",
+   "ado",
+   "homme",
+   "noel",
+   "tech"
+  ]
+ },
+ {
+  "nom": "Liseuse numérique",
+  "icone": "livre",
+  "prix": "≈ 100 à 180 €",
+  "recherche": "liseuse numérique éclairage",
+  "pourquoi": "Des milliers de livres dans la poche, avec un écran qui ne fatigue pas les yeux. Choisissez un modèle avec éclairage intégré.",
+  "tags": [
+   "b200",
+   "femme",
+   "homme",
+   "noel",
+   "tech",
+   "grandsparents"
+  ]
+ },
+ {
+  "nom": "Casque à réduction de bruit",
+  "icone": "casque",
+  "prix": "≈ 80 à 200 €",
+  "recherche": "casque réduction de bruit active",
+  "pourquoi": "Le calme dans les transports et en open space. L'entrée de gamme a beaucoup progressé ces dernières années.",
+  "tags": [
+   "b100",
+   "b200",
+   "homme",
+   "teletravail",
+   "noel",
+   "tech",
+   "valentin"
+  ]
+ },
+ {
+  "nom": "Montre connectée",
+  "icone": "montre",
+  "prix": "≈ 100 à 200 €",
+  "recherche": "montre connectée",
+  "pourquoi": "Notifications, sport, paiement sans contact sur certains modèles. Vérifiez qu'elle est compatible avec son téléphone.",
+  "tags": [
+   "b200",
+   "homme",
+   "femme",
+   "noel",
+   "tech",
+   "valentin"
+  ]
+ },
+ {
+  "nom": "Abonnement musique ou streaming",
+  "icone": "son",
+  "prix": "≈ 10 à 60 €",
+  "recherche": "carte abonnement musique",
+  "pourquoi": "Le cadeau dématérialisé parfait pour la veille de Noël : il arrive tout de suite par e-mail.",
+  "tags": [
+   "b20",
+   "b30",
+   "b50",
+   "derniere",
+   "ado",
+   "tech"
+  ]
+ },
+ {
+  "nom": "Bougie parfumée artisanale",
+  "icone": "lampe",
+  "prix": "≈ 15 à 30 €",
+  "recherche": "bougie parfumée cire naturelle",
+  "pourquoi": "Un cadeau qui plaît presque à tout le monde. Choisissez une cire végétale et un parfum doux (bois, vanille, figue).",
+  "tags": [
+   "b20",
+   "b30",
+   "femme",
+   "maison",
+   "derniere",
+   "noel",
+   "valentin"
+  ]
+ },
+ {
+  "nom": "Plaid tout doux",
+  "icone": "plaid",
+  "prix": "≈ 20 à 45 €",
+  "recherche": "plaid doux grande taille",
+  "pourquoi": "Le cadeau cocooning par excellence pour les soirées d'hiver. Prenez une grande taille, au moins 150 × 200 cm.",
+  "tags": [
+   "b30",
+   "b50",
+   "femme",
+   "maison",
+   "noel",
+   "grandsparents",
+   "valentin"
+  ]
+ },
+ {
+  "nom": "Coffret de thés ou de cafés",
+  "icone": "tasse",
+  "prix": "≈ 15 à 35 €",
+  "recherche": "coffret thé cadeau",
+  "pourquoi": "Une sélection de saveurs à découvrir, pour les amateurs de pauses gourmandes. Parfait pour un collègue.",
+  "tags": [
+   "b20",
+   "b30",
+   "homme",
+   "femme",
+   "derniere",
+   "noel",
+   "maison",
+   "grandsparents"
+  ]
+ },
+ {
+  "nom": "Coffret de soins pour le corps",
+  "icone": "flacon",
+  "prix": "≈ 25 à 50 €",
+  "recherche": "coffret soin corps femme",
+  "pourquoi": "Gel douche, crème, gommage : un moment de détente tout prêt à offrir, joliment présenté.",
+  "tags": [
+   "b30",
+   "b50",
+   "femme",
+   "beaute",
+   "noel",
+   "derniere"
+  ]
+ },
+ {
+  "nom": "Coffret rasage et soin de la barbe",
+  "icone": "flacon",
+  "prix": "≈ 20 à 45 €",
+  "recherche": "coffret barbe homme",
+  "pourquoi": "Huile, baume et peigne pour les hommes qui prennent soin de leur barbe.",
+  "tags": [
+   "b30",
+   "b50",
+   "homme",
+   "beaute",
+   "noel"
+  ]
+ },
+ {
+  "nom": "Diffuseur d'huiles essentielles",
+  "icone": "flacon",
+  "prix": "≈ 25 à 50 €",
+  "recherche": "diffuseur huiles essentielles",
+  "pourquoi": "Une lumière douce et une bonne odeur dans la maison. Ajoutez un petit coffret d'huiles pour compléter.",
+  "tags": [
+   "b30",
+   "b50",
+   "femme",
+   "beaute",
+   "maison",
+   "valentin"
+  ]
+ },
+ {
+  "nom": "Pistolet de massage",
+  "icone": "batt",
+  "prix": "≈ 40 à 90 €",
+  "recherche": "pistolet de massage musculaire",
+  "pourquoi": "Pour soulager les muscles après le sport ou une longue journée. Un cadeau de plus en plus populaire.",
+  "tags": [
+   "b50",
+   "b100",
+   "homme",
+   "femme",
+   "sport",
+   "beaute",
+   "noel"
+  ]
+ },
+ {
+  "nom": "Gourde isotherme",
+  "icone": "gourde",
+  "prix": "≈ 15 à 30 €",
+  "recherche": "gourde isotherme inox",
+  "pourquoi": "Elle garde l'eau fraîche toute la journée et le thé chaud. Utile au bureau, à la salle de sport et en balade.",
+  "tags": [
+   "b20",
+   "b30",
+   "sport",
+   "ado",
+   "homme",
+   "femme"
+  ]
+ },
+ {
+  "nom": "Tapis de yoga épais",
+  "icone": "plaid",
+  "prix": "≈ 20 à 40 €",
+  "recherche": "tapis yoga épais antidérapant",
+  "pourquoi": "Pour le yoga, le Pilates ou les étirements à la maison. Visez au moins 6 mm d'épaisseur pour le confort.",
+  "tags": [
+   "b30",
+   "b50",
+   "femme",
+   "sport"
+  ]
+ },
+ {
+  "nom": "Sac à dos de randonnée",
+  "icone": "gourde",
+  "prix": "≈ 40 à 90 €",
+  "recherche": "sac à dos randonnée 30 litres",
+  "pourquoi": "Un modèle de 20 à 30 litres convient aux sorties à la journée. Choisissez un dos ventilé.",
+  "tags": [
+   "b50",
+   "b100",
+   "homme",
+   "sport"
+  ]
+ },
+ {
+  "nom": "Jeu de société d'ambiance",
+  "icone": "de",
+  "prix": "≈ 15 à 30 €",
+  "recherche": "jeu de société ambiance famille",
+  "pourquoi": "Des parties rapides et des fous rires garantis pour les repas de fête. Vérifiez le nombre de joueurs et l'âge conseillé.",
+  "tags": [
+   "b20",
+   "b30",
+   "ado",
+   "jeux",
+   "derniere",
+   "noel"
+  ]
+ },
+ {
+  "nom": "Puzzle de 1 000 pièces",
+  "icone": "de",
+  "prix": "≈ 15 à 25 €",
+  "recherche": "puzzle 1000 pièces",
+  "pourquoi": "Une activité apaisante pour les longues soirées d'hiver, seul ou à plusieurs.",
+  "tags": [
+   "b20",
+   "b30",
+   "femme",
+   "jeux",
+   "grandsparents"
+  ]
+ },
+ {
+  "nom": "Jeu de construction pour adultes",
+  "icone": "de",
+  "prix": "≈ 40 à 100 €",
+  "recherche": "jeu de construction adulte",
+  "pourquoi": "Des modèles détaillés à assembler, puis à exposer. Un cadeau idéal pour les passionnés de voitures, d'architecture ou de botanique.",
+  "tags": [
+   "b50",
+   "b100",
+   "homme",
+   "ado",
+   "jeux",
+   "noel"
+  ]
+ },
+ {
+  "nom": "Kit de peinture par numéros",
+  "icone": "plaid",
+  "prix": "≈ 15 à 30 €",
+  "recherche": "peinture par numéros adulte",
+  "pourquoi": "Pas besoin de savoir dessiner : un tableau réussi à coup sûr. Une activité détente très appréciée.",
+  "tags": [
+   "b20",
+   "b30",
+   "femme",
+   "ado",
+   "jeux"
+  ]
+ },
+ {
+  "nom": "Appareil à raclette",
+  "icone": "maison",
+  "prix": "≈ 30 à 60 €",
+  "recherche": "appareil à raclette 8 personnes",
+  "pourquoi": "Le classique des soirées d'hiver entre amis. Comptez un modèle de 6 à 8 coupelles pour une famille.",
+  "tags": [
+   "b50",
+   "b100",
+   "maison",
+   "homme",
+   "noel"
+  ]
+ },
+ {
+  "nom": "Couteau de chef",
+  "icone": "maison",
+  "prix": "≈ 30 à 90 €",
+  "recherche": "couteau de chef cuisine",
+  "pourquoi": "L'outil indispensable des passionnés de cuisine. Ajoutez une petite planche en bois pour un cadeau complet.",
+  "tags": [
+   "b50",
+   "b100",
+   "homme",
+   "maison"
+  ]
+ },
+ {
+  "nom": "Cadre photo numérique Wi-Fi",
+  "icone": "photo",
+  "prix": "≈ 50 à 120 €",
+  "recherche": "cadre photo numérique wifi",
+  "pourquoi": "Toute la famille envoie ses photos depuis son téléphone, et elles s'affichent chez les grands-parents. Un cadeau qui fait le lien entre les générations.",
+  "tags": [
+   "b100",
+   "b200",
+   "grandsparents",
+   "valentin",
+   "tech",
+   "noel"
+  ]
+ },
+ {
+  "nom": "Plaid chauffant",
+  "icone": "plaid",
+  "prix": "≈ 40 à 80 €",
+  "recherche": "plaid chauffant électrique",
+  "pourquoi": "Une chaleur douce et réglable pour les soirées au salon. Choisissez un modèle avec arrêt automatique.",
+  "tags": [
+   "b50",
+   "b100",
+   "grandsparents",
+   "maison",
+   "femme",
+   "noel"
+  ]
+ },
+ {
+  "nom": "Téléphone à grosses touches",
+  "icone": "batt",
+  "prix": "≈ 30 à 70 €",
+  "recherche": "téléphone senior grosses touches",
+  "pourquoi": "Des touches lisibles, un son fort et des numéros favoris en un appui. Idéal pour rester en contact simplement.",
+  "tags": [
+   "b50",
+   "b100",
+   "grandsparents",
+   "tech"
+  ]
+ },
+ {
+  "nom": "Loupe de lecture éclairée",
+  "icone": "lampe",
+  "prix": "≈ 15 à 30 €",
+  "recherche": "loupe lecture lumineuse",
+  "pourquoi": "Pour lire le journal, les recettes ou les notices sans fatiguer les yeux.",
+  "tags": [
+   "b20",
+   "b30",
+   "grandsparents"
+  ]
+ },
+ {
+  "nom": "Lampe projecteur ciel étoilé",
+  "icone": "lampe",
+  "prix": "≈ 20 à 40 €",
+  "recherche": "projecteur ciel étoilé",
+  "pourquoi": "Une nuit étoilée au plafond, pour une ambiance romantique ou pour apaiser les enfants au coucher.",
+  "tags": [
+   "b30",
+   "b50",
+   "valentin",
+   "ado",
+   "tech"
+  ]
+ },
+ {
+  "nom": "Coffret d'huiles de massage",
+  "icone": "flacon",
+  "prix": "≈ 20 à 40 €",
+  "recherche": "coffret huiles de massage",
+  "pourquoi": "Un moment de détente à deux. Choisissez des huiles naturelles aux senteurs douces.",
+  "tags": [
+   "b30",
+   "b50",
+   "valentin",
+   "beaute"
+  ]
+ },
+ {
+  "nom": "Coffret de chocolats fins",
+  "icone": "tasse",
+  "prix": "≈ 15 à 40 €",
+  "recherche": "coffret chocolat assortiment",
+  "pourquoi": "Le classique qui ne déçoit jamais, à associer à un petit mot. Disponible presque partout à la dernière minute.",
+  "tags": [
+   "b20",
+   "b30",
+   "b50",
+   "valentin",
+   "derniere",
+   "grandsparents"
+  ]
+ },
+ {
+  "nom": "Jeu de questions pour couple",
+  "icone": "de",
+  "prix": "≈ 15 à 25 €",
+  "recherche": "jeu de cartes questions couple",
+  "pourquoi": "Des cartes pour mieux se connaître et rire ensemble, parfait pour un dîner en amoureux.",
+  "tags": [
+   "b20",
+   "b30",
+   "valentin",
+   "jeux"
+  ]
+ },
+ {
+  "nom": "Carnet « Notre histoire » à remplir",
+  "icone": "livre",
+  "prix": "≈ 12 à 25 €",
+  "recherche": "carnet souvenirs couple à remplir",
+  "pourquoi": "Un livre à compléter à deux, avec les souvenirs, les premières fois et les projets. Un cadeau qui prend de la valeur avec le temps.",
+  "tags": [
+   "b20",
+   "b30",
+   "valentin"
+  ]
+ },
+ {
+  "nom": "Enceinte radio rétro",
+  "icone": "son",
+  "prix": "≈ 40 à 80 €",
+  "recherche": "radio rétro bluetooth",
+  "pourquoi": "Un joli objet vintage qui capte la radio et lit la musique du téléphone. Simple à utiliser pour tous les âges.",
+  "tags": [
+   "b50",
+   "b100",
+   "grandsparents",
+   "tech",
+   "maison"
+  ]
+ }
+]
