@@ -71,6 +71,16 @@ function route(){
  if(location.hash&&location.hash!=='#accueil')window.scrollTo({top:0});
 }
 
+
+/* Menu latéral */
+const dr=$('drawer'),mb=$('menu');
+function menu(o){document.body.classList.toggle('open',o);dr.inert=!o;mb.setAttribute('aria-expanded',o);if(o)$('close').focus();else mb.focus({preventScroll:true});}
+mb.addEventListener('click',()=>menu(true));
+$('close').addEventListener('click',()=>menu(false));
+$('veil').addEventListener('click',()=>menu(false));
+dr.addEventListener('click',e=>{if(e.target.closest('a'))menu(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&document.body.classList.contains('open'))menu(false)});
+
 /* Chargement des données (window.DATA sert seulement pour l'aperçu hors ligne) */
 (async()=>{
  try{

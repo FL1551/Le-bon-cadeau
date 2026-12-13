@@ -23,23 +23,44 @@ button,.btn{font:600 15px Inter,sans-serif;min-height:44px;padding:10px 16px;bor
 <body>
 
 <style>
-header{background:var(--fir);color:var(--snow);position:sticky;top:0;z-index:5}
-.bar{display:flex;align-items:center;gap:16px;min-height:60px}
-.logo{font:700 22px Outfit,sans-serif;text-decoration:none;white-space:nowrap}.logo b{color:var(--gold)}
-nav{display:flex;gap:4px;flex:1}nav a{padding:10px 12px;border-radius:8px;text-decoration:none;white-space:nowrap;font-weight:600;font-size:15px}
-nav a:hover,nav a[aria-current]{background:#ffffff1f}
+header{background:var(--fir);color:var(--snow);position:sticky;top:0;z-index:20}
+.bar{display:flex;align-items:center;gap:12px;min-height:62px}
+.logo{font:700 22px Outfit,sans-serif;text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:8px;margin-right:auto}.logo b{color:var(--gold)}
+.quick{display:flex;gap:2px}.quick a{padding:10px 12px;border-radius:8px;text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap}
+.quick a:hover,.quick a[aria-current]{background:#ffffff1f}
+@media(max-width:900px){.quick{display:none}}
+.menu-btn{background:var(--gold);color:#14201b;gap:8px;border-radius:999px;padding:10px 18px}
+.menu-btn svg{width:18px;height:18px}
+.garland{height:22px;background:var(--fir) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='22'%3E%3Cpath d='M0 4 Q30 16 60 4 T120 4' fill='none' stroke='%230b2c21' stroke-width='2'/%3E%3Cg stroke='%230b2c21' stroke-width='1.5'%3E%3Cpath d='M15 8v3M45 8v3M75 8v3M105 8v3'/%3E%3C/g%3E%3Cellipse cx='15' cy='15' rx='4' ry='6' fill='%23e23b3b'/%3E%3Cellipse cx='45' cy='15' rx='4' ry='6' fill='%23f2c14e'/%3E%3Cellipse cx='75' cy='15' rx='4' ry='6' fill='%235fd3a8'/%3E%3Cellipse cx='105' cy='15' rx='4' ry='6' fill='%23ff8fb1'/%3E%3C/svg%3E") repeat-x 0 0}
+.veil{position:fixed;inset:0;background:#0009;opacity:0;pointer-events:none;transition:opacity .2s;z-index:30}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(340px,88vw);background:var(--bg);color:var(--ink);z-index:31;transform:translateX(100%);visibility:hidden;transition:transform .25s ease,visibility 0s .25s;display:flex;flex-direction:column}
+.open .veil{opacity:1;pointer-events:auto}.open .drawer{transform:none;visibility:visible;transition:transform .25s ease;box-shadow:-12px 0 40px #0004}
+.dhead{display:flex;align-items:center;justify-content:space-between;padding:14px 18px;background:var(--fir);color:var(--snow)}
+.dhead strong{font:700 20px Outfit,sans-serif}
+.close{background:#ffffff1f;color:var(--snow);width:44px;justify-content:center;padding:0;font-size:22px}
+.dbody{overflow-y:auto;padding:8px 10px 28px}
+.dbody h4{font:600 13px Inter,sans-serif;color:var(--mut);margin:18px 10px 6px}
+.dbody a{display:flex;align-items:center;gap:12px;padding:11px 10px;border-radius:10px;text-decoration:none;font-weight:600}
+.dbody a:hover,.dbody a[aria-current]{background:var(--card)}
+.dot{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;flex:none;font-size:13px;font-weight:700}
+.c1{background:#fde4e4;color:#b42323}.c2{background:#fdf0cf;color:#8a6100}.c3{background:#d9f3e8;color:#0f5c40}.c4{background:#ece4fb;color:#5b3aa0}.c5{background:#dcebfb;color:#1d5a99}
+:root[data-theme=dark] .c1,:root[data-theme=dark] .c2,:root[data-theme=dark] .c3,:root[data-theme=dark] .c4,:root[data-theme=dark] .c5{filter:brightness(.85)}
+body.open{overflow:hidden}
 </style>
 <header>
 <div class="wrap bar">
-<a class="logo" href="#accueil">Le Bon <b>Cadeau</b></a>
-<nav class="scroll" aria-label="Menu principal">
-<a href="#noel">Noël</a><a href="#saint-valentin">Saint-Valentin</a><a href="#derniere-minute">Dernière minute</a><a href="#budget-30">Moins de 30 €</a><a href="#budget-50">Moins de 50 €</a><a href="#budget-100">Moins de 100 €</a><a href="#homme">Homme</a><a href="#femme">Femme</a><a href="#ado">Ado</a><a href="#tech">High-tech</a><a href="#maison">Maison</a><a href="#beaute">Beauté</a><a href="#sport">Sport</a><a href="#jeux">Jeux</a>
-</nav>
+<a class="logo" href="#accueil"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><rect x="3" y="9" width="18" height="12" rx="2" fill="#e23b3b"/><rect x="2" y="6" width="20" height="5" rx="1.5" fill="#c62f2f"/><rect x="10.5" y="6" width="3" height="15" fill="#f2c14e"/><path d="M12 6C9 1 5 3 8 6zM12 6c3-5 7-3 4 0z" fill="#f2c14e"/></svg><span>Le Bon <b>Cadeau</b></span></a>
+<nav class="quick" aria-label="Raccourcis"><a href="#noel">Noël</a><a href="#saint-valentin">Saint-Valentin</a><a href="#budget-30">Moins de 30 €</a><a href="#derniere-minute">Dernière minute</a></nav>
+<button class="menu-btn" type="button" id="menu" aria-controls="drawer" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>Menu</button>
 </div>
+<div class="garland" aria-hidden="true"></div>
 </header>
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Menu" inert><div class="dhead"><strong>Trouver un cadeau</strong><button class="close" type="button" id="close" aria-label="Fermer le menu">×</button></div><nav class="dbody" aria-label="Toutes les rubriques"><h4>Occasions</h4><a href="#noel"><span class="dot c1">★</span>Noël</a><a href="#saint-valentin"><span class="dot c1">♥</span>Saint-Valentin</a><a href="#derniere-minute"><span class="dot c1">!</span>Dernière minute</a><h4>Par budget</h4><a href="#budget-20"><span class="dot c2">20</span>Moins de 20 €</a><a href="#budget-30"><span class="dot c2">30</span>Moins de 30 €</a><a href="#budget-50"><span class="dot c2">50</span>Moins de 50 €</a><a href="#budget-100"><span class="dot c2">100</span>Moins de 100 €</a><a href="#budget-200"><span class="dot c2">200</span>Moins de 200 €</a><h4>Pour qui ?</h4><a href="#homme"><span class="dot c3">H</span>Homme</a><a href="#femme"><span class="dot c3">F</span>Femme</a><a href="#ado"><span class="dot c3">A</span>Ado</a><a href="#grands-parents"><span class="dot c3">G</span>Grands-parents</a><a href="#gamer"><span class="dot c3">J</span>Gamer</a><a href="#teletravail"><span class="dot c3">T</span>Télétravail</a><h4>Univers</h4><a href="#tech"><span class="dot c4">◆</span>High-tech</a><a href="#maison"><span class="dot c4">⌂</span>Maison et cuisine</a><a href="#beaute"><span class="dot c4">✿</span>Beauté et bien-être</a><a href="#sport"><span class="dot c4">●</span>Sport et plein air</a><a href="#jeux"><span class="dot c4">♣</span>Jeux et loisirs</a><h4>Infos</h4><a href="#accueil"><span class="dot c5">⌂</span>Accueil</a><a href="#transparence"><span class="dot c5">i</span>Transparence</a><a href="#methode"><span class="dot c5">?</span>Notre méthode</a></nav></div><div class="veil" id="veil"></div>
 
 <style>
-.hero{background:var(--fir);color:var(--snow);padding:40px 0 48px}
+.hero{background:radial-gradient(circle at 80% 30%,#1d6b4f 0,transparent 55%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cg fill='%23ffffff' opacity='.10'%3E%3Cpath d='M30 20l2 6 6 2-6 2-2 6-2-6-6-2 6-2z'/%3E%3Ccircle cx='110' cy='40' r='2'/%3E%3Ccircle cx='70' cy='100' r='1.5'/%3E%3Cpath d='M130 110l1.5 4.5 4.5 1.5-4.5 1.5-1.5 4.5-1.5-4.5-4.5-1.5 4.5-1.5z'/%3E%3Ccircle cx='20' cy='130' r='2.5'/%3E%3C/g%3E%3C/svg%3E"),var(--fir);color:var(--snow);padding:40px 0 56px;position:relative}
+.wave{display:block;width:100%;height:36px;margin-top:-1px;color:var(--fir)}
+.hero h1 em{font-style:normal;color:var(--gold)}
 .hgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
 .hero h1{font-size:clamp(34px,5vw,52px)}.hero p{font-size:18px;max-width:34em;color:#d5e6dd}
 .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.cta .btn{background:var(--red);color:#fff}.cta .alt{background:#ffffff1f;color:var(--snow)}
@@ -67,6 +88,7 @@ nav a:hover,nav a[aria-current]{background:#ffffff1f}
 </svg>
 </div>
 </section>
+<svg class="wave" viewBox="0 0 1440 36" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0h1440v8c-180 30-360 30-540 12S540-6 360 10 120 40 0 18z" fill="currentColor"/></svg>
 
 <style>
 main{padding:32px 0 56px}
@@ -91,6 +113,18 @@ main{padding:32px 0 56px}
 .empty{grid-column:1/-1;padding:24px;text-align:center;color:var(--mut)}
 .inner .hero{padding:20px 0 24px}.inner #ltitle{display:none}.inner .hero svg,.inner .cta{display:none}.inner .hgrid{grid-template-columns:1fr}
 .card{transition:transform .15s}.card:hover{transform:translateY(-2px)}
+main h2{display:flex;align-items:center;gap:10px;font-size:26px}
+main h2::before{content:"";width:28px;height:28px;flex:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='3' y='9' width='18' height='12' rx='2' fill='%23e23b3b'/%3E%3Crect x='2' y='6' width='20' height='5' rx='1.5' fill='%23c62f2f'/%3E%3Crect x='10.5' y='6' width='3' height='15' fill='%23f2c14e'/%3E%3Cpath d='M12 6C9 1 5 3 8 6zM12 6c3-5 7-3 4 0z' fill='%23f2c14e'/%3E%3C/svg%3E") center/contain no-repeat}
+.tile{position:relative;overflow:hidden;border:0;transition:transform .15s,box-shadow .15s}
+.tile:hover{transform:translateY(-3px);box-shadow:0 10px 24px #0f3d2e22}
+.tile::after{content:"";position:absolute;right:-14px;top:-14px;width:54px;height:54px;border-radius:50%;background:#ffffff66}
+.tiles .tile:nth-child(5n+1){background:#fde4e4;color:#5c1414}.tiles .tile:nth-child(5n+2){background:#fdf0cf;color:#4d3600}.tiles .tile:nth-child(5n+3){background:#d9f3e8;color:#0b3d2b}.tiles .tile:nth-child(5n+4){background:#ece4fb;color:#33205e}.tiles .tile:nth-child(5n){background:#dcebfb;color:#12385f}
+.tile span{color:inherit}
+.card{position:relative;border:0;box-shadow:0 2px 0 var(--line),0 8px 24px #0f3d2e10}
+.card::after{content:"";position:absolute;top:14px;right:14px;width:30px;height:30px;opacity:.9;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 12C7 4 2 7 5 11c1 2 4 2 7 1zM12 12c5-8 10-5 7-1-1 2-4 2-7 1z' fill='%23e23b3b'/%3E%3Cpath d='M12 12l-3 9M12 12l3 9' stroke='%23e23b3b' stroke-width='2'/%3E%3Ccircle cx='12' cy='12' r='2' fill='%23c62f2f'/%3E%3C/svg%3E") center/contain no-repeat}
+.grid .card:nth-child(4n+2) .ic{background:#e23b3b}.grid .card:nth-child(4n+3) .ic{background:#c9971c}.grid .card:nth-child(4n) .ic{background:#6b4bb8}
+footer{position:relative}
+.fwave{display:block;width:100%;height:30px;color:var(--fir);margin-bottom:-1px}
 .how{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:36px 0 0}
 .how div{border-top:4px solid var(--red);padding-top:12px}
 </style>
@@ -125,6 +159,7 @@ footer{background:var(--fir);color:#cfe0d7;padding:32px 0;font-size:14px}
 footer a{display:block;padding:4px 0;text-decoration:none}footer h3{color:var(--snow);font-size:17px}
 .aff{border-top:1px solid #ffffff26;margin-top:20px;padding-top:14px;font-size:13px;color:#a9c4b6}.aff a{display:inline;padding:0;text-decoration:underline}
 </style>
+<svg class="fwave" viewBox="0 0 1440 30" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30V14c200-20 420-14 720 4s520 10 720-8v20z" fill="currentColor"/></svg>
 <footer>
 <div class="wrap fgrid">
 <div><h3>Le Bon Cadeau</h3><p>Des idées cadeaux pour tous les goûts et tous les budgets. Site indépendant, financé par l'affiliation.</p></div>
