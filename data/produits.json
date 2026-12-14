@@ -165,7 +165,9 @@
    "gamer",
    "ado",
    "tech"
-  ]
+  ],
+  "asin": "B0F2NC69KK",
+  "modele": "Manette Xbox sans fil"
  },
  {
   "nom": "Casque gaming",
@@ -180,12 +182,14 @@
    "ado",
    "noel",
    "tech"
-  ]
+  ],
+  "asin": "B0BCFKG49M",
+  "modele": "HyperX Cloud Stinger 2 Core"
  },
  {
   "nom": "Webcam Full HD",
   "icone": "cam",
-  "prix": "≈ 30 à 60 €",
+  "prix": "≈ 45 à 75 €",
   "recherche": "webcam full hd 1080p",
   "pourquoi": "Une image bien plus nette en visio que la caméra intégrée d'un ordinateur portable.",
   "tags": [
@@ -193,7 +197,9 @@
    "b100",
    "teletravail",
    "tech"
-  ]
+  ],
+  "asin": "B006A2Q81M",
+  "modele": "Logitech C920 HD Pro"
  },
  {
   "nom": "Ampoules connectées (lot)",
@@ -243,7 +249,9 @@
    "grandsparents",
    "valentin",
    "perso"
-  ]
+  ],
+  "asin": "B0BBMX16RG",
+  "modele": "Canon Selphy CP1500"
  },
  {
   "nom": "Mini drone pour débutant",
@@ -274,7 +282,9 @@
    "tech",
    "grandsparents",
    "voyage"
-  ]
+  ],
+  "asin": "B0CFPWLGF2",
+  "modele": "Kindle Paperwhite 2024"
  },
  {
   "nom": "Casque à réduction de bruit",
@@ -291,12 +301,14 @@
    "tech",
    "valentin",
    "voyage"
-  ]
+  ],
+  "asin": "B0C6KFZC9Z",
+  "modele": "Soundcore Space One"
  },
  {
   "nom": "Montre connectée",
   "icone": "montre",
-  "prix": "≈ 100 à 200 €",
+  "prix": "≈ 80 à 200 €",
   "recherche": "montre connectée",
   "pourquoi": "Notifications, sport, paiement sans contact sur certains modèles. Vérifiez qu'elle est compatible avec son téléphone.",
   "tags": [
@@ -306,7 +318,9 @@
    "noel",
    "tech",
    "valentin"
-  ]
+  ],
+  "asin": "B0F8PDC2Y7",
+  "modele": "Amazfit Bip 6"
  },
  {
   "nom": "Abonnement musique ou streaming",
