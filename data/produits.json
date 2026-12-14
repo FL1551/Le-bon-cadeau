@@ -13,7 +13,9 @@
    "teletravail",
    "noel",
    "tech"
-  ]
+  ],
+  "asin": "B089B6ZJ22",
+  "modele": "Tapo P100"
  },
  {
   "nom": "Veilleuse ou lampe LED d'ambiance",
@@ -46,7 +48,9 @@
    "tech",
    "voyage",
    "secretsanta"
-  ]
+  ],
+  "asin": "B0GJTCB2QM",
+  "modele": "Apple AirTag, pour iPhone"
  },
  {
   "nom": "Batterie externe 10 000 mAh",
@@ -63,7 +67,9 @@
    "noel",
    "tech"
   ],
-  "badge": "Coup de cœur"
+  "badge": "Coup de cœur",
+  "asin": "B08JTQ66K7",
+  "modele": "INIU 10 000 mAh 22,5 W"
  },
  {
   "nom": "Ruban LED gaming",
@@ -83,7 +89,7 @@
  {
   "nom": "Écouteurs sans fil d'entrée de gamme",
   "icone": "casque",
-  "prix": "≈ 25 à 50 €",
+  "prix": "≈ 20 à 50 €",
   "recherche": "écouteurs sans fil bluetooth",
   "pourquoi": "Il existe d'excellentes marques à petit prix. Regardez l'autonomie et la qualité du boîtier.",
   "tags": [
@@ -93,14 +99,16 @@
    "derniere",
    "noel",
    "tech"
-  ]
+  ],
+  "asin": "B0BTYCRJSS",
+  "modele": "Soundcore P20i"
  },
  {
   "nom": "Enceinte Bluetooth étanche",
   "icone": "son",
   "prix": "≈ 35 à 60 €",
   "recherche": "enceinte bluetooth étanche",
-  "pourquoi": "Elle va partout : à la douche, à la plage, en randonnée. Visez une protection IP67.",
+  "pourquoi": "Elle va partout : à la douche, à la plage, en randonnée. Visez une protection IPX7 ou IP67.",
   "tags": [
    "b50",
    "b100",
@@ -109,7 +117,9 @@
    "noel",
    "tech"
   ],
-  "badge": "Coup de cœur"
+  "badge": "Coup de cœur",
+  "asin": "B09945VHGG",
+  "modele": "Soundcore 3, étanche IPX7"
  },
  {
   "nom": "Chargeur sans fil 3 en 1",
@@ -139,7 +149,9 @@
    "homme",
    "noel",
    "tech"
-  ]
+  ],
+  "asin": "B0FBWG7S2Y",
+  "modele": "Xiaomi Smart Band 11 Active"
  },
  {
   "nom": "Manette sans fil pour PC",
@@ -212,7 +224,9 @@
    "tech",
    "valentin"
   ],
-  "badge": "Coup de cœur"
+  "badge": "Coup de cœur",
+  "asin": "B0BYZG4M7C",
+  "modele": "Fujifilm Instax Mini 12 avec 20 photos"
  },
  {
   "nom": "Imprimante photo portable",
@@ -484,7 +498,9 @@
    "derniere",
    "noel"
   ],
-  "badge": "Coup de cœur"
+  "badge": "Coup de cœur",
+  "asin": "B0F9B3SJPR",
+  "modele": "Just One, version française"
  },
  {
   "nom": "Puzzle de 1 000 pièces",
@@ -573,7 +589,9 @@
    "tech",
    "noel"
   ],
-  "badge": "Coup de cœur"
+  "badge": "Coup de cœur",
+  "asin": "B0BTL15PW2",
+  "modele": "Cadre Frameo 10,1 pouces"
  },
  {
   "nom": "Plaid chauffant",
@@ -715,7 +733,9 @@
    "jeux",
    "noel"
   ],
-  "badge": "Coup de cœur"
+  "badge": "Coup de cœur",
+  "asin": "B083YMLDQR",
+  "modele": "Geomag Rainbow, 72 pièces"
  },
  {
   "nom": "Kit d'expériences scientifiques",
@@ -996,7 +1016,9 @@
    "voyage",
    "original"
   ],
-  "badge": "Coup de cœur"
+  "badge": "Coup de cœur",
+  "asin": "B003NCIPS6",
+  "modele": "Luckies, la carte originale"
  },
  {
   "nom": "Globe terrestre lumineux",
