@@ -2,6 +2,17 @@
 
 Ce fichier décrit comment ajouter des produits et des pages. Il sert aux mises à jour faites à la main comme aux mises à jour automatiques.
 
+## Règle permanente : toujours une fiche produit précise
+
+Chaque nouvelle idée vendue sur Amazon DOIT avoir un `"asin"` et un `"modele"` : le bouton doit mener directement à la fiche du produit, jamais à une simple recherche. Pour choisir le produit (recherche web limitée au domaine amazon.fr) :
+
+1. **Les mieux notés** : de préférence 4,3/5 ou plus, avec un grand nombre d'évaluations (plusieurs centaines au minimum).
+2. **Les plus populaires** : badges « N°1 des ventes » ou « Choix d'Amazon », nombre d'achats récents élevé, marque connue.
+3. **Le meilleur rapport qualité-prix** : prix cohérent avec la fourchette de l'idée ; entre deux produits équivalents, prendre le moins cher.
+4. Fiche en français, produit neuf et disponible (pas « Actuellement indisponible », pas reconditionné ni d'occasion, pas de version étrangère pour les jeux et livres).
+
+Si aucun produit ne remplit ces critères, ne pas ajouter l'idée (plutôt que de la publier sans fiche précise).
+
 ## Où se trouve quoi
 
 | Fichier | Contenu | Qui le modifie |
