@@ -1856,5 +1856,79 @@
   ],
   "asin": "B07NQDHC7S",
   "modele": "Amazon Echo Studio"
+ },
+ {
+  "nom": "Manteau imperméable pour chien",
+  "icone": "patte",
+  "prix": "≈ 20 à 40 €",
+  "recherche": "manteau imperméable chien",
+  "pourquoi": "Pour les promenades sous la pluie ou dans le froid. Mesurez le dos du chien, du cou à la base de la queue, avant de choisir la taille.",
+  "tags": [
+   "b30",
+   "b50",
+   "animaux",
+   "noel"
+  ]
+ },
+ {
+  "nom": "Station de charge pour manettes",
+  "icone": "jeu",
+  "prix": "≈ 20 à 35 €",
+  "recherche": "station charge manette",
+  "pourquoi": "Fini les manettes à plat au milieu d'une partie. Vérifiez qu'elle est compatible avec la console de la personne.",
+  "tags": [
+   "b30",
+   "b50",
+   "gamer",
+   "ado",
+   "tech",
+   "secretsanta"
+  ]
+ },
+ {
+  "nom": "Affiche du ciel étoilé d'une date",
+  "icone": "coeur",
+  "prix": "≈ 20 à 45 €",
+  "recherche": "carte ciel étoilé personnalisée",
+  "pourquoi": "La position des étoiles le soir d'une rencontre, d'un mariage ou d'une naissance. Un joli souvenir à encadrer pour la Saint-Valentin.",
+  "tags": [
+   "b30",
+   "b50",
+   "perso",
+   "valentin",
+   "original",
+   "femme"
+  ]
+ },
+ {
+  "nom": "Corde à sauter avec compteur",
+  "icone": "gourde",
+  "prix": "≈ 15 à 30 €",
+  "recherche": "corde à sauter compteur",
+  "pourquoi": "Un entraînement complet qui tient dans un sac. Le compteur de sauts motive à progresser, à la maison comme en salle.",
+  "tags": [
+   "b20",
+   "b30",
+   "sport",
+   "ado",
+   "homme",
+   "secretsanta"
+  ]
+ },
+ {
+  "nom": "Kit pour créer son terrarium",
+  "icone": "plante",
+  "prix": "≈ 20 à 40 €",
+  "recherche": "kit terrarium plantes",
+  "pourquoi": "Un petit jardin sous verre à composer soi-même, qui demande très peu d'arrosage. Une activité apaisante et une jolie déco ensuite.",
+  "tags": [
+   "b30",
+   "b50",
+   "nature",
+   "ecolo",
+   "original",
+   "maison",
+   "femme"
+  ]
  }
 ]
