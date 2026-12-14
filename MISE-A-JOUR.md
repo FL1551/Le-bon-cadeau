@@ -61,7 +61,7 @@ Ajouter un objet à la liste de `data/produits.json` :
 node outils/verifier.js
 ```
 
-Il doit afficher « OK ». GitHub relance le même contrôle à chaque publication (.github/workflows/publier.yml) et annule la mise en ligne s'il trouve une erreur.
+Il doit afficher « OK ». Netlify relance le même contrôle à chaque publication (netlify.toml) et annule la mise en ligne s'il trouve une erreur. Chaque publication coûte 15 crédits Netlify : regrouper les modifications en un seul envoi.
 
 ## Calendrier des pages saisonnières
 
