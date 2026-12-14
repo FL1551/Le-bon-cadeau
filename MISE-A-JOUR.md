@@ -30,6 +30,7 @@ Ajouter un objet à la liste de `data/produits.json` :
 ```
 
 - **Icônes disponibles :** casque, son, montre, batt, photo, lampe, jeu, livre, cam, maison, tasse, de, flacon, gourde, plaid, plante, patte, valise, coeur, crayon, velo, drone.
+- **Produit Amazon précis (facultatif) :** `"asin": "B0XXXXXXXX"` (10 caractères, visibles dans l'adresse amazon.fr/dp/B0XXXXXXXX). Le bouton mène alors directement à la fiche produit avec l'identifiant d'affiliation. Sans asin, le bouton mène à une recherche Amazon. Ne jamais inventer un asin : uniquement ceux fournis par l'utilisateur ou vérifiés.
 - **Badge (facultatif) :** `"badge": "Coup de cœur"`. Les produits avec badge s'affichent en premier. En garder environ 1 sur 6.
 - **Tags de budget (au moins un) :** b20, b30, b50, b100, b200. Mettre tous les budgets dont le plafond couvre la fourchette.
 - **Tags de page :** homme, femme, ado, enfant, grandsparents, gamer, teletravail, secretsanta, tech, maison, beaute, sport, jeux, gourmand, voyage, nature, animaux, ecolo, perso, original, valentin, noel, derniere.

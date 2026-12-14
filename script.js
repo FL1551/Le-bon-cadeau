@@ -42,10 +42,11 @@ const LEGP={mentions:'/mentions-legales/',transparence:'/transparence/',methode:
 const PATH=k=>k==='accueil'?'/':(LEGP[k]||'/idees-cadeaux/'+k+'/');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const amz=q=>'https://www.amazon.fr/s?k='+encodeURIComponent(q)+(AFF.amazonTag?'&tag='+encodeURIComponent(AFF.amazonTag):'');
+const amzP=a=>'https://www.amazon.fr/dp/'+a+'?tag='+encodeURIComponent(AFF.amazonTag);
 const fnac=q=>'https://www.fnac.com/SearchResult/ResultList.aspx?Search='+encodeURIComponent(q);
 const darty=q=>'https://www.darty.com/nav/recherche?text='+encodeURIComponent(q);
 const L=(u,t,c)=>'<a class="btn'+(c?' '+c:'')+'" href="'+esc(u)+'" target="_blank" rel="sponsored nofollow noopener">'+t+'</a>';
-const card=x=>'<article class="card"><div class="ic"><svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true">'+(I[x.ic]||I.maison)+'</svg></div>'+(x.b?'<span class="badge">'+esc(x.b)+'</span>':'')+'<h3>'+esc(x.n)+'</h3><div class="price">'+esc(x.p)+'</div><p>'+esc(x.w)+'</p><div class="shops">'+L(amz(x.q),'Voir sur Amazon')+L(fnac(x.q),'Fnac','o')+(/\b(tech|maison)\b/.test(x.t)?L(darty(x.q),'Darty','o'):'')+'</div></article>';
+const card=x=>'<article class="card"><div class="ic"><svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true">'+(I[x.ic]||I.maison)+'</svg></div>'+(x.b?'<span class="badge">'+esc(x.b)+'</span>':'')+'<h3>'+esc(x.n)+'</h3><div class="price">'+esc(x.p)+'</div><p>'+esc(x.w)+'</p><div class="shops">'+(x.a?L(amzP(x.a),'Voir le produit sur Amazon'):L(amz(x.q),'Voir les modèles sur Amazon'))+L(fnac(x.q),'Fnac','o')+(/\b(tech|maison)\b/.test(x.t)?L(darty(x.q),'Darty','o'):'')+'</div></article>';
 
 const $=id=>document.getElementById(id);
 $('btiles').innerHTML=[['budget-20','20 €'],['budget-30','30 €'],['budget-50','50 €'],['budget-100','100 €'],['budget-200','200 €']].map(([h,v])=>'<a class="tile" href="'+PATH(h)+'">Moins de<span>'+v+'</span></a>').join('');
@@ -92,7 +93,7 @@ addEventListener('keydown',e=>{if(e.key==='Escape'&&document.body.classList.cont
  try{
   const get=async f=>{const r=await fetch(f,{cache:"no-cache"});if(!r.ok)throw new Error(f);return r.json()};
   const d=window.DATA||{produits:await get("/data/produits.json"),pages:await get("/data/pages.json")};
-  P=d.produits.map(x=>({n:x.nom,ic:x.icone,p:x.prix,q:x.recherche,w:x.pourquoi,t:x.tags.join(" "),b:x.badge||''})).sort((a,b)=>(b.b?1:0)-(a.b?1:0));
+  P=d.produits.map(x=>({n:x.nom,ic:x.icone,p:x.prix,q:x.recherche,w:x.pourquoi,t:x.tags.join(" "),b:x.badge||'',a:x.asin||''})).sort((a,b)=>(b.b?1:0)-(a.b?1:0));
   for(const [k,v] of Object.entries(d.pages))PG[k]={h:v.titre,i:v.intro,f:v.filtre,l:v.sousTitre,c:v.conseils||[]};
   CUR=PG.accueil;
   /* Anciennes adresses en #rubrique : redirection vers la vraie page */
