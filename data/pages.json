@@ -306,16 +306,5 @@
    "En cas de doute, choisissez des couleurs neutres qui vont avec tout.",
    "Vérifiez les conditions de retour ou d'échange avant d'acheter."
   ]
- },
- "sorties": {
-  "titre": "Idées cadeaux sorties et événements",
-  "intro": "Concerts, matchs, spectacles ou parcs d'attractions : offrez un moment à vivre plutôt qu'un objet.",
-  "filtre": "sorties",
-  "sousTitre": "Sorties et événements",
-  "conseils": [
-   "Achetez uniquement sur une billetterie officielle ou chez un revendeur agréé, pour éviter les faux billets.",
-   "Vérifiez la date, le lieu et si le billet est nominatif avant d'offrir.",
-   "Si vous n'êtes pas sûr de la date, un coffret ou une carte cadeau laisse la personne choisir."
-  ]
  }
 }

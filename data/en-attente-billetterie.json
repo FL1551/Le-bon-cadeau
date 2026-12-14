@@ -1,0 +1,91 @@
+{
+ "note": "Rubrique Sorties et événements mise de côté en attendant l'acceptation des programmes de billetterie (Fnac Spectacles, BilletReduc sur Awin ; Ticketmaster sur Impact). Pour la réactiver : remettre la page dans pages.json, les idées dans produits.json, le tag « sorties » sur Coffret cadeau expérience, Écharpe de supporter et Bouchons d'oreilles pour concert, et les liens du menu et du pied de page.",
+ "page": {
+  "titre": "Idées cadeaux sorties et événements",
+  "intro": "Concerts, matchs, spectacles ou parcs d'attractions : offrez un moment à vivre plutôt qu'un objet.",
+  "filtre": "sorties",
+  "sousTitre": "Sorties et événements",
+  "conseils": [
+   "Achetez uniquement sur une billetterie officielle ou chez un revendeur agréé, pour éviter les faux billets.",
+   "Vérifiez la date, le lieu et si le billet est nominatif avant d'offrir.",
+   "Si vous n'êtes pas sûr de la date, un coffret ou une carte cadeau laisse la personne choisir."
+  ]
+ },
+ "idees": [
+  {
+   "nom": "Billets de concert",
+   "icone": "son",
+   "prix": "Prix selon l'événement",
+   "recherche": "billets concert",
+   "pourquoi": "Offrir le concert d'un artiste qu'il ou elle adore, c'est offrir un souvenir. Vérifiez la date, la ville et si les billets sont nominatifs.",
+   "tags": [
+    "b50",
+    "b100",
+    "b200",
+    "sorties",
+    "noel",
+    "valentin",
+    "ado"
+   ],
+   "lien": "https://www.fnacspectacles.com/",
+   "boutique": "Fnac Spectacles",
+   "prog": "fnacspectacles",
+   "badge": "Coup de cœur"
+  },
+  {
+   "nom": "Places pour un événement sportif",
+   "icone": "gourde",
+   "prix": "Prix selon l'événement",
+   "recherche": "billets match",
+   "pourquoi": "Un match de foot, de rugby ou une compétition à vivre au stade. Achetez uniquement sur la billetterie officielle ou chez un revendeur agréé.",
+   "tags": [
+    "b50",
+    "b100",
+    "b200",
+    "sorties",
+    "sport",
+    "homme",
+    "noel"
+   ],
+   "lien": "https://www.ticketmaster.fr/",
+   "boutique": "Ticketmaster",
+   "prog": "ticketmaster"
+  },
+  {
+   "nom": "Spectacle d'humour ou pièce de théâtre",
+   "icone": "de",
+   "prix": "Prix selon le spectacle",
+   "recherche": "places théâtre humour",
+   "pourquoi": "Une soirée à deux ou entre amis pour bien rire. Les places à tarif réduit partent vite : réservez tôt.",
+   "tags": [
+    "b30",
+    "b50",
+    "b100",
+    "sorties",
+    "valentin",
+    "grandsparents"
+   ],
+   "lien": "https://www.billetreduc.com/",
+   "boutique": "BilletReduc",
+   "prog": "billetreduc"
+  },
+  {
+   "nom": "Billets pour un parc d'attractions",
+   "icone": "drone",
+   "prix": "Prix selon le parc",
+   "recherche": "billets parc attractions",
+   "pourquoi": "Une journée de sensations en famille. Comparez les billets datés et les billets ouverts, plus souples.",
+   "tags": [
+    "b50",
+    "b100",
+    "b200",
+    "sorties",
+    "enfant",
+    "ado"
+   ],
+   "lien": "https://www.fnacspectacles.com/",
+   "boutique": "Fnac Spectacles",
+   "prog": "fnacspectacles"
+  }
+ ]
+}
