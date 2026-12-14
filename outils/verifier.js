@@ -18,6 +18,7 @@ const BUDGETS = ["b20", "b30", "b50", "b100", "b200"];
 const filtres = pages ? Object.values(pages).map(p => p.filtre) : [];
 const TAGS_CONNUS = new Set([...BUDGETS, ...filtres, "derniere", "noel"]);
 
+if (script.includes("__EMAIL__")) erreurs.push("L'adresse e-mail de contact n'est pas encore renseignée dans les mentions légales");
 if (!/amazonTag:'leboncadeau0e-21'/.test(script)) erreurs.push("L'identifiant Amazon leboncadeau0e-21 a disparu de script.js");
 
 if (Array.isArray(produits)) {

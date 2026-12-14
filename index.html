@@ -5,9 +5,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Le Bon Cadeau</title>
 <meta name="claude:search" content="Site d'affiliation d'idées cadeaux en français, organisé par budget, par personne, par occasion et par univers (high-tech, maison, beauté, sport, gourmand, voyage, nature, animaux, personnalisé). On y parcourt des sélections de high-tech, maison, beauté, sport et jeux, d'audio et d'objets connectés avec des boutons vers Amazon, Fnac et Darty. Style blog de guides d'achat, vert sapin et blanc avec une illustration de cadeaux.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="preload" href="polices/outfit-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="polices/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:Outfit;font-weight:600;font-style:normal;font-display:swap;src:url(polices/outfit-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Outfit;font-weight:700;font-style:normal;font-display:swap;src:url(polices/outfit-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:400;font-style:normal;font-display:swap;src:url(polices/inter-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:600;font-style:normal;font-display:swap;src:url(polices/inter-latin-600-normal.woff2) format("woff2")}
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1512);--ink:light-dark(#14201b,#e9f0ec);--mut:light-dark(#4b5b54,#a9b8b0);--card:light-dark(#f3f6f4,#17221d);--line:light-dark(#dde5e0,#26332d);--fir:#0f3d2e;--snow:#f6faf8;--red:#e23b3b;--gold:#f2c14e}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
