@@ -10,7 +10,7 @@ Ce fichier décrit comment ajouter des produits et des pages. Il sert aux mises 
 | `data/pages.json` | Les pages (titre, introduction, filtre) | Ajout de pages |
 | `index.html` | Structure, menu, pied de page | Rarement (nouveau lien de menu) |
 | `script.js` | Affichage, recherche, icônes, identifiant Amazon | Rarement |
-| `_headers` | Règles de sécurité | Ne pas toucher |
+| `_headers` et balise CSP dans `index.html` | Règles de sécurité | Ne pas toucher |
 | `outils/verifier.js` | Contrôle avant publication | Ne pas toucher |
 
 ## Ajouter un produit
@@ -61,7 +61,7 @@ Ajouter un objet à la liste de `data/produits.json` :
 node outils/verifier.js
 ```
 
-Il doit afficher « OK ». Netlify relance le même contrôle à chaque publication et annule la mise en ligne s'il trouve une erreur.
+Il doit afficher « OK ». GitHub relance le même contrôle à chaque publication (.github/workflows/publier.yml) et annule la mise en ligne s'il trouve une erreur.
 
 ## Calendrier des pages saisonnières
 
