@@ -131,7 +131,7 @@
  },
  "beaute": {
   "titre": "Idées cadeaux beauté et bien-être",
-  "intro": "Des coffrets et des objets pour prendre soin de soi, pour elle comme pour lui.",
+  "intro": "Coffrets, parfums, maquillage et soins : des cadeaux pour prendre soin de soi, pour elle comme pour lui.",
   "filtre": "beaute",
   "sousTitre": "Beauté et bien-être"
  },
@@ -261,6 +261,61 @@
    "Commandez tôt : la personnalisation demande souvent 3 à 10 jours.",
    "Relisez deux fois l'orthographe des prénoms et des dates avant de valider.",
    "Choisissez une photo nette et lumineuse pour un meilleur rendu."
+  ]
+ },
+ "sport-maison": {
+  "titre": "Idées cadeaux sport à la maison",
+  "intro": "Des accessoires pour bouger chez soi, sans salle de sport ni abonnement : musculation, cardio, gainage et récupération.",
+  "filtre": "sportmaison",
+  "sousTitre": "Sport à la maison",
+  "conseils": [
+   "Partez du niveau de la personne : un débutant préfère un accessoire simple qu'il utilisera vraiment.",
+   "Vérifiez la place disponible : les modèles pliables se rangent facilement.",
+   "Ajoutez une gourde ou un tapis pour un cadeau complet."
+  ]
+ },
+ "livres": {
+  "titre": "Idées cadeaux livres",
+  "intro": "Cuisine, bande dessinée, voyage, jeux ou jeunesse : des livres à offrir pour tous les âges et toutes les envies.",
+  "filtre": "livres",
+  "sousTitre": "Livres",
+  "conseils": [
+   "Regardez ce qu'il ou elle lit déjà pour rester dans ses goûts.",
+   "Un beau livre illustré fait un cadeau plus marquant qu'un format poche.",
+   "Glissez un mot sur la page de garde : c'est ce qui rend un livre inoubliable."
+  ]
+ },
+ "hygiene": {
+  "titre": "Idées cadeaux hygiène et soin",
+  "intro": "Brosse à dents électrique, tondeuse, épilateur ou coussin chauffant : des cadeaux utiles au quotidien, pour elle comme pour lui.",
+  "filtre": "hygiene",
+  "sousTitre": "Hygiène et soin",
+  "conseils": [
+   "Privilégiez les appareils rechargeables et faciles à nettoyer.",
+   "Vérifiez le prix des accessoires de rechange (brossettes, têtes de rasoir).",
+   "Pour un appareil très personnel, assurez-vous que la personne en a envie."
+  ]
+ },
+ "mode": {
+  "titre": "Idées cadeaux mode et accessoires",
+  "intro": "Écharpes, gants, bijoux, montres ou chaussons : des accessoires faciles à offrir, sans risque de se tromper de taille.",
+  "filtre": "mode",
+  "sousTitre": "Mode et accessoires",
+  "conseils": [
+   "Les accessoires évitent les erreurs de taille, contrairement aux vêtements.",
+   "En cas de doute, choisissez des couleurs neutres qui vont avec tout.",
+   "Vérifiez les conditions de retour ou d'échange avant d'acheter."
+  ]
+ },
+ "sorties": {
+  "titre": "Idées cadeaux sorties et événements",
+  "intro": "Concerts, matchs, spectacles ou parcs d'attractions : offrez un moment à vivre plutôt qu'un objet.",
+  "filtre": "sorties",
+  "sousTitre": "Sorties et événements",
+  "conseils": [
+   "Achetez uniquement sur une billetterie officielle ou chez un revendeur agréé, pour éviter les faux billets.",
+   "Vérifiez la date, le lieu et si le billet est nominatif avant d'offrir.",
+   "Si vous n'êtes pas sûr de la date, un coffret ou une carte cadeau laisse la personne choisir."
   ]
  }
 }

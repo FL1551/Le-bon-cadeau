@@ -35,6 +35,7 @@ if (Array.isArray(produits)) {
     }
     if (p.asin !== undefined && !/^[A-Z0-9]{10}$/.test(p.asin)) erreurs.push(`${id} : « asin » doit faire 10 caractères (lettres majuscules et chiffres), comme B0ABC12345`);
     if (p.modele !== undefined && (typeof p.modele !== "string" || !p.modele.trim() || !p.asin)) erreurs.push(`${id} : « modele » doit être un texte non vide et aller avec un « asin »`);
+    if (p.lien !== undefined && (!/^https:\/\//.test(p.lien) || !p.boutique)) erreurs.push(`${id} : « lien » doit commencer par https:// et aller avec « boutique »`);
     if (noms.has(p.nom)) erreurs.push(`${id} : nom en double`);
     noms.add(p.nom);
     if (/\b\d+([.,]\d+)?\s*(étoiles|\/5)\b|avis client/i.test(p.pourquoi || "")) erreurs.push(`${id} : pas de note ni d'avis inventé dans le texte`);

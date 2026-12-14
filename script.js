@@ -1,6 +1,6 @@
 {
 /* Réglages : collez ici vos identifiants d'affiliation */
-const AFF={amazonTag:'leboncadeau0e-21',awinId:'3187555',fnac:{mid:'12665',actif:false},darty:{mid:'7735',actif:false}};
+const AFF={amazonTag:'leboncadeau0e-21',awinId:'3187555',fnac:{mid:'12665',actif:false},darty:{mid:'7735',actif:false},fnacspectacles:{mid:'12494',actif:false},billetreduc:{mid:'20796',actif:false}};
 /* Boutons Fnac et Darty masqués tant que « actif » vaut false. Pour les afficher une fois le programme accepté sur Awin : vérifier « mid » (identifiant annonceur) et passer « actif » à true */
 
 const I={
@@ -25,6 +25,9 @@ const I={
  coeur:'<path d="M24 40S8 30 8 18a8 8 0 0 1 16-2 8 8 0 0 1 16 2c0 12-16 22-16 22z" fill="#fff"/>',
  crayon:'<path d="M10 38l4-12 18-18 8 8-18 18z" fill="#fff"/><path d="M10 38l4-12 8 8z" fill="#f2c14e"/>',
  velo:'<circle cx="13" cy="32" r="7" fill="none" stroke="#fff" stroke-width="3"/><circle cx="35" cy="32" r="7" fill="none" stroke="#fff" stroke-width="3"/><path d="M13 32l8-14h10l4 14M21 18l-3-6h-4" fill="none" stroke="#fff" stroke-width="3"/>',
+ haltere:'<rect x="6" y="18" width="6" height="12" rx="2" fill="#fff"/><rect x="36" y="18" width="6" height="12" rx="2" fill="#fff"/><rect x="12" y="14" width="5" height="20" rx="2" fill="#fff"/><rect x="31" y="14" width="5" height="20" rx="2" fill="#fff"/><rect x="17" y="22" width="14" height="4" fill="#fff"/>',
+ tshirt:'<path d="M17 8l-10 6 4 8 4-2v20h18V20l4 2 4-8-10-6c-1 3-4 5-7 5s-6-2-7-5z" fill="#fff"/>',
+ brosse:'<rect x="21" y="16" width="6" height="26" rx="3" fill="#fff"/><rect x="19" y="6" width="10" height="12" rx="3" fill="#fff"/><path d="M21 8h6M21 11h6M21 14h6" stroke="#0f3d2e" stroke-width="1.5"/>',
  drone:'<rect x="18" y="20" width="12" height="8" rx="3" fill="#fff"/><path d="M18 22L9 14M30 22l9-8M18 26l-9 8M30 26l9 8" stroke="#fff" stroke-width="3"/><circle cx="9" cy="14" r="4" fill="#fff"/><circle cx="39" cy="14" r="4" fill="#fff"/><circle cx="9" cy="34" r="4" fill="#fff"/><circle cx="39" cy="34" r="4" fill="#fff"/>'
 };
 
@@ -45,14 +48,15 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const amz=q=>'https://www.amazon.fr/s?k='+encodeURIComponent(q)+(AFF.amazonTag?'&tag='+encodeURIComponent(AFF.amazonTag):'');
 const amzP=a=>'https://www.amazon.fr/dp/'+a+'?tag='+encodeURIComponent(AFF.amazonTag);
 const awin=(m,u)=>m.actif?'https://www.awin1.com/cread.php?awinmid='+m.mid+'&awinaffid='+AFF.awinId+'&ued='+encodeURIComponent(u):u;
+const lienP=x=>AFF[x.pr]&&AFF[x.pr].mid?awin(AFF[x.pr],x.li):x.li;
 const fnac=q=>awin(AFF.fnac,'https://www.fnac.com/SearchResult/ResultList.aspx?Search='+encodeURIComponent(q));
 const darty=q=>awin(AFF.darty,'https://www.darty.com/nav/recherche?text='+encodeURIComponent(q));
 const L=(u,t,c)=>'<a class="btn'+(c?' '+c:'')+'" href="'+esc(u)+'" target="_blank" rel="sponsored nofollow noopener">'+t+'</a>';
-const card=x=>'<article class="card"><div class="ic"><svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true">'+(I[x.ic]||I.maison)+'</svg></div>'+(x.b?'<span class="badge">'+esc(x.b)+'</span>':'')+'<h3>'+esc(x.n)+'</h3>'+(x.m?'<div class="pick">Notre choix : '+esc(x.m)+'</div>':'')+'<div class="price">'+esc(x.p)+'</div><p>'+esc(x.w)+'</p><div class="shops">'+(x.a?L(amzP(x.a),'Voir le produit sur Amazon'):L(amz(x.q),'Voir les modèles sur Amazon'))+(AFF.fnac.actif?L(fnac(x.q),'Fnac','o'):'')+(AFF.darty.actif&&/\b(tech|maison)\b/.test(x.t)?L(darty(x.q),'Darty','o'):'')+'</div></article>';
+const card=x=>'<article class="card"><div class="ic"><svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true">'+(I[x.ic]||I.maison)+'</svg></div>'+(x.b?'<span class="badge">'+esc(x.b)+'</span>':'')+'<h3>'+esc(x.n)+'</h3>'+(x.m?'<div class="pick">Notre choix : '+esc(x.m)+'</div>':'')+'<div class="price">'+esc(x.p)+'</div><p>'+esc(x.w)+'</p><div class="shops">'+(x.li?L(lienP(x),'Voir sur '+esc(x.bo)):x.a?L(amzP(x.a),'Voir le produit sur Amazon'):L(amz(x.q),'Voir les modèles sur Amazon'))+(AFF.fnac.actif?L(fnac(x.q),'Fnac','o'):'')+(AFF.darty.actif&&/\b(tech|maison)\b/.test(x.t)?L(darty(x.q),'Darty','o'):'')+'</div></article>';
 
 const $=id=>document.getElementById(id);
 $('btiles').innerHTML=[['budget-20','20 €'],['budget-30','30 €'],['budget-50','50 €'],['budget-100','100 €'],['budget-200','200 €']].map(([h,v])=>'<a class="tile" href="'+PATH(h)+'">Moins de<span>'+v+'</span></a>').join('');
-$('utiles').innerHTML=[['tech','High-tech'],['maison','Maison et cuisine'],['beaute','Beauté et bien-être'],['sport','Sport et plein air'],['jeux','Jeux et loisirs'],['gourmand','Gourmand'],['voyage','Voyage'],['nature','Nature et jardin'],['animaux','Animaux'],['ecolo','Écolo'],['personnalise','Personnalisé'],['original','Original']].map(([h,v])=>'<a class="tile" href="'+PATH(h)+'">'+v+'</a>').join('');
+$('utiles').innerHTML=[['tech','High-tech'],['maison','Maison et cuisine'],['beaute','Beauté et bien-être'],['sport','Sport et plein air'],['jeux','Jeux et loisirs'],['gourmand','Gourmand'],['voyage','Voyage'],['nature','Nature et jardin'],['animaux','Animaux'],['ecolo','Écolo'],['personnalise','Personnalisé'],['original','Original'],['sport-maison','Sport à la maison'],['livres','Livres'],['hygiene','Hygiène et soin'],['mode','Mode'],['sorties','Sorties et événements']].map(([h,v])=>'<a class="tile" href="'+PATH(h)+'">'+v+'</a>').join('');
 $('ptiles').innerHTML=[['homme','Homme'],['femme','Femme'],['ado','Ado'],['gamer','Gamer'],['enfant','Enfant'],['grands-parents','Grands-parents'],['teletravail','Télétravail'],['secret-santa','Secret Santa'],['saint-valentin','Saint-Valentin'],['derniere-minute','Dernière minute']].map(([h,v])=>'<a class="tile" href="'+PATH(h)+'">'+v+'</a>').join('');
 
 let CUR=PG.accueil,B='';
@@ -95,7 +99,7 @@ addEventListener('keydown',e=>{if(e.key==='Escape'&&document.body.classList.cont
  try{
   const get=async f=>{const r=await fetch(f,{cache:"no-cache"});if(!r.ok)throw new Error(f);return r.json()};
   const d=window.DATA||{produits:await get("/data/produits.json"),pages:await get("/data/pages.json")};
-  P=d.produits.map(x=>({n:x.nom,ic:x.icone,p:x.prix,q:x.recherche,w:x.pourquoi,t:x.tags.join(" "),b:x.badge||'',a:x.asin||'',m:x.modele||''})).sort((a,b)=>(b.b?1:0)-(a.b?1:0));
+  P=d.produits.map(x=>({n:x.nom,ic:x.icone,p:x.prix,q:x.recherche,w:x.pourquoi,t:x.tags.join(" "),b:x.badge||'',a:x.asin||'',m:x.modele||'',li:x.lien||'',bo:x.boutique||'',pr:x.prog||''})).sort((a,b)=>(b.b?1:0)-(a.b?1:0));
   for(const [k,v] of Object.entries(d.pages))PG[k]={h:v.titre,i:v.intro,f:v.filtre,l:v.sousTitre,c:v.conseils||[]};
   CUR=PG.accueil;
   /* Anciennes adresses en #rubrique : redirection vers la vraie page */

@@ -291,7 +291,8 @@
    "noel",
    "tech",
    "grandsparents",
-   "voyage"
+   "voyage",
+   "livres"
   ],
   "asin": "B0CFPWLGF2",
   "modele": "Kindle Paperwhite 2024"
@@ -435,7 +436,8 @@
    "b50",
    "homme",
    "beaute",
-   "noel"
+   "noel",
+   "hygiene"
   ],
   "asin": "B0FLNMHH2C",
   "modele": "Beardburys coffret barbe"
@@ -470,7 +472,8 @@
    "femme",
    "sport",
    "beaute",
-   "noel"
+   "noel",
+   "sportmaison"
   ],
   "asin": "B089Y1L5DW",
   "modele": "RENPHO R3"
@@ -506,7 +509,8 @@
    "b50",
    "femme",
    "sport",
-   "beaute"
+   "beaute",
+   "sportmaison"
   ],
   "asin": "B0CYC66G2C",
   "modele": "PROIRON tapis 10 mm"
@@ -771,7 +775,8 @@
    "b20",
    "b30",
    "valentin",
-   "perso"
+   "perso",
+   "livres"
   ],
   "asin": "B09HFV3XYH",
   "modele": "Tout sur Nous (livre à remplir)"
@@ -927,7 +932,8 @@
    "b30",
    "b50",
    "perso",
-   "enfant"
+   "enfant",
+   "livres"
   ],
   "badge": "Coup de cœur"
  },
@@ -974,7 +980,8 @@
    "b20",
    "b30",
    "secretsanta",
-   "teletravail"
+   "teletravail",
+   "livres"
   ],
   "asin": "B002CVAU1Y",
   "modele": "Leuchtturm1917 A5 ligné"
@@ -1004,7 +1011,8 @@
    "b20",
    "secretsanta",
    "original",
-   "derniere"
+   "derniere",
+   "mode"
   ]
  },
  {
@@ -1233,7 +1241,8 @@
    "b20",
    "b30",
    "gourmand",
-   "maison"
+   "maison",
+   "livres"
   ],
   "asin": "2501184661",
   "modele": "Marabout Cuisine du monde"
@@ -1492,7 +1501,8 @@
    "b30",
    "ecolo",
    "beaute",
-   "femme"
+   "femme",
+   "hygiene"
   ],
   "asin": "B01M4JMX8H",
   "modele": "Lamazuna coffret L’Essentiel"
@@ -1570,7 +1580,8 @@
    "b50",
    "perso",
    "femme",
-   "valentin"
+   "valentin",
+   "mode"
   ],
   "badge": "Coup de cœur"
  },
@@ -1616,7 +1627,9 @@
    "b20",
    "beaute",
    "femme",
-   "voyage"
+   "voyage",
+   "hygiene",
+   "mode"
   ],
   "asin": "B089W79FW5",
   "modele": "ZIMASILK masque 100 % soie"
@@ -1632,7 +1645,8 @@
    "b30",
    "beaute",
    "femme",
-   "homme"
+   "homme",
+   "hygiene"
   ],
   "asin": "B0CKJ5VF1N",
   "modele": "marQus Solingen 5 pièces"
@@ -1649,7 +1663,8 @@
    "beaute",
    "femme",
    "homme",
-   "maison"
+   "maison",
+   "mode"
   ]
  },
  {
@@ -1661,7 +1676,8 @@
   "tags": [
    "b20",
    "b30",
-   "sport"
+   "sport",
+   "sportmaison"
   ],
   "asin": "B083KDGMK5",
   "modele": "Gritin lot de 5 bandes"
@@ -1676,7 +1692,8 @@
    "b30",
    "b50",
    "sport",
-   "beaute"
+   "beaute",
+   "sportmaison"
   ],
   "asin": "B003BP5AGA",
   "modele": "BLACKROLL Standard"
@@ -1912,7 +1929,8 @@
    "sport",
    "ado",
    "homme",
-   "secretsanta"
+   "secretsanta",
+   "sportmaison"
   ]
  },
  {
@@ -1929,6 +1947,648 @@
    "original",
    "maison",
    "femme"
+  ]
+ },
+ {
+  "nom": "Haltères réglables",
+  "icone": "haltere",
+  "prix": "≈ 30 à 80 €",
+  "recherche": "haltères réglables paire",
+  "pourquoi": "Plusieurs poids dans une seule paire, pour se muscler à la maison sans encombrer le salon.",
+  "tags": [
+   "b50",
+   "b100",
+   "sportmaison",
+   "sport",
+   "homme"
+  ]
+ },
+ {
+  "nom": "Kettlebell",
+  "icone": "haltere",
+  "prix": "≈ 15 à 35 €",
+  "recherche": "kettlebell",
+  "pourquoi": "Un seul accessoire pour travailler tout le corps en quelques minutes par jour. Choisissez 8 à 12 kg pour débuter.",
+  "tags": [
+   "b20",
+   "b30",
+   "b50",
+   "sportmaison",
+   "sport"
+  ]
+ },
+ {
+  "nom": "Barre de traction de porte",
+  "icone": "haltere",
+  "prix": "≈ 20 à 35 €",
+  "recherche": "barre de traction porte",
+  "pourquoi": "Elle se fixe sans perçage dans l'encadrement d'une porte. Vérifiez la largeur de la porte avant d'acheter.",
+  "tags": [
+   "b30",
+   "b50",
+   "sportmaison",
+   "sport",
+   "homme"
+  ]
+ },
+ {
+  "nom": "Mini stepper",
+  "icone": "haltere",
+  "prix": "≈ 40 à 80 €",
+  "recherche": "mini stepper",
+  "pourquoi": "Du cardio devant la télé, sans bruit ni grosse machine. Idéal pour bouger un peu chaque jour.",
+  "tags": [
+   "b50",
+   "b100",
+   "sportmaison",
+   "sport",
+   "femme"
+  ]
+ },
+ {
+  "nom": "Vélo d'appartement pliable",
+  "icone": "velo",
+  "prix": "≈ 120 à 200 €",
+  "recherche": "vélo d'appartement pliable",
+  "pourquoi": "Il se replie contre un mur après la séance. Parfait pour pédaler toute l'année, même quand il pleut.",
+  "tags": [
+   "b200",
+   "sportmaison",
+   "sport"
+  ]
+ },
+ {
+  "nom": "Roue abdominale",
+  "icone": "haltere",
+  "prix": "≈ 10 à 20 €",
+  "recherche": "roue abdominale",
+  "pourquoi": "Petite, pas chère et redoutablement efficace pour les abdos. Un cadeau rigolo pour un Secret Santa sportif.",
+  "tags": [
+   "b20",
+   "sportmaison",
+   "sport",
+   "secretsanta"
+  ]
+ },
+ {
+  "nom": "Ballon de gym",
+  "icone": "gourde",
+  "prix": "≈ 15 à 25 €",
+  "recherche": "ballon de gym 65 cm",
+  "pourquoi": "Pour les étirements, le gainage ou comme siège actif au bureau. Choisissez la taille selon la taille de la personne.",
+  "tags": [
+   "b20",
+   "b30",
+   "sportmaison",
+   "sport",
+   "teletravail",
+   "femme"
+  ]
+ },
+ {
+  "nom": "Livre de recettes pour débutants",
+  "icone": "livre",
+  "prix": "≈ 15 à 30 €",
+  "recherche": "livre recettes faciles débutant",
+  "pourquoi": "Des plats simples, bien expliqués, pour se lancer en cuisine sans stress. Parfait pour un étudiant ou un premier appartement.",
+  "tags": [
+   "b20",
+   "b30",
+   "livres",
+   "gourmand"
+  ]
+ },
+ {
+  "nom": "Intégrale de bande dessinée",
+  "icone": "livre",
+  "prix": "≈ 25 à 60 €",
+  "recherche": "intégrale bande dessinée",
+  "pourquoi": "Toute une série réunie en un seul beau volume, à dévorer pendant les vacances.",
+  "tags": [
+   "b30",
+   "b50",
+   "b100",
+   "livres",
+   "ado",
+   "homme",
+   "noel"
+  ]
+ },
+ {
+  "nom": "Beau livre de voyage",
+  "icone": "livre",
+  "prix": "≈ 20 à 40 €",
+  "recherche": "beau livre voyage photos",
+  "pourquoi": "De grandes photos et des idées de destinations pour rêver avant le prochain départ.",
+  "tags": [
+   "b30",
+   "b50",
+   "livres",
+   "voyage"
+  ]
+ },
+ {
+  "nom": "Livre de jeux et d'énigmes",
+  "icone": "livre",
+  "prix": "≈ 10 à 20 €",
+  "recherche": "livre énigmes adulte",
+  "pourquoi": "Casse-têtes, logique et devinettes pour faire travailler les méninges, seul ou en famille.",
+  "tags": [
+   "b20",
+   "livres",
+   "jeux",
+   "secretsanta"
+  ]
+ },
+ {
+  "nom": "Album jeunesse illustré",
+  "icone": "livre",
+  "prix": "≈ 10 à 20 €",
+  "recherche": "album jeunesse",
+  "pourquoi": "Une belle histoire à lire le soir. Vérifiez la tranche d'âge indiquée par l'éditeur.",
+  "tags": [
+   "b20",
+   "livres",
+   "enfant",
+   "noel"
+  ]
+ },
+ {
+  "nom": "Livre de développement personnel",
+  "icone": "livre",
+  "prix": "≈ 10 à 20 €",
+  "recherche": "livre développement personnel",
+  "pourquoi": "Des idées concrètes pour mieux s'organiser ou prendre soin de soi au quotidien.",
+  "tags": [
+   "b20",
+   "livres",
+   "femme",
+   "homme"
+  ]
+ },
+ {
+  "nom": "Agenda de l'année",
+  "icone": "livre",
+  "prix": "≈ 10 à 25 €",
+  "recherche": "agenda semainier 2027",
+  "pourquoi": "Un bel agenda pour bien démarrer l'année. Choisissez le format semainier ou journalier selon ses habitudes.",
+  "tags": [
+   "b20",
+   "b30",
+   "livres",
+   "teletravail",
+   "secretsanta",
+   "derniere"
+  ]
+ },
+ {
+  "nom": "Livre de coloriage anti-stress",
+  "icone": "crayon",
+  "prix": "≈ 8 à 15 €",
+  "recherche": "coloriage adulte anti stress",
+  "pourquoi": "Un moment de calme sans écran. Ajoutez une boîte de crayons de couleur pour un cadeau complet.",
+  "tags": [
+   "b20",
+   "livres",
+   "femme",
+   "grandsparents",
+   "secretsanta"
+  ]
+ },
+ {
+  "nom": "Coffret eau de toilette homme",
+  "icone": "flacon",
+  "prix": "≈ 30 à 70 €",
+  "recherche": "coffret eau de toilette homme",
+  "pourquoi": "Un parfum et ses produits assortis, joliment présentés. Si possible, choisissez une senteur qu'il porte déjà.",
+  "tags": [
+   "b50",
+   "b100",
+   "beaute",
+   "homme",
+   "noel"
+  ]
+ },
+ {
+  "nom": "Palette de maquillage",
+  "icone": "flacon",
+  "prix": "≈ 15 à 40 €",
+  "recherche": "palette maquillage yeux",
+  "pourquoi": "Des teintes faciles à porter pour tous les jours. Préférez une palette aux couleurs neutres si vous ne connaissez pas ses goûts.",
+  "tags": [
+   "b20",
+   "b30",
+   "b50",
+   "beaute",
+   "femme",
+   "ado"
+  ]
+ },
+ {
+  "nom": "Brosse soufflante",
+  "icone": "flacon",
+  "prix": "≈ 30 à 70 €",
+  "recherche": "brosse soufflante",
+  "pourquoi": "Elle sèche et coiffe en même temps, pour un brushing rapide à la maison.",
+  "tags": [
+   "b50",
+   "b100",
+   "beaute",
+   "femme"
+  ]
+ },
+ {
+  "nom": "Lisseur à cheveux",
+  "icone": "flacon",
+  "prix": "≈ 25 à 60 €",
+  "recherche": "lisseur cheveux céramique",
+  "pourquoi": "Des plaques en céramique et une température réglable pour protéger les cheveux.",
+  "tags": [
+   "b30",
+   "b50",
+   "beaute",
+   "femme",
+   "ado"
+  ]
+ },
+ {
+  "nom": "Coffret de masques pour le visage",
+  "icone": "flacon",
+  "prix": "≈ 10 à 20 €",
+  "recherche": "coffret masques visage tissu",
+  "pourquoi": "Une soirée spa à la maison. Un petit cadeau qui plaît presque à tout le monde.",
+  "tags": [
+   "b20",
+   "beaute",
+   "femme",
+   "secretsanta",
+   "derniere"
+  ]
+ },
+ {
+  "nom": "Rouleau de massage pour le visage",
+  "icone": "flacon",
+  "prix": "≈ 10 à 20 €",
+  "recherche": "rouleau jade gua sha",
+  "pourquoi": "Un geste détente du matin, à utiliser avec sa crème habituelle. Rangez-le au frais pour plus de sensation.",
+  "tags": [
+   "b20",
+   "beaute",
+   "femme"
+  ]
+ },
+ {
+  "nom": "Brosse à dents électrique",
+  "icone": "brosse",
+  "prix": "≈ 30 à 80 €",
+  "recherche": "brosse à dents électrique",
+  "pourquoi": "Un brossage plus régulier et un minuteur intégré. Prévoyez des brossettes de rechange.",
+  "tags": [
+   "b50",
+   "b100",
+   "hygiene",
+   "homme",
+   "femme"
+  ]
+ },
+ {
+  "nom": "Hydropulseur",
+  "icone": "brosse",
+  "prix": "≈ 30 à 60 €",
+  "recherche": "hydropulseur dentaire",
+  "pourquoi": "Un jet d'eau pour compléter le brossage entre les dents. Les modèles sans fil se rangent facilement.",
+  "tags": [
+   "b50",
+   "hygiene"
+  ]
+ },
+ {
+  "nom": "Tondeuse à barbe",
+  "icone": "brosse",
+  "prix": "≈ 25 à 60 €",
+  "recherche": "tondeuse barbe",
+  "pourquoi": "Plusieurs sabots pour garder la longueur voulue. Choisissez un modèle étanche, plus facile à nettoyer.",
+  "tags": [
+   "b30",
+   "b50",
+   "hygiene",
+   "homme"
+  ]
+ },
+ {
+  "nom": "Rasoir électrique",
+  "icone": "brosse",
+  "prix": "≈ 50 à 120 €",
+  "recherche": "rasoir électrique homme",
+  "pourquoi": "Un rasage rapide, à sec ou sous la douche selon les modèles. Un cadeau utile tous les jours.",
+  "tags": [
+   "b100",
+   "b200",
+   "hygiene",
+   "homme"
+  ]
+ },
+ {
+  "nom": "Épilateur électrique",
+  "icone": "brosse",
+  "prix": "≈ 30 à 70 €",
+  "recherche": "épilateur électrique femme",
+  "pourquoi": "Des résultats qui durent plus longtemps qu'au rasoir. Les modèles avec accessoires visage et corps sont les plus polyvalents.",
+  "tags": [
+   "b50",
+   "b100",
+   "hygiene",
+   "femme"
+  ]
+ },
+ {
+  "nom": "Balance connectée",
+  "icone": "maison",
+  "prix": "≈ 20 à 40 €",
+  "recherche": "balance connectée",
+  "pourquoi": "Elle enregistre le poids dans une application pour suivre son évolution. Les mesures de composition corporelle sont des estimations.",
+  "tags": [
+   "b30",
+   "b50",
+   "hygiene",
+   "sportmaison",
+   "tech"
+  ]
+ },
+ {
+  "nom": "Coussin chauffant",
+  "icone": "plaid",
+  "prix": "≈ 20 à 40 €",
+  "recherche": "coussin chauffant électrique",
+  "pourquoi": "Une douce chaleur pour se détendre le soir. Choisissez un modèle avec arrêt automatique.",
+  "tags": [
+   "b30",
+   "b50",
+   "hygiene",
+   "grandsparents"
+  ]
+ },
+ {
+  "nom": "Trousse de toilette de voyage",
+  "icone": "valise",
+  "prix": "≈ 15 à 30 €",
+  "recherche": "trousse de toilette voyage suspendre",
+  "pourquoi": "Elle se suspend et garde tout bien rangé à l'hôtel comme au camping.",
+  "tags": [
+   "b20",
+   "b30",
+   "hygiene",
+   "voyage",
+   "homme"
+  ]
+ },
+ {
+  "nom": "Écharpe toute douce",
+  "icone": "tshirt",
+  "prix": "≈ 15 à 35 €",
+  "recherche": "écharpe douce hiver",
+  "pourquoi": "Un indispensable de l'hiver. Choisissez une couleur neutre qui va avec tout.",
+  "tags": [
+   "b20",
+   "b30",
+   "b50",
+   "mode",
+   "femme",
+   "homme",
+   "noel",
+   "derniere"
+  ]
+ },
+ {
+  "nom": "Gants tactiles",
+  "icone": "tshirt",
+  "prix": "≈ 10 à 25 €",
+  "recherche": "gants tactiles hiver",
+  "pourquoi": "Ils gardent les mains au chaud tout en permettant d'utiliser son téléphone.",
+  "tags": [
+   "b20",
+   "b30",
+   "mode",
+   "secretsanta"
+  ]
+ },
+ {
+  "nom": "Bonnet en maille",
+  "icone": "tshirt",
+  "prix": "≈ 10 à 25 €",
+  "recherche": "bonnet maille hiver",
+  "pourquoi": "Chaud et facile à offrir, la taille n'est presque jamais un problème.",
+  "tags": [
+   "b20",
+   "b30",
+   "mode",
+   "ado",
+   "derniere"
+  ]
+ },
+ {
+  "nom": "Chaussons à mémoire de forme",
+  "icone": "tshirt",
+  "prix": "≈ 15 à 35 €",
+  "recherche": "chaussons mémoire de forme",
+  "pourquoi": "Le confort absolu à la maison. Vérifiez la pointure ou choisissez un modèle ouvert.",
+  "tags": [
+   "b20",
+   "b30",
+   "b50",
+   "mode",
+   "grandsparents",
+   "femme",
+   "homme"
+  ]
+ },
+ {
+  "nom": "Portefeuille en cuir",
+  "icone": "tshirt",
+  "prix": "≈ 20 à 45 €",
+  "recherche": "portefeuille cuir homme rfid",
+  "pourquoi": "Un classique qui dure des années. Les modèles anti-RFID protègent les cartes sans contact.",
+  "tags": [
+   "b30",
+   "b50",
+   "mode",
+   "homme"
+  ]
+ },
+ {
+  "nom": "Sac banane",
+  "icone": "tshirt",
+  "prix": "≈ 15 à 35 €",
+  "recherche": "sac banane",
+  "pourquoi": "Pratique en balade, en voyage ou en concert. Il se porte à la taille ou en bandoulière.",
+  "tags": [
+   "b20",
+   "b30",
+   "b50",
+   "mode",
+   "ado",
+   "voyage"
+  ]
+ },
+ {
+  "nom": "Bracelet en acier inoxydable",
+  "icone": "coeur",
+  "prix": "≈ 15 à 40 €",
+  "recherche": "bracelet acier inoxydable femme",
+  "pourquoi": "Un bijou qui ne noircit pas et se porte tous les jours. Facile à offrir, même sans connaître le tour de poignet.",
+  "tags": [
+   "b20",
+   "b30",
+   "b50",
+   "mode",
+   "femme",
+   "valentin"
+  ]
+ },
+ {
+  "nom": "Montre classique",
+  "icone": "montre",
+  "prix": "≈ 40 à 100 €",
+  "recherche": "montre homme analogique",
+  "pourquoi": "Une montre à aiguilles sobre et élégante, qui va avec tout.",
+  "tags": [
+   "b50",
+   "b100",
+   "mode",
+   "homme",
+   "noel"
+  ]
+ },
+ {
+  "nom": "Lunettes de soleil polarisées",
+  "icone": "tshirt",
+  "prix": "≈ 20 à 50 €",
+  "recherche": "lunettes de soleil polarisées",
+  "pourquoi": "Les verres polarisés réduisent les reflets, pour la conduite, la mer ou la montagne. Vérifiez la protection UV400.",
+  "tags": [
+   "b30",
+   "b50",
+   "mode",
+   "voyage",
+   "sport"
+  ]
+ },
+ {
+  "nom": "Billets de concert",
+  "icone": "son",
+  "prix": "Prix selon l'événement",
+  "recherche": "billets concert",
+  "pourquoi": "Offrir le concert d'un artiste qu'il ou elle adore, c'est offrir un souvenir. Vérifiez la date, la ville et si les billets sont nominatifs.",
+  "tags": [
+   "b50",
+   "b100",
+   "b200",
+   "sorties",
+   "noel",
+   "valentin",
+   "ado"
+  ],
+  "lien": "https://www.fnacspectacles.com/",
+  "boutique": "Fnac Spectacles",
+  "prog": "fnacspectacles",
+  "badge": "Coup de cœur"
+ },
+ {
+  "nom": "Places pour un événement sportif",
+  "icone": "gourde",
+  "prix": "Prix selon l'événement",
+  "recherche": "billets match",
+  "pourquoi": "Un match de foot, de rugby ou une compétition à vivre au stade. Achetez uniquement sur la billetterie officielle ou chez un revendeur agréé.",
+  "tags": [
+   "b50",
+   "b100",
+   "b200",
+   "sorties",
+   "sport",
+   "homme",
+   "noel"
+  ],
+  "lien": "https://www.ticketmaster.fr/",
+  "boutique": "Ticketmaster",
+  "prog": "ticketmaster"
+ },
+ {
+  "nom": "Spectacle d'humour ou pièce de théâtre",
+  "icone": "de",
+  "prix": "Prix selon le spectacle",
+  "recherche": "places théâtre humour",
+  "pourquoi": "Une soirée à deux ou entre amis pour bien rire. Les places à tarif réduit partent vite : réservez tôt.",
+  "tags": [
+   "b30",
+   "b50",
+   "b100",
+   "sorties",
+   "valentin",
+   "grandsparents"
+  ],
+  "lien": "https://www.billetreduc.com/",
+  "boutique": "BilletReduc",
+  "prog": "billetreduc"
+ },
+ {
+  "nom": "Billets pour un parc d'attractions",
+  "icone": "drone",
+  "prix": "Prix selon le parc",
+  "recherche": "billets parc attractions",
+  "pourquoi": "Une journée de sensations en famille. Comparez les billets datés et les billets ouverts, plus souples.",
+  "tags": [
+   "b50",
+   "b100",
+   "b200",
+   "sorties",
+   "enfant",
+   "ado"
+  ],
+  "lien": "https://www.fnacspectacles.com/",
+  "boutique": "Fnac Spectacles",
+  "prog": "fnacspectacles"
+ },
+ {
+  "nom": "Coffret cadeau expérience",
+  "icone": "coeur",
+  "prix": "≈ 30 à 150 €",
+  "recherche": "coffret cadeau expérience",
+  "pourquoi": "Un coffret qui laisse choisir l'activité : spectacle, sport, détente ou gastronomie. Vérifiez la date de validité et les lieux proches de chez la personne.",
+  "tags": [
+   "b50",
+   "b100",
+   "b200",
+   "sorties",
+   "original",
+   "derniere"
+  ]
+ },
+ {
+  "nom": "Écharpe de supporter",
+  "icone": "tshirt",
+  "prix": "≈ 15 à 30 €",
+  "recherche": "écharpe supporter football",
+  "pourquoi": "Pour encourager son équipe au stade ou devant la télé. Choisissez le bon club : c'est un sujet sensible !",
+  "tags": [
+   "b20",
+   "b30",
+   "sorties",
+   "sport",
+   "mode",
+   "homme"
+  ]
+ },
+ {
+  "nom": "Bouchons d'oreilles pour concert",
+  "icone": "casque",
+  "prix": "≈ 10 à 25 €",
+  "recherche": "bouchons oreilles concert filtre",
+  "pourquoi": "Ils baissent le volume sans déformer la musique, pour protéger ses oreilles en concert ou en festival. Un petit cadeau malin à glisser avec des billets.",
+  "tags": [
+   "b20",
+   "b30",
+   "sorties",
+   "secretsanta"
   ]
  }
 ]
