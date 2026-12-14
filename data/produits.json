@@ -30,7 +30,9 @@
    "femme",
    "noel",
    "tech"
-  ]
+  ],
+  "asin": "B0B2WG64GM",
+  "modele": "SOLIDEE lampe de chevet LED"
  },
  {
   "nom": "Traceur d'objets Bluetooth",
@@ -84,7 +86,9 @@
    "ado",
    "gamer",
    "tech"
-  ]
+  ],
+  "asin": "B095BJFMPC",
+  "modele": "Govee ruban LED 5 m"
  },
  {
   "nom": "Écouteurs sans fil d'entrée de gamme",
@@ -134,7 +138,9 @@
    "femme",
    "noel",
    "tech"
-  ]
+  ],
+  "asin": "B09KZ8P1SF",
+  "modele": "Anker 335 station 3 en 1"
  },
  {
   "nom": "Bracelet connecté sport",
@@ -214,7 +220,9 @@
    "homme",
    "noel",
    "tech"
-  ]
+  ],
+  "asin": "B0C2QMFKVV",
+  "modele": "Philips Hue White (lot de 2)"
  },
  {
   "nom": "Appareil photo instantané",
@@ -266,7 +274,9 @@
    "noel",
    "tech",
    "original"
-  ]
+  ],
+  "asin": "B0B9R6LTWL",
+  "modele": "Potensic P5"
  },
  {
   "nom": "Liseuse numérique",
@@ -352,7 +362,9 @@
    "noel",
    "valentin",
    "secretsanta"
-  ]
+  ],
+  "asin": "B004UC3Q0U",
+  "modele": "Yankee Candle grande jarre"
  },
  {
   "nom": "Plaid tout doux",
@@ -369,7 +381,9 @@
    "grandsparents",
    "valentin"
   ],
-  "badge": "Coup de cœur"
+  "badge": "Coup de cœur",
+  "asin": "B08G4KFXXK",
+  "modele": "Douceur d’Intérieur Flanou"
  },
  {
   "nom": "Coffret de thés ou de cafés",
@@ -388,7 +402,9 @@
    "grandsparents",
    "gourmand",
    "secretsanta"
-  ]
+  ],
+  "asin": "B0BT54JWRQ",
+  "modele": "Kusmi Tea Les Essentiels"
  },
  {
   "nom": "Coffret de soins pour le corps",
@@ -404,7 +420,9 @@
    "noel",
    "derniere"
   ],
-  "badge": "Coup de cœur"
+  "badge": "Coup de cœur",
+  "asin": "B0BFFWWYLM",
+  "modele": "L’Occitane coffret Karité"
  },
  {
   "nom": "Coffret rasage et soin de la barbe",
@@ -418,7 +436,9 @@
    "homme",
    "beaute",
    "noel"
-  ]
+  ],
+  "asin": "B0FLNMHH2C",
+  "modele": "Beardburys coffret barbe"
  },
  {
   "nom": "Diffuseur d'huiles essentielles",
@@ -433,7 +453,9 @@
    "beaute",
    "maison",
    "valentin"
-  ]
+  ],
+  "asin": "B0B79LK6L2",
+  "modele": "Pranarôm diffuseur Pop"
  },
  {
   "nom": "Pistolet de massage",
@@ -449,17 +471,19 @@
    "sport",
    "beaute",
    "noel"
-  ]
+  ],
+  "asin": "B089Y1L5DW",
+  "modele": "RENPHO R3"
  },
  {
   "nom": "Gourde isotherme",
   "icone": "gourde",
-  "prix": "≈ 15 à 30 €",
+  "prix": "≈ 20 à 35 €",
   "recherche": "gourde isotherme inox",
   "pourquoi": "Elle garde l'eau fraîche toute la journée et le thé chaud. Utile au bureau, à la salle de sport et en balade.",
   "tags": [
-   "b20",
    "b30",
+   "b50",
    "sport",
    "ado",
    "homme",
@@ -467,7 +491,9 @@
    "ecolo",
    "secretsanta",
    "voyage"
-  ]
+  ],
+  "asin": "B0C9JFCFY2",
+  "modele": "Chilly’s Series 2 500 ml"
  },
  {
   "nom": "Tapis de yoga épais",
@@ -481,7 +507,9 @@
    "femme",
    "sport",
    "beaute"
-  ]
+  ],
+  "asin": "B0CYC66G2C",
+  "modele": "PROIRON tapis 10 mm"
  },
  {
   "nom": "Sac à dos de randonnée",
@@ -496,7 +524,9 @@
    "sport",
    "nature",
    "voyage"
-  ]
+  ],
+  "asin": "B07GDFZN2J",
+  "modele": "Quechua NH500 30 L"
  },
  {
   "nom": "Jeu de société d'ambiance",
@@ -529,7 +559,9 @@
    "jeux",
    "grandsparents",
    "secretsanta"
-  ]
+  ],
+  "asin": "B0DH5M2XMK",
+  "modele": "Ravensburger Monde sous-marin"
  },
  {
   "nom": "Jeu de construction pour adultes",
@@ -544,7 +576,9 @@
    "ado",
    "jeux",
    "noel"
-  ]
+  ],
+  "asin": "B09JWCFPRK",
+  "modele": "LEGO Icons Bouquet de fleurs"
  },
  {
   "nom": "Kit de peinture par numéros",
@@ -558,7 +592,9 @@
    "femme",
    "ado",
    "jeux"
-  ]
+  ],
+  "asin": "B09KS76H2V",
+  "modele": "Figured’Art 40 x 50 cm"
  },
  {
   "nom": "Appareil à raclette",
@@ -573,7 +609,9 @@
    "homme",
    "noel",
    "gourmand"
-  ]
+  ],
+  "asin": "B008P6XI3W",
+  "modele": "Tefal Colormania 8 personnes"
  },
  {
   "nom": "Couteau de chef",
@@ -587,7 +625,9 @@
    "homme",
    "maison",
    "gourmand"
-  ]
+  ],
+  "asin": "B008M5U1C2",
+  "modele": "Victorinox Fibrox 20 cm"
  },
  {
   "nom": "Cadre photo numérique Wi-Fi",
@@ -620,7 +660,9 @@
    "maison",
    "femme",
    "noel"
-  ]
+  ],
+  "asin": "B075LG1P79",
+  "modele": "Beurer HD 75 Cozy"
  },
  {
   "nom": "Téléphone à grosses touches",
@@ -633,7 +675,9 @@
    "b100",
    "grandsparents",
    "tech"
-  ]
+  ],
+  "asin": "B07YD1NX29",
+  "modele": "Gigaset E290"
  },
  {
   "nom": "Loupe de lecture éclairée",
@@ -645,7 +689,9 @@
    "b20",
    "b30",
    "grandsparents"
-  ]
+  ],
+  "asin": "B088H1FRFR",
+  "modele": "DIAOCARE loupe LED A4"
  },
  {
   "nom": "Lampe projecteur ciel étoilé",
@@ -661,7 +707,9 @@
    "tech",
    "enfant",
    "original"
-  ]
+  ],
+  "asin": "B0DD36YNNK",
+  "modele": "Feliigo projecteur astronaute"
  },
  {
   "nom": "Coffret d'huiles de massage",
@@ -674,7 +722,9 @@
    "b50",
    "valentin",
    "beaute"
-  ]
+  ],
+  "asin": "B0BLC9KTJR",
+  "modele": "Naissance coffret 3 huiles"
  },
  {
   "nom": "Coffret de chocolats fins",
@@ -691,7 +741,9 @@
    "grandsparents",
    "gourmand",
    "secretsanta"
-  ]
+  ],
+  "asin": "B0D6NHK3H5",
+  "modele": "Lindt Lindor assortiment 371 g"
  },
  {
   "nom": "Jeu de questions pour couple",
@@ -705,7 +757,9 @@
    "valentin",
    "jeux",
    "original"
-  ]
+  ],
+  "asin": "B0BR5Q6DQL",
+  "modele": "Dimoi Couple"
  },
  {
   "nom": "Carnet « Notre histoire » à remplir",
@@ -718,7 +772,9 @@
    "b30",
    "valentin",
    "perso"
-  ]
+  ],
+  "asin": "B09HFV3XYH",
+  "modele": "Tout sur Nous (livre à remplir)"
  },
  {
   "nom": "Enceinte radio rétro",
@@ -732,7 +788,9 @@
    "grandsparents",
    "tech",
    "maison"
-  ]
+  ],
+  "asin": "B09QV2XPYN",
+  "modele": "Lenco PDR-051"
  },
  {
   "nom": "Jeu de construction magnétique",
@@ -763,7 +821,9 @@
    "enfant",
    "jeux",
    "original"
-  ]
+  ],
+  "asin": "B09Q3N1Q77",
+  "modele": "Clementoni Expériences volcaniques"
  },
  {
   "nom": "Appareil photo pour enfant",
@@ -776,7 +836,9 @@
    "enfant",
    "tech",
    "noel"
-  ]
+  ],
+  "asin": "B078TTNJBP",
+  "modele": "VTech Kidizoom Duo 5.0"
  },
  {
   "nom": "Draisienne",
@@ -790,7 +852,9 @@
    "enfant",
    "sport",
    "noel"
-  ]
+  ],
+  "asin": "B01MTNEWOD",
+  "modele": "Hudora Ratzfratz"
  },
  {
   "nom": "Veilleuse projecteur",
@@ -802,7 +866,9 @@
    "b20",
    "b30",
    "enfant"
-  ]
+  ],
+  "asin": "B00JR9JRH2",
+  "modele": "Pabobo projecteur d’étoiles"
  },
  {
   "nom": "Jeu de société coopératif pour enfant",
@@ -816,7 +882,9 @@
    "enfant",
    "jeux",
    "derniere"
-  ]
+  ],
+  "asin": "B000YOXMWK",
+  "modele": "HABA Petit Verger"
  },
  {
   "nom": "Kit de loisirs créatifs",
@@ -829,7 +897,9 @@
    "b30",
    "enfant",
    "jeux"
-  ]
+  ],
+  "asin": "B08DG3HZTK",
+  "modele": "SES Creative kit dinosaure"
  },
  {
   "nom": "Talkies-walkies pour enfant",
@@ -843,7 +913,9 @@
    "enfant",
    "tech",
    "original"
-  ]
+  ],
+  "asin": "B07DYCXZM6",
+  "modele": "Motorola Talkabout T42"
  },
  {
   "nom": "Livre personnalisé au prénom de l'enfant",
@@ -862,16 +934,19 @@
  {
   "nom": "Mug isotherme",
   "icone": "tasse",
-  "prix": "≈ 12 à 20 €",
+  "prix": "≈ 15 à 25 €",
   "recherche": "mug isotherme",
   "pourquoi": "Le café reste chaud pendant le trajet ou la réunion. Un petit cadeau utile qui plaît à presque tout le monde.",
   "tags": [
    "b20",
+   "b30",
    "secretsanta",
    "derniere",
    "homme",
    "femme"
-  ]
+  ],
+  "asin": "B07TRVQ6GC",
+  "modele": "Contigo West Loop 470 ml"
  },
  {
   "nom": "Jeu de cartes pour l'apéro",
@@ -885,19 +960,24 @@
    "jeux",
    "original",
    "derniere"
-  ]
+  ],
+  "asin": "B098JLJLHN",
+  "modele": "Taco Chapeau Gâteau Cadeau Pizza"
  },
  {
   "nom": "Carnet de notes élégant",
   "icone": "livre",
-  "prix": "≈ 10 à 20 €",
+  "prix": "≈ 15 à 25 €",
   "recherche": "carnet notes couverture rigide",
   "pourquoi": "Une belle couverture rigide et un papier épais pour les listes, les idées et les réunions.",
   "tags": [
    "b20",
+   "b30",
    "secretsanta",
    "teletravail"
-  ]
+  ],
+  "asin": "B002CVAU1Y",
+  "modele": "Leuchtturm1917 A5 ligné"
  },
  {
   "nom": "Plante grasse en pot",
@@ -910,7 +990,9 @@
    "secretsanta",
    "nature",
    "ecolo"
-  ]
+  ],
+  "asin": "B09BFVYW7L",
+  "modele": "GardenersDream lot de 5 joubarbes"
  },
  {
   "nom": "Chaussettes fantaisie",
@@ -936,7 +1018,9 @@
    "secretsanta",
    "teletravail",
    "tech"
-  ]
+  ],
+  "asin": "B06XC8VCCP",
+  "modele": "kwmobile lampe LED pliable"
  },
  {
   "nom": "Porte-clés multifonction",
@@ -948,19 +1032,23 @@
    "b20",
    "secretsanta",
    "homme"
-  ]
+  ],
+  "asin": "B0013VAHIA",
+  "modele": "Victorinox Classic SD"
  },
  {
   "nom": "Pèse-bagage numérique",
   "icone": "valise",
-  "prix": "≈ 8 à 15 €",
+  "prix": "≈ 10 à 20 €",
   "recherche": "pèse bagage numérique",
   "pourquoi": "Pour éviter les mauvaises surprises au comptoir de l'aéroport. Petit, léger et très utile.",
   "tags": [
    "b20",
    "voyage",
    "secretsanta"
-  ]
+  ],
+  "asin": "B0101EH5WU",
+  "modele": "Samsonite pèse-bagage numérique"
  },
  {
   "nom": "Kit pour brasser sa propre bière",
@@ -975,7 +1063,9 @@
    "original",
    "gourmand"
   ],
-  "badge": "Coup de cœur"
+  "badge": "Coup de cœur",
+  "asin": "B091V1XQM1",
+  "modele": "Brewferm Kingdom 5 litres"
  },
  {
   "nom": "Escape game en boîte",
@@ -989,7 +1079,9 @@
    "jeux",
    "original",
    "noel"
-  ]
+  ],
+  "asin": "B0BNLQ255W",
+  "modele": "Unlock! Extraordinary Adventures"
  },
  {
   "nom": "Enquête policière à résoudre",
@@ -1002,7 +1094,9 @@
    "b50",
    "jeux",
    "original"
-  ]
+  ],
+  "asin": "2370990066",
+  "modele": "Sherlock Holmes Détective Conseil"
  },
  {
   "nom": "Kit pour faire pousser ses champignons",
@@ -1016,7 +1110,9 @@
    "nature",
    "ecolo",
    "gourmand"
-  ]
+  ],
+  "asin": "B00XUGD61Q",
+  "modele": "Hawlik kit pleurotes"
  },
  {
   "nom": "Carte du monde à gratter",
@@ -1046,7 +1142,9 @@
    "voyage",
    "enfant",
    "original"
-  ]
+  ],
+  "asin": "B00MR18JS0",
+  "modele": "Bonetti globe lumineux 30 cm"
  },
  {
   "nom": "Coffret d'épices du monde",
@@ -1059,7 +1157,9 @@
    "b50",
    "gourmand",
    "maison"
-  ]
+  ],
+  "asin": "B076X7RYCP",
+  "modele": "Coffret 16 mélanges d’épices"
  },
  {
   "nom": "Machine à pop-corn",
@@ -1073,7 +1173,9 @@
    "gourmand",
    "maison",
    "original"
-  ]
+  ],
+  "asin": "B00008WV6Z",
+  "modele": "Severin PC 3751"
  },
  {
   "nom": "Coffret de miels à déguster",
@@ -1086,7 +1188,9 @@
    "b50",
    "gourmand",
    "grandsparents"
-  ]
+  ],
+  "asin": "B09YY5B1F6",
+  "modele": "6 miels de France et cuillère"
  },
  {
   "nom": "Kit à cocktails",
@@ -1099,7 +1203,9 @@
    "b50",
    "gourmand",
    "homme"
-  ]
+  ],
+  "asin": "B01MXRSMZP",
+  "modele": "Kit shaker inox 14 pièces"
  },
  {
   "nom": "Gaufrier",
@@ -1113,7 +1219,9 @@
    "gourmand",
    "maison",
    "noel"
-  ]
+  ],
+  "asin": "B01MYADVBP",
+  "modele": "Tefal King Size WM756D12"
  },
  {
   "nom": "Livre de cuisine du monde",
@@ -1126,7 +1234,9 @@
    "b30",
    "gourmand",
    "maison"
-  ]
+  ],
+  "asin": "2501184661",
+  "modele": "Marabout Cuisine du monde"
  },
  {
   "nom": "Moulins à sel et poivre électriques",
@@ -1140,7 +1250,9 @@
    "gourmand",
    "homme",
    "maison"
-  ]
+  ],
+  "asin": "B0BQDZLYJG",
+  "modele": "QENSPE moulins électriques"
  },
  {
   "nom": "Oreiller de voyage à mémoire de forme",
@@ -1152,7 +1264,9 @@
    "b20",
    "b30",
    "voyage"
-  ]
+  ],
+  "asin": "B07HY3S811",
+  "modele": "TALLGO oreiller de voyage"
  },
  {
   "nom": "Organisateurs de valise",
@@ -1165,7 +1279,9 @@
    "b30",
    "voyage",
    "femme"
-  ]
+  ],
+  "asin": "B0CC59PT8Z",
+  "modele": "CLIUNT 6 cubes de rangement"
  },
  {
   "nom": "Adaptateur de voyage universel",
@@ -1179,7 +1295,9 @@
    "voyage",
    "tech",
    "derniere"
-  ]
+  ],
+  "asin": "B0BNNHTDJP",
+  "modele": "LENCENT adaptateur 30 W"
  },
  {
   "nom": "Sac à dos cabine",
@@ -1193,7 +1311,9 @@
    "voyage",
    "homme",
    "femme"
-  ]
+  ],
+  "asin": "B0BLCY1WF4",
+  "modele": "Aerolite sac cabine 40x20x25"
  },
  {
   "nom": "Kit de potager d'intérieur",
@@ -1208,7 +1328,9 @@
    "ecolo",
    "maison"
   ],
-  "badge": "Coup de cœur"
+  "badge": "Coup de cœur",
+  "asin": "B07PRMSSQ6",
+  "modele": "Cultivea kit herbes aromatiques"
  },
  {
   "nom": "Hôtel à insectes",
@@ -1222,7 +1344,9 @@
    "nature",
    "ecolo",
    "enfant"
-  ]
+  ],
+  "asin": "B08YFH81HG",
+  "modele": "Wildlife Friend 28 cm"
  },
  {
   "nom": "Mangeoire à oiseaux",
@@ -1235,7 +1359,9 @@
    "b30",
    "nature",
    "grandsparents"
-  ]
+  ],
+  "asin": "B08QZS26ZR",
+  "modele": "Relaxdays mangeoire en bois"
  },
  {
   "nom": "Kit de graines de fleurs",
@@ -1248,7 +1374,9 @@
    "nature",
    "ecolo",
    "secretsanta"
-  ]
+  ],
+  "asin": "B08TX4BB4K",
+  "modele": "Radis et Capucine coffret papillons"
  },
  {
   "nom": "Jumelles compactes",
@@ -1262,21 +1390,25 @@
    "nature",
    "sport",
    "grandsparents"
-  ]
+  ],
+  "asin": "B006U0Z72U",
+  "modele": "Bushnell H2O 10x25"
  },
  {
   "nom": "Lampe frontale rechargeable",
   "icone": "lampe",
-  "prix": "≈ 20 à 40 €",
+  "prix": "≈ 35 à 55 €",
   "recherche": "lampe frontale rechargeable",
   "pourquoi": "Les mains libres pour la randonnée, le camping ou la course à pied le soir.",
   "tags": [
-   "b30",
    "b50",
+   "b100",
    "sport",
    "nature",
    "voyage"
-  ]
+  ],
+  "asin": "B07HM46VKF",
+  "modele": "Ledlenser MH5"
  },
  {
   "nom": "Jouet interactif pour chat",
@@ -1288,7 +1420,9 @@
    "b20",
    "b30",
    "animaux"
-  ]
+  ],
+  "asin": "B00DT2WL26",
+  "modele": "Petstages Tower of Tracks"
  },
  {
   "nom": "Panier douillet lavable",
@@ -1301,7 +1435,9 @@
    "b50",
    "animaux"
   ],
-  "badge": "Coup de cœur"
+  "badge": "Coup de cœur",
+  "asin": "B08F2LXH76",
+  "modele": "Panier donut moelleux"
  },
  {
   "nom": "Fontaine à eau pour chat",
@@ -1314,7 +1450,9 @@
    "b50",
    "animaux",
    "tech"
-  ]
+  ],
+  "asin": "B095PZ8ZXZ",
+  "modele": "Catit Pixi 2,5 L"
  },
  {
   "nom": "Jouet à mâcher résistant pour chien",
@@ -1325,7 +1463,9 @@
   "tags": [
    "b20",
    "animaux"
-  ]
+  ],
+  "asin": "B000AYN7LU",
+  "modele": "KONG Classic taille M"
  },
  {
   "nom": "Brosse de toilettage",
@@ -1337,7 +1477,9 @@
    "b20",
    "b30",
    "animaux"
-  ]
+  ],
+  "asin": "B08T1X1P2V",
+  "modele": "Pecute brosse autonettoyante"
  },
  {
   "nom": "Coffret de cosmétiques solides",
@@ -1351,7 +1493,9 @@
    "ecolo",
    "beaute",
    "femme"
-  ]
+  ],
+  "asin": "B01M4JMX8H",
+  "modele": "Lamazuna coffret L’Essentiel"
  },
  {
   "nom": "Emballages alimentaires à la cire d'abeille",
@@ -1364,7 +1508,9 @@
    "ecolo",
    "maison",
    "secretsanta"
-  ]
+  ],
+  "asin": "B081YP4DM8",
+  "modele": "Anotherway Bee Wrap (lot de 3)"
  },
  {
   "nom": "Batterie externe solaire",
@@ -1378,7 +1524,9 @@
    "ecolo",
    "tech",
    "voyage"
-  ]
+  ],
+  "asin": "B0C6JL53H8",
+  "modele": "BLAVOR solaire 10 000 mAh"
  },
  {
   "nom": "Mug personnalisé avec photo",
@@ -1391,7 +1539,9 @@
    "perso",
    "secretsanta",
    "grandsparents"
-  ]
+  ],
+  "asin": "B09WVXH2FR",
+  "modele": "Wanapix mug photo"
  },
  {
   "nom": "Coussin photo personnalisé",
@@ -1405,7 +1555,9 @@
    "perso",
    "grandsparents",
    "valentin"
-  ]
+  ],
+  "asin": "B09CTPLD1K",
+  "modele": "LOOXIS coussin photo"
  },
  {
   "nom": "Collier avec prénom",
@@ -1434,7 +1586,9 @@
    "perso",
    "gourmand",
    "maison"
-  ]
+  ],
+  "asin": "B071K9MQGG",
+  "modele": "Algis Crafts planche gravée"
  },
  {
   "nom": "Puzzle photo personnalisé",
@@ -1448,7 +1602,9 @@
    "perso",
    "jeux",
    "grandsparents"
-  ]
+  ],
+  "asin": "B07DDLC1FT",
+  "modele": "Lolapix puzzle 1000 pièces"
  },
  {
   "nom": "Masque de nuit en soie",
@@ -1461,7 +1617,9 @@
    "beaute",
    "femme",
    "voyage"
-  ]
+  ],
+  "asin": "B089W79FW5",
+  "modele": "ZIMASILK masque 100 % soie"
  },
  {
   "nom": "Coffret manucure",
@@ -1475,7 +1633,9 @@
    "beaute",
    "femme",
    "homme"
-  ]
+  ],
+  "asin": "B0CKJ5VF1N",
+  "modele": "marQus Solingen 5 pièces"
  },
  {
   "nom": "Peignoir tout doux",
@@ -1502,20 +1662,24 @@
    "b20",
    "b30",
    "sport"
-  ]
+  ],
+  "asin": "B083KDGMK5",
+  "modele": "Gritin lot de 5 bandes"
  },
  {
   "nom": "Rouleau de massage",
   "icone": "gourde",
-  "prix": "≈ 15 à 30 €",
+  "prix": "≈ 20 à 35 €",
   "recherche": "rouleau de massage mousse",
   "pourquoi": "Pour détendre les muscles après le sport. Simple, efficace et peu encombrant.",
   "tags": [
-   "b20",
    "b30",
+   "b50",
    "sport",
    "beaute"
-  ]
+  ],
+  "asin": "B003BP5AGA",
+  "modele": "BLACKROLL Standard"
  },
  {
   "nom": "Clavier mécanique gaming",
@@ -1529,7 +1693,9 @@
    "gamer",
    "ado",
    "tech"
-  ]
+  ],
+  "asin": "B06XQ3V8G7",
+  "modele": "Logitech G413 AZERTY"
  },
  {
   "nom": "Tapis de souris XXL",
@@ -1544,7 +1710,9 @@
    "teletravail",
    "tech",
    "secretsanta"
-  ]
+  ],
+  "asin": "B0CN9L8WVB",
+  "modele": "Titanwolf XXL 900 x 400"
  },
  {
   "nom": "Souris gaming sans fil",
@@ -1557,7 +1725,9 @@
    "gamer",
    "tech",
    "teletravail"
-  ]
+  ],
+  "asin": "B07CGPZ3ZQ",
+  "modele": "Logitech G305"
  },
  {
   "nom": "Support pour casque",
@@ -1570,7 +1740,9 @@
    "b30",
    "gamer",
    "tech"
-  ]
+  ],
+  "asin": "B082WYR2N4",
+  "modele": "Blade Hawks support RGB"
  },
  {
   "nom": "Fauteuil gaming",
@@ -1582,7 +1754,9 @@
    "b200",
    "gamer",
    "teletravail"
-  ]
+  ],
+  "asin": "B0C27V25TQ",
+  "modele": "SONGMICS OBG073"
  },
  {
   "nom": "Support pour ordinateur portable",
@@ -1595,7 +1769,9 @@
    "b50",
    "teletravail",
    "tech"
-  ]
+  ],
+  "asin": "B0C1B1WJPT",
+  "modele": "UGREEN support réglable"
  },
  {
   "nom": "Repose-pieds ergonomique",
@@ -1607,7 +1783,9 @@
    "b30",
    "b50",
    "teletravail"
-  ]
+  ],
+  "asin": "B00006I62X",
+  "modele": "Fellowes repose-pieds Standard"
  },
  {
   "nom": "Hub USB-C",
@@ -1620,7 +1798,9 @@
    "b50",
    "teletravail",
    "tech"
-  ]
+  ],
+  "asin": "B0BMXR7B2Q",
+  "modele": "Anker 341 (7 en 1)"
  },
  {
   "nom": "Gamelle anti-glouton",
@@ -1631,7 +1811,9 @@
   "tags": [
    "b20",
    "animaux"
-  ]
+  ],
+  "asin": "B00FPKNRG4",
+  "modele": "Outward Hound Fun Feeder"
  },
  {
   "nom": "Arbre à chat compact",
@@ -1643,7 +1825,9 @@
    "b50",
    "b100",
    "animaux"
-  ]
+  ],
+  "asin": "B0BSFFPZBK",
+  "modele": "Feandrea arbre à chat 112 cm"
  },
  {
   "nom": "Machine expresso compacte",
@@ -1655,7 +1839,9 @@
    "b200",
    "maison",
    "gourmand"
-  ]
+  ],
+  "asin": "B06X3Z9MF3",
+  "modele": "De’Longhi Dedica EC685"
  },
  {
   "nom": "Enceinte connectée pour le salon",
@@ -1667,6 +1853,8 @@
    "b200",
    "tech",
    "maison"
-  ]
+  ],
+  "asin": "B07NQDHC7S",
+  "modele": "Amazon Echo Studio"
  }
 ]
