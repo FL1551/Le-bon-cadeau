@@ -1,6 +1,7 @@
 {
 /* Réglages : collez ici vos identifiants d'affiliation */
-const AFF={amazonTag:'leboncadeau0e-21',fnacAwin:'',dartyAwin:''};
+const AFF={amazonTag:'leboncadeau0e-21',awinId:'3187555',fnac:{mid:'12665',actif:false},darty:{mid:'7735',actif:false}};
+/* Pour activer Fnac ou Darty une fois le programme accepté sur Awin : vérifier « mid » (identifiant annonceur) et passer « actif » à true */
 
 const I={
  casque:'<path d="M8 26a16 16 0 0 1 32 0" fill="none" stroke="#fff" stroke-width="4"/><rect x="5" y="24" width="9" height="14" rx="3" fill="#fff"/><rect x="34" y="24" width="9" height="14" rx="3" fill="#fff"/>',
@@ -43,8 +44,9 @@ const PATH=k=>k==='accueil'?'/':(LEGP[k]||'/idees-cadeaux/'+k+'/');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const amz=q=>'https://www.amazon.fr/s?k='+encodeURIComponent(q)+(AFF.amazonTag?'&tag='+encodeURIComponent(AFF.amazonTag):'');
 const amzP=a=>'https://www.amazon.fr/dp/'+a+'?tag='+encodeURIComponent(AFF.amazonTag);
-const fnac=q=>'https://www.fnac.com/SearchResult/ResultList.aspx?Search='+encodeURIComponent(q);
-const darty=q=>'https://www.darty.com/nav/recherche?text='+encodeURIComponent(q);
+const awin=(m,u)=>m.actif?'https://www.awin1.com/cread.php?awinmid='+m.mid+'&awinaffid='+AFF.awinId+'&ued='+encodeURIComponent(u):u;
+const fnac=q=>awin(AFF.fnac,'https://www.fnac.com/SearchResult/ResultList.aspx?Search='+encodeURIComponent(q));
+const darty=q=>awin(AFF.darty,'https://www.darty.com/nav/recherche?text='+encodeURIComponent(q));
 const L=(u,t,c)=>'<a class="btn'+(c?' '+c:'')+'" href="'+esc(u)+'" target="_blank" rel="sponsored nofollow noopener">'+t+'</a>';
 const card=x=>'<article class="card"><div class="ic"><svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true">'+(I[x.ic]||I.maison)+'</svg></div>'+(x.b?'<span class="badge">'+esc(x.b)+'</span>':'')+'<h3>'+esc(x.n)+'</h3>'+(x.m?'<div class="pick">Notre choix : '+esc(x.m)+'</div>':'')+'<div class="price">'+esc(x.p)+'</div><p>'+esc(x.w)+'</p><div class="shops">'+(x.a?L(amzP(x.a),'Voir le produit sur Amazon'):L(amz(x.q),'Voir les modèles sur Amazon'))+L(fnac(x.q),'Fnac','o')+(/\b(tech|maison)\b/.test(x.t)?L(darty(x.q),'Darty','o'):'')+'</div></article>';
 

@@ -30,8 +30,10 @@ const PATH = k => (k === "accueil" ? "/" : LEGP[k] || "/idees-cadeaux/" + k + "/
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const enc = encodeURIComponent;
 const amz = q => "https://www.amazon.fr/s?k=" + enc(q) + (TAG ? "&tag=" + enc(TAG) : "");
-const fnac = q => "https://www.fnac.com/SearchResult/ResultList.aspx?Search=" + enc(q);
-const darty = q => "https://www.darty.com/nav/recherche?text=" + enc(q);
+const AFF = eval("(" + bloc("const AFF=", "{", "}") + ")");
+const awin = (m, u) => (m && m.actif ? "https://www.awin1.com/cread.php?awinmid=" + m.mid + "&awinaffid=" + AFF.awinId + "&ued=" + enc(u) : u);
+const fnac = q => awin(AFF.fnac, "https://www.fnac.com/SearchResult/ResultList.aspx?Search=" + enc(q));
+const darty = q => awin(AFF.darty, "https://www.darty.com/nav/recherche?text=" + enc(q));
 const L = (u, t, c) => '<a class="btn' + (c ? " " + c : "") + '" href="' + esc(u) + '" target="_blank" rel="sponsored nofollow noopener">' + t + "</a>";
 const card = x => '<article class="card"><div class="ic"><svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true">' + (I[x.icone] || I.maison) + "</svg></div>" + (x.badge ? '<span class="badge">' + esc(x.badge) + "</span>" : "") + "<h3>" + esc(x.nom) + "</h3>" + (x.modele ? '<div class="pick">Notre choix : ' + esc(x.modele) + "</div>" : "") + '<div class="price">' + esc(x.prix) + "</div><p>" + esc(x.pourquoi) + '</p><div class="shops">' + (x.asin ? L("https://www.amazon.fr/dp/" + x.asin + "?tag=" + enc(TAG), "Voir le produit sur Amazon") : L(amz(x.recherche), "Voir les modèles sur Amazon")) + L(fnac(x.recherche), "Fnac", "o") + (/(^|,)(tech|maison)(,|$)/.test(x.tags.join(",")) ? L(darty(x.recherche), "Darty", "o") : "") + "</div></article>";
 const tri = [...produits].sort((a, b) => (b.badge ? 1 : 0) - (a.badge ? 1 : 0));

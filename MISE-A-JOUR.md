@@ -54,6 +54,7 @@ Ajouter un objet à la liste de `data/produits.json` :
 - Pas de produit dangereux, médical, alcool, tabac ou réservé aux adultes.
 - Pas de marque déposée dans le champ « nom ».
 - Ton simple, chaleureux, « vous ». Phrases courtes.
+- Liens Fnac et Darty : passent par Awin (identifiant éditeur 3187555) uniquement quand `actif: true` dans `AFF` (script.js). Ne passer à true qu'après acceptation du programme sur Awin, confirmée par l'utilisateur.
 - Ne jamais retirer la mention d'affiliation du pied de page ni l'identifiant Amazon `leboncadeau0e-21`.
 - Ne pas supprimer une page existante : la vider ou la masquer du menu, mais garder son adresse.
 
