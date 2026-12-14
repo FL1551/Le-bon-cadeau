@@ -1,5 +1,5 @@
-# Netlify vérifie le site puis publie uniquement les fichiers utiles du dossier _site.
-# Si le vérificateur trouve une erreur, la mise en ligne est annulée et l'ancienne version reste visible.
+# Netlify vérifie le site, génère une vraie page par rubrique (plus sitemap.xml et robots.txt)
+# dans _site, puis publie ce dossier. En cas d'erreur, l'ancienne version reste en ligne.
 [build]
   publish = "_site"
-  command = "node outils/verifier.js && rm -rf _site && mkdir _site && cp -r index.html script.js _headers data polices _site/"
+  command = "node outils/verifier.js && node outils/generer.js"

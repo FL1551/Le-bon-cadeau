@@ -1,0 +1,111 @@
+// Génère une vraie page HTML par rubrique dans _site/, lisible par Google :
+// titre, description, adresse canonique, idées pré-affichées, conseils, données structurées,
+// plus sitemap.xml, robots.txt et 404.html.
+// Utilisation : node outils/generer.js   (lancé automatiquement par Netlify)
+const fs = require("fs");
+const path = require("path");
+const R = path.join(__dirname, "..");
+const OUT = path.join(R, "_site");
+const SITE = "https://leboncadeau.net";
+const lire = f => fs.readFileSync(path.join(R, f), "utf8");
+
+const html = lire("index.html");
+const script = lire("script.js");
+const produits = JSON.parse(lire("data/produits.json"));
+const pages = JSON.parse(lire("data/pages.json"));
+
+// Réutilise les icônes, l'identifiant Amazon et les textes légaux du script du site
+const bloc = (debut, ouvre, ferme) => {
+  const i = script.indexOf(debut); const s = script.indexOf(ouvre, i); let d = 0, j = s;
+  for (; j < script.length; j++) { if (script[j] === ouvre) d++; else if (script[j] === ferme && !--d) break; }
+  return script.slice(s, j + 1);
+};
+const I = eval("(" + bloc("const I=", "{", "}") + ")");
+const LEGAL = eval("(" + bloc("const LEGAL=", "{", "}") + ")");
+const TAG = (script.match(/amazonTag:'([^']*)'/) || [])[1] || "";
+const LEGP = { mentions: "/mentions-legales/", transparence: "/transparence/", methode: "/notre-methode/" };
+const LEGT = { mentions: ["Mentions légales", "Éditeur, hébergeur, responsabilité et données personnelles du site Le Bon Cadeau."], transparence: ["Transparence et affiliation", "Comment Le Bon Cadeau est financé : liens affiliés, commissions et indépendance des sélections."], methode: ["Notre méthode", "Comment Le Bon Cadeau choisit ses idées cadeaux et met à jour ses sélections."] };
+const PATH = k => (k === "accueil" ? "/" : LEGP[k] || "/idees-cadeaux/" + k + "/");
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const enc = encodeURIComponent;
+const amz = q => "https://www.amazon.fr/s?k=" + enc(q) + (TAG ? "&tag=" + enc(TAG) : "");
+const fnac = q => "https://www.fnac.com/SearchResult/ResultList.aspx?Search=" + enc(q);
+const darty = q => "https://www.darty.com/nav/recherche?text=" + enc(q);
+const L = (u, t, c) => '<a class="btn' + (c ? " " + c : "") + '" href="' + esc(u) + '" target="_blank" rel="sponsored nofollow noopener">' + t + "</a>";
+const card = x => '<article class="card"><div class="ic"><svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true">' + (I[x.icone] || I.maison) + "</svg></div>" + (x.badge ? '<span class="badge">' + esc(x.badge) + "</span>" : "") + "<h3>" + esc(x.nom) + '</h3><div class="price">' + esc(x.prix) + "</div><p>" + esc(x.pourquoi) + '</p><div class="shops">' + L(amz(x.recherche), "Voir sur Amazon") + L(fnac(x.recherche), "Fnac", "o") + (/(^|,)(tech|maison)(,|$)/.test(x.tags.join(",")) ? L(darty(x.recherche), "Darty", "o") : "") + "</div></article>";
+const tri = [...produits].sort((a, b) => (b.badge ? 1 : 0) - (a.badge ? 1 : 0));
+
+const remplace = (h, re, val) => { if (!re.test(h)) throw new Error("Motif introuvable dans index.html : " + re); return h.replace(re, val); };
+
+function construire(k) {
+  const legal = !!LEGAL[k];
+  const p = pages[k];
+  const titre = legal ? LEGT[k][0] : p.titre;
+  const desc = legal ? LEGT[k][1] : p.intro;
+  const url = SITE + PATH(k);
+  const titreDoc = k === "accueil" ? "Le Bon Cadeau – Idées cadeaux pour tous les budgets" : titre + " | Le Bon Cadeau";
+  let h = html;
+  const meta = [
+    '<meta name="description" content="' + esc(desc) + '">',
+    '<link rel="canonical" href="' + url + '">',
+    '<meta property="og:type" content="website">',
+    '<meta property="og:locale" content="fr_FR">',
+    '<meta property="og:site_name" content="Le Bon Cadeau">',
+    '<meta property="og:title" content="' + esc(titreDoc) + '">',
+    '<meta property="og:description" content="' + esc(desc) + '">',
+    '<meta property="og:url" content="' + url + '">'
+  ];
+  let liste = [];
+  if (!legal) {
+    liste = tri.filter(x => x.tags.includes(p.filtre));
+    const ld = k === "accueil"
+      ? { "@context": "https://schema.org", "@type": "WebSite", name: "Le Bon Cadeau", url: SITE + "/", inLanguage: "fr-FR" }
+      : { "@context": "https://schema.org", "@type": "ItemList", name: titre, url, numberOfItems: liste.length, itemListElement: liste.map((x, i) => ({ "@type": "ListItem", position: i + 1, name: x.nom })) };
+    meta.push('<script type="application/ld+json">' + JSON.stringify(ld).replace(/</g, "\\u003c") + "</script>");
+  }
+  h = remplace(h, /<title>[^<]*<\/title>/, "<title>" + esc(titreDoc) + "</title>\n" + meta.join("\n"));
+  h = remplace(h, /<body>/, '<body data-page="' + k + '"' + (k === "accueil" ? "" : ' class="inner"') + ">");
+  h = remplace(h, /<h1 id="ptitle">[^<]*<\/h1>/, '<h1 id="ptitle">' + esc(legal ? titre : p.titre) + "</h1>");
+  h = remplace(h, /<p id="pintro">[^<]*<\/p>/, '<p id="pintro">' + esc(legal ? "Qui nous sommes et comment le site fonctionne." : p.intro) + "</p>");
+  h = h.replace(/(<nav[^>]*>[\s\S]*?<\/nav>)/g, n => n.split('href="' + PATH(k) + '"').join('href="' + PATH(k) + '" aria-current="page"'));
+  if (legal) {
+    h = remplace(h, /<div id="home">/, '<div id="home" hidden>');
+    h = remplace(h, /<div id="list">/, '<div id="list" hidden>');
+    h = remplace(h, /<div id="legal" class="prose"><\/div>/, '<div id="legal" class="prose">' + LEGAL[k] + "</div>");
+  } else {
+    if (k !== "accueil") h = remplace(h, /<div id="home">/, '<div id="home" hidden>');
+    h = remplace(h, /<h2 id="ltitle">[^<]*<\/h2>/, '<h2 id="ltitle">' + esc(p.sousTitre) + "</h2>");
+    h = remplace(h, /<p class="count" id="count" aria-live="polite"><\/p>/, '<p class="count" id="count" aria-live="polite">' + liste.length + (liste.length > 1 ? " idées" : " idée") + "</p>");
+    h = remplace(h, /<div class="grid" id="grid"><\/div>/, '<div class="grid" id="grid">' + liste.map(card).join("") + "</div>");
+    if (p.conseils && p.conseils.length)
+      h = remplace(h, /<aside class="tips" id="tips" hidden><\/aside>/, '<aside class="tips" id="tips"><h3>Nos conseils pour bien choisir</h3><ul>' + p.conseils.map(t => "<li>" + esc(t) + "</li>").join("") + "</ul></aside>");
+  }
+  return h;
+}
+
+// Écriture
+fs.rmSync(OUT, { recursive: true, force: true });
+fs.mkdirSync(OUT, { recursive: true });
+for (const f of ["script.js", "_headers"]) fs.copyFileSync(path.join(R, f), path.join(OUT, f));
+for (const d of ["data", "polices"]) fs.cpSync(path.join(R, d), path.join(OUT, d), { recursive: true });
+
+const urls = [];
+for (const k of [...Object.keys(pages), ...Object.keys(LEGAL)]) {
+  const dir = path.join(OUT, PATH(k));
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, "index.html"), construire(k));
+  urls.push({ loc: SITE + PATH(k), prio: k === "accueil" ? "1.0" : LEGAL[k] ? "0.2" : "0.8" });
+}
+
+// Page 404
+let p404 = construire("accueil");
+p404 = p404.replace(/<link rel="canonical"[^>]*>\n/, "").replace("<title>", '<meta name="robots" content="noindex">\n<title>');
+p404 = p404.replace(/<h1 id="ptitle">[^<]*<\/h1>/, '<h1 id="ptitle">Oups, cette page n\'existe pas</h1>').replace(/<p id="pintro">[^<]*<\/p>/, '<p id="pintro">Pas de panique : voici toutes nos idées cadeaux pour retrouver votre chemin.</p>');
+fs.writeFileSync(path.join(OUT, "404.html"), p404);
+
+const jour = new Date().toISOString().slice(0, 10);
+fs.writeFileSync(path.join(OUT, "sitemap.xml"), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls.map(u => "  <url><loc>" + u.loc + "</loc><lastmod>" + jour + "</lastmod><priority>" + u.prio + "</priority></url>").join("\n") + "\n</urlset>\n");
+fs.writeFileSync(path.join(OUT, "robots.txt"), "User-agent: *\nAllow: /\n\nSitemap: " + SITE + "/sitemap.xml\n");
+
+console.log("Pages générées : " + urls.length + " (+ 404, sitemap.xml, robots.txt) dans _site/");

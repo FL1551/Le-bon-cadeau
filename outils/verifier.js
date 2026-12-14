@@ -51,7 +51,7 @@ if (pages && typeof pages === "object") {
 }
 
 const html = lire("index.html");
-if (!html.includes('<script src="script.js"></script>')) erreurs.push("index.html ne charge plus script.js");
+if (!html.includes('<script src="/script.js"></script>')) erreurs.push("index.html ne charge plus script.js");
 if (!/Programme Partenaires d'Amazon/.test(html)) erreurs.push("La mention Partenaires Amazon a disparu du pied de page");
 
 for (const a of avert) console.log("Attention : " + a);

@@ -7,3 +7,4 @@ Site d'idées cadeaux en français, financé par l'affiliation : https://lebonca
 - Pages : `data/pages.json`
 - Procédure et règles : `MISE-A-JOUR.md`
 - Contrôle avant publication : `node outils/verifier.js`
+- Génération des pages (une par rubrique, adresses /idees-cadeaux/<clé>/), sitemap et robots : `node outils/generer.js`

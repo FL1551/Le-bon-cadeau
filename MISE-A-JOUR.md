@@ -12,6 +12,7 @@ Ce fichier décrit comment ajouter des produits et des pages. Il sert aux mises 
 | `script.js` | Affichage, recherche, icônes, identifiant Amazon | Rarement |
 | `_headers` et balise CSP dans `index.html` | Règles de sécurité | Ne pas toucher |
 | `outils/verifier.js` | Contrôle avant publication | Ne pas toucher |
+| `outils/generer.js` | Génère une page par rubrique, sitemap.xml et robots.txt dans `_site/` | Ne pas toucher |
 
 ## Ajouter un produit
 
@@ -42,7 +43,7 @@ Ajouter un objet à la liste de `data/produits.json` :
    ```
 2. Ajouter 3 conseils courts et concrets dans « conseils » (affichés sous la sélection, utiles pour Google).
 3. Donner ce tag à au moins 6 produits (le vérificateur exige au moins 3).
-4. Ajouter la page dans le menu latéral et le pied de page de `index.html`.
+4. Ajouter la page dans le menu latéral et le pied de page de `index.html`, avec l'adresse `/idees-cadeaux/<clé>/` (jamais de lien en `#`). La page, son titre pour Google et le sitemap sont générés automatiquement par `outils/generer.js`.
 5. Si la page est saisonnière, ajouter le lien dans le menu de `index.html` 6 à 8 semaines avant la date, et le retirer après.
 
 ## Règles à respecter
@@ -58,7 +59,7 @@ Ajouter un objet à la liste de `data/produits.json` :
 ## Avant de publier
 
 ```
-node outils/verifier.js
+node outils/verifier.js && node outils/generer.js
 ```
 
 Il doit afficher « OK ». Netlify relance le même contrôle à chaque publication (netlify.toml) et annule la mise en ligne s'il trouve une erreur. Chaque publication coûte 15 crédits Netlify : regrouper les modifications en un seul envoi.
