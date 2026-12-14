@@ -111,7 +111,7 @@ function coquille(k, titreDoc, desc, h1, intro, ld, corps) {
   h = remplace(h, /<body>/, '<body data-page="' + (k === "guides" ? "guides" : "guide") + '" class="inner">');
   h = remplace(h, /<h1 id="ptitle">[^<]*<\/h1>/, '<h1 id="ptitle">' + esc(h1) + "</h1>");
   h = remplace(h, /<p id="pintro">[^<]*<\/p>/, '<p id="pintro">' + esc(intro) + "</p>");
-  h = h.replace(/(<nav[^>]*>[\s\S]*?<\/nav>)/g, n => n.split('href="/guides/"').join('href="/guides/" aria-current="page"'));
+  h = h.split('class="guides-btn" href="/guides/"').join('class="guides-btn" href="/guides/" aria-current="page"');
   h = remplace(h, /<div id="home">/, '<div id="home" hidden>');
   h = remplace(h, /<div id="list">/, '<div id="list" hidden>');
   h = remplace(h, /<article id="guide" class="guide" hidden><\/article>/, '<article id="guide" class="guide">' + corps + "</article>");
