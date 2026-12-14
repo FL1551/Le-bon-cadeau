@@ -54,6 +54,32 @@ if (pages && typeof pages === "object") {
   }
 }
 
+// Guides (articles)
+let guides = {};
+try { if (fs.existsSync(path.join(racine, "data/guides.json"))) guides = JSON.parse(lire("data/guides.json")); }
+catch (e) { erreurs.push("data/guides.json n'est pas un JSON valide : " + e.message); }
+for (const [cle, g] of Object.entries(guides)) {
+  const id = `Guide « ${cle} »`;
+  if (!/^[a-z0-9-]+$/.test(cle)) erreurs.push(`${id} : l'adresse ne doit contenir que des minuscules, chiffres et tirets`);
+  for (const champ of ["titre", "description", "date"]) if (typeof g[champ] !== "string" || !g[champ].trim()) erreurs.push(`${id} : champ « ${champ} » manquant`);
+  if (g.date && !/^\d{4}-\d{2}-\d{2}$/.test(g.date)) erreurs.push(`${id} : « date » au format AAAA-MM-JJ`);
+  if (!Array.isArray(g.intro) || !g.intro.length) erreurs.push(`${id} : « intro » doit être une liste de paragraphes`);
+  if (!Array.isArray(g.sections) || !g.sections.length) erreurs.push(`${id} : au moins une section`);
+  let total = 0;
+  for (const s of g.sections || []) {
+    if (!s.titre) erreurs.push(`${id} : une section n'a pas de titre`);
+    for (const nom of s.produits || []) {
+      total++;
+      const p = Array.isArray(produits) && produits.find(x => x.nom === nom);
+      if (!p) erreurs.push(`${id} : produit « ${nom} » introuvable dans data/produits.json (nom exact)`);
+      else if (!p.asin) erreurs.push(`${id} : « ${nom} » n'a pas de fiche Amazon précise (asin) : obligatoire dans un guide`);
+    }
+  }
+  if (total < 3) erreurs.push(`${id} : au moins 3 produits avec lien Amazon direct`);
+  for (const [t, c] of g.liens || []) if (!pages || !pages[c]) erreurs.push(`${id} : lien vers la rubrique « ${c} » inconnue`);
+  if (/\b\d+([.,]\d+)?\s*(étoiles|\/5)\b|avis client/i.test(JSON.stringify(g))) erreurs.push(`${id} : pas de note ni d'avis inventé dans le texte`);
+}
+
 const html = lire("index.html");
 if (!html.includes('<script src="/script.js"></script>')) erreurs.push("index.html ne charge plus script.js");
 if (!/Programme Partenaires d'Amazon/.test(html)) erreurs.push("La mention Partenaires Amazon a disparu du pied de page");
@@ -63,4 +89,4 @@ if (erreurs.length) {
   console.error("\n" + erreurs.length + " erreur(s), ne pas publier :\n- " + erreurs.join("\n- "));
   process.exit(1);
 }
-console.log(`OK : ${produits.length} produits, ${Object.keys(pages).length} pages. Le site peut être publié.`);
+console.log(`OK : ${produits.length} produits, ${Object.keys(pages).length} pages, ${Object.keys(guides).length} guide(s). Le site peut être publié.`);

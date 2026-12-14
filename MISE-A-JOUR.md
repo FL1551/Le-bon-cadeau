@@ -89,3 +89,9 @@ Il doit afficher « OK ». Netlify relance le même contrôle à chaque publicat
 | rentree | début juillet | septembre |
 | black-friday | début octobre | fin novembre |
 | noel | septembre (mise à jour) | 25 décembre |
+
+## Guides (articles) : data/guides.json
+
+Chaque guide est publié à l'adresse /guides/<clé>/ et listé sur /guides/ et sur l'accueil. Champs : titre, titreGoogle (60 caractères max), description (155 max), date (AAAA-MM-JJ), maj (facultatif), intro (liste de paragraphes), sections (titre, texte, produits = noms exacts de data/produits.json), conseils (titre, liste), faq (q, r), liens ([texte, clé de rubrique]).
+
+Règle permanente : un guide sert à déclencher des achats. Chaque produit cité DOIT avoir une fiche Amazon précise (« asin ») : il s'affiche avec sa carte, « Notre choix » et le bouton « Voir le produit sur Amazon ». Si une idée n'est pas encore dans data/produits.json, l'y ajouter d'abord (avec asin et modele). Le vérificateur bloque un guide qui cite un produit sans asin.

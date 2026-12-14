@@ -74,6 +74,7 @@ $('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b
 $('q').addEventListener('input',draw);
 function route(){
  const k=document.body.dataset.page||'accueil';
+ if(k==='guide'||k==='guides')return;
  document.body.classList.toggle('inner',k!=='accueil');
  document.querySelectorAll('nav a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')===PATH(k)));
  if(LEGAL[k]){$('legal').innerHTML=LEGAL[k];$('legal').hidden=false;$('list').hidden=true;$('home').hidden=true;}

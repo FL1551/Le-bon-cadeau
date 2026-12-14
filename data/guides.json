@@ -1,0 +1,65 @@
+{
+  "cadeau-noel-derniere-minute": {
+    "titre": "Cadeaux de Noël de dernière minute : 15 idées livrées à temps",
+    "titreGoogle": "Cadeau de Noël de dernière minute : 15 idées livrées à temps",
+    "description": "Plus que quelques jours avant Noël ? 15 idées cadeaux bien notées, classées par budget, avec nos conseils pour être livré à temps.",
+    "date": "2026-12-14",
+    "intro": [
+      "Noël approche et il vous manque encore un cadeau ? Pas de panique : il est encore temps de trouver une belle idée, à condition de choisir un produit bien noté et livré rapidement.",
+      "Nous avons sélectionné 15 cadeaux qui plaisent à presque tout le monde, classés par budget. Pour chacun, nous avons retenu un modèle précis parmi les mieux notés et les plus vendus, pour éviter les mauvaises surprises. Un clic sur le bouton vous mène directement à sa fiche Amazon."
+    ],
+    "sections": [
+      {
+        "titre": "Moins de 30 €",
+        "texte": "Pour un collègue, un hôte de réveillon ou un petit cadeau en plus : des valeurs sûres qui font toujours plaisir.",
+        "produits": ["Coffret de chocolats fins", "Bougie parfumée artisanale", "Coffret de thés ou de cafés", "Jeu de société d'ambiance", "Mug isotherme"]
+      },
+      {
+        "titre": "De 30 à 60 €",
+        "texte": "Le budget idéal pour un vrai cadeau utile, qui servira bien après les fêtes.",
+        "produits": ["Plaid tout doux", "Batterie externe 10 000 mAh", "Enceinte Bluetooth étanche", "Coffret de soins pour le corps", "Appareil à raclette"]
+      },
+      {
+        "titre": "De 60 à 100 €",
+        "texte": "Pour faire plaisir à un proche avec un cadeau qui sort de l'ordinaire.",
+        "produits": ["Jeu de construction pour adultes", "Pistolet de massage", "Appareil photo instantané"]
+      },
+      {
+        "titre": "Plus de 100 €",
+        "texte": "Le grand cadeau de l'année, pour un conjoint, un parent ou un ado.",
+        "produits": ["Liseuse numérique", "Casque à réduction de bruit"]
+      }
+    ],
+    "conseils": {
+      "titre": "Nos conseils pour être livré à temps",
+      "liste": [
+        "Regardez la date de livraison avant d'acheter : elle s'affiche sur chaque fiche, à côté du bouton d'achat.",
+        "Privilégiez les produits expédiés par Amazon, en général livrés plus vite que ceux des vendeurs extérieurs.",
+        "Faites livrer en point relais ou en casier si vous n'êtes pas chez vous en journée.",
+        "Cochez l'option cadeau si elle est proposée : le prix n'apparaît pas sur le bon de livraison.",
+        "Vraiment trop tard ? Offrez une carte cadeau numérique : elle arrive par e-mail en quelques minutes."
+      ]
+    },
+    "faq": [
+      {
+        "q": "Quel cadeau offrir quand on ne connaît pas bien la personne ?",
+        "r": "Misez sur un cadeau qui se consomme ou qui réchauffe : chocolats, thé, bougie ou plaid. Ils plaisent presque à coup sûr et ne prennent pas de place."
+      },
+      {
+        "q": "Quel cadeau de Noël à moins de 20 € ?",
+        "r": "Un jeu de cartes pour l'apéro, un mug isotherme ou une bougie parfumée restent souvent sous les 20 €, selon les offres du moment."
+      },
+      {
+        "q": "Comment choisir un cadeau high-tech sans se tromper ?",
+        "r": "Choisissez un modèle très bien noté, avec beaucoup d'avis d'acheteurs. C'est ce que nous faisons pour chaque idée du site."
+      }
+    ],
+    "liens": [
+      ["Toutes nos idées de dernière minute", "derniere-minute"],
+      ["Nos idées cadeaux de Noël", "noel"],
+      ["Cadeaux à moins de 30 €", "budget-30"],
+      ["Cadeaux pour homme", "homme"],
+      ["Cadeaux pour femme", "femme"]
+    ]
+  }
+}

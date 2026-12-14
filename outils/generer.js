@@ -13,6 +13,7 @@ const html = lire("index.html");
 const script = lire("script.js");
 const produits = JSON.parse(lire("data/produits.json"));
 const pages = JSON.parse(lire("data/pages.json"));
+const guides = fs.existsSync(path.join(R, "data/guides.json")) ? JSON.parse(lire("data/guides.json")) : {};
 
 // Réutilise les icônes, l'identifiant Amazon et les textes légaux du script du site
 const bloc = (debut, ouvre, ferme) => {
@@ -25,7 +26,7 @@ const LEGAL = eval("(" + bloc("const LEGAL=", "{", "}") + ")");
 const TAG = (script.match(/amazonTag:'([^']*)'/) || [])[1] || "";
 const LEGP = { mentions: "/mentions-legales/", transparence: "/transparence/", methode: "/notre-methode/" };
 const LEGT = { mentions: ["Mentions légales", "Éditeur, hébergeur, responsabilité et données personnelles du site Le Bon Cadeau."], transparence: ["Transparence et affiliation", "Comment Le Bon Cadeau est financé : liens affiliés, commissions et indépendance des sélections."], methode: ["Notre méthode", "Comment Le Bon Cadeau choisit ses idées cadeaux et met à jour ses sélections."] };
-const PATH = k => (k === "accueil" ? "/" : LEGP[k] || "/idees-cadeaux/" + k + "/");
+const PATH = k => (k === "accueil" ? "/" : k === "guides" ? "/guides/" : k.startsWith("guide:") ? "/guides/" + k.slice(6) + "/" : LEGP[k] || "/idees-cadeaux/" + k + "/");
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const enc = encodeURIComponent;
@@ -68,6 +69,7 @@ function construire(k) {
     meta.push('<script type="application/ld+json">' + JSON.stringify(ld).replace(/</g, "\\u003c") + "</script>");
   }
   h = remplace(h, /<title>[^<]*<\/title>/, "<title>" + esc(titreDoc) + "</title>\n" + meta.join("\n"));
+  h = remplace(h, /<div class="glist" id="gtiles"><\/div>/, '<div class="glist" id="gtiles">' + Object.entries(guides).map(([g, v]) => '<a class="gcard" href="' + PATH("guide:" + g) + '"><strong>' + esc(v.titre) + "</strong><span>" + esc(v.description) + "</span><em>Lire le guide →</em></a>").join("") + "</div>");
   h = remplace(h, /<body>/, '<body data-page="' + k + '"' + (k === "accueil" ? "" : ' class="inner"') + ">");
   h = remplace(h, /<h1 id="ptitle">[^<]*<\/h1>/, '<h1 id="ptitle">' + esc(legal ? titre : p.titre) + "</h1>");
   h = remplace(h, /<p id="pintro">[^<]*<\/p>/, '<p id="pintro">' + esc(legal ? "Qui nous sommes et comment le site fonctionne." : p.intro) + "</p>");
@@ -87,6 +89,57 @@ function construire(k) {
   return h;
 }
 
+// Guides (articles) : data/guides.json
+const parNom = Object.fromEntries(produits.map(x => [x.nom, x]));
+const dateFr = d => new Date(d + "T12:00:00Z").toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
+function coquille(k, titreDoc, desc, h1, intro, ld, corps) {
+  const url = SITE + PATH(k);
+  let h = html;
+  const meta = [
+    '<meta name="description" content="' + esc(desc) + '">',
+    '<link rel="canonical" href="' + url + '">',
+    '<meta property="og:type" content="' + (k.startsWith("guide:") ? "article" : "website") + '">',
+    '<meta property="og:locale" content="fr_FR">',
+    '<meta property="og:site_name" content="Le Bon Cadeau">',
+    '<meta property="og:title" content="' + esc(titreDoc) + '">',
+    '<meta property="og:description" content="' + esc(desc) + '">',
+    '<meta property="og:url" content="' + url + '">',
+    '<script type="application/ld+json">' + JSON.stringify(ld).replace(/</g, "\\u003c") + "</script>"
+  ];
+  h = remplace(h, /<title>[^<]*<\/title>/, "<title>" + esc(titreDoc) + "</title>\n" + meta.join("\n"));
+  h = remplace(h, /<div class="glist" id="gtiles"><\/div>/, '<div class="glist" id="gtiles"></div>');
+  h = remplace(h, /<body>/, '<body data-page="' + (k === "guides" ? "guides" : "guide") + '" class="inner">');
+  h = remplace(h, /<h1 id="ptitle">[^<]*<\/h1>/, '<h1 id="ptitle">' + esc(h1) + "</h1>");
+  h = remplace(h, /<p id="pintro">[^<]*<\/p>/, '<p id="pintro">' + esc(intro) + "</p>");
+  h = h.replace(/(<nav[^>]*>[\s\S]*?<\/nav>)/g, n => n.split('href="/guides/"').join('href="/guides/" aria-current="page"'));
+  h = remplace(h, /<div id="home">/, '<div id="home" hidden>');
+  h = remplace(h, /<div id="list">/, '<div id="list" hidden>');
+  h = remplace(h, /<article id="guide" class="guide" hidden><\/article>/, '<article id="guide" class="guide">' + corps + "</article>");
+  return h;
+}
+function construireGuide(g) {
+  const v = guides[g];
+  const k = "guide:" + g;
+  const ld = { "@context": "https://schema.org", "@type": "Article", headline: v.titre, description: v.description, datePublished: v.date, dateModified: v.maj || v.date, inLanguage: "fr-FR", mainEntityOfPage: SITE + PATH(k), author: { "@type": "Organization", name: "Le Bon Cadeau", url: SITE + "/" }, publisher: { "@type": "Organization", name: "Le Bon Cadeau" } };
+  let n = 0;
+  const corps =
+    '<p class="crumb"><a href="/">Accueil</a> › <a href="/guides/">Guides</a></p>' +
+    '<p class="gmeta">Mis à jour le ' + dateFr(v.maj || v.date) + " · Prix indicatifs, à vérifier sur la fiche du produit.</p>" +
+    '<div class="gtxt">' + v.intro.map(t => "<p>" + esc(t) + "</p>").join("") + "</div>" +
+    '<nav class="gsom" aria-label="Sommaire"><strong>Au sommaire</strong>' + v.sections.map((s, i) => '<a href="#s' + (i + 1) + '">' + esc(s.titre) + "</a>").join("") + (v.conseils ? '<a href="#conseils">' + esc(v.conseils.titre) + "</a>" : "") + "</nav>" +
+    v.sections.map((s, i) => '<h2 id="s' + (i + 1) + '">' + esc(s.titre) + "</h2>" + (s.texte ? '<p class="gtxt">' + esc(s.texte) + "</p>" : "") + '<div class="grid">' + s.produits.map(nom => card(parNom[nom]).replace('<article class="card">', '<article class="card"><span class="num">' + ++n + "</span>")).join("") + "</div>").join("") +
+    (v.conseils ? '<aside class="tips" id="conseils"><h3>' + esc(v.conseils.titre) + "</h3><ul>" + v.conseils.liste.map(t => "<li>" + esc(t) + "</li>").join("") + "</ul></aside>" : "") +
+    (v.faq && v.faq.length ? '<h2>Questions fréquentes</h2><div class="gtxt">' + v.faq.map(f => "<h3>" + esc(f.q) + "</h3><p>" + esc(f.r) + "</p>").join("") + "</div>" : "") +
+    (v.liens && v.liens.length ? '<h2>Encore plus d\'idées</h2><div class="tiles">' + v.liens.map(([t, c]) => '<a class="tile" href="' + PATH(c) + '">' + esc(t) + "</a>").join("") + "</div>" : "") +
+    '<p class="sample">Certains liens sont affiliés : nous pouvons toucher une commission sur vos achats, sans surcoût pour vous. <a href="/transparence/">En savoir plus</a></p>';
+  return coquille(k, (v.titreGoogle || v.titre) + " | Le Bon Cadeau", v.description, v.titre, v.description, ld, corps);
+}
+function construireGuides() {
+  const ld = { "@context": "https://schema.org", "@type": "CollectionPage", name: "Guides cadeaux", url: SITE + "/guides/", inLanguage: "fr-FR" };
+  const corps = '<div class="glist">' + Object.entries(guides).map(([g, v]) => '<a class="gcard" href="' + PATH("guide:" + g) + '"><strong>' + esc(v.titre) + "</strong><span>" + esc(v.description) + "</span><em>Lire le guide →</em></a>").join("") + "</div>";
+  return coquille("guides", "Guides cadeaux : nos sélections et conseils | Le Bon Cadeau", "Nos guides pour trouver le bon cadeau : sélections par occasion et par budget, avec des produits bien notés et nos conseils d'achat.", "Nos guides cadeaux", "Des sélections prêtes à offrir et nos conseils pour ne pas se tromper.", ld, corps);
+}
+
 // Écriture
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
@@ -99,6 +152,16 @@ for (const k of [...Object.keys(pages), ...Object.keys(LEGAL)]) {
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, "index.html"), construire(k));
   urls.push({ loc: SITE + PATH(k), prio: k === "accueil" ? "1.0" : LEGAL[k] ? "0.2" : "0.8" });
+}
+
+if (Object.keys(guides).length) {
+  const pagesG = [["guides", construireGuides()], ...Object.keys(guides).map(g => ["guide:" + g, construireGuide(g)])];
+  for (const [k, contenu] of pagesG) {
+    const dir = path.join(OUT, PATH(k));
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, "index.html"), contenu);
+    urls.push({ loc: SITE + PATH(k), prio: k === "guides" ? "0.7" : "0.8" });
+  }
 }
 
 // Page 404
