@@ -2617,5 +2617,133 @@
   ],
   "asin": "B00REB9VTO",
   "modele": "Alpine PartyPlug"
+ },
+ {
+  "nom": "Coffret naissance girafe de dentition",
+  "icone": "de",
+  "prix": "≈ 25 à 40 €",
+  "recherche": "coffret naissance sophie la girafe",
+  "pourquoi": "Le premier jouet culte des bébés, en coffret prêt à offrir avec un hochet cœur et une carte à personnaliser.",
+  "tags": [
+   "b30",
+   "b50",
+   "enfant",
+   "original"
+  ],
+  "asin": "B0CJK252CT",
+  "modele": "Vulli coffret Sophie la girafe + hochet cœur"
+ },
+ {
+  "nom": "Kit empreintes de bébé avec cadre",
+  "icone": "photo",
+  "prix": "≈ 20 à 35 €",
+  "recherche": "kit empreinte bébé cadre",
+  "pourquoi": "Pour garder pour toujours l'empreinte de la petite main et du petit pied, dans un joli cadre en bois.",
+  "tags": [
+   "b30",
+   "b50",
+   "enfant",
+   "perso",
+   "grandsparents"
+  ],
+  "asin": "B078TLB5N3",
+  "modele": "chuckle kit empreintes mains et pieds"
+ },
+ {
+  "nom": "Tapis d'éveil musical",
+  "icone": "plaid",
+  "prix": "≈ 50 à 90 €",
+  "recherche": "tapis d'éveil bébé arches musical",
+  "pourquoi": "Un cadeau qui sert tous les jours : bébé y joue sur le dos puis sur le ventre, avec des jouets à attraper.",
+  "tags": [
+   "b100",
+   "enfant"
+  ],
+  "asin": "B0722YDZF5",
+  "modele": "Tiny Love Dynamic Gymini"
+ },
+ {
+  "nom": "Doudou lapin tout doux",
+  "icone": "coeur",
+  "prix": "≈ 25 à 45 €",
+  "recherche": "doudou lapin jellycat",
+  "pourquoi": "Le doudou que l'on garde des années, d'une douceur incroyable.",
+  "tags": [
+   "b30",
+   "b50",
+   "enfant"
+  ],
+  "asin": "B07G3K9L9S",
+  "modele": "Jellycat Bashful lapin"
+ },
+ {
+  "nom": "Veilleuse musicale projecteur",
+  "icone": "lampe",
+  "prix": "≈ 30 à 45 €",
+  "recherche": "veilleuse bébé projecteur musicale",
+  "pourquoi": "Elle projette une lumière apaisante au plafond et joue des berceuses pour aider bébé à s'endormir.",
+  "tags": [
+   "b50",
+   "enfant"
+  ],
+  "asin": "B01M2X05AT",
+  "modele": "Pabobo Kid Sleep Aqua Dream"
+ },
+ {
+  "nom": "Lot de langes en mousseline",
+  "icone": "plaid",
+  "prix": "≈ 20 à 35 €",
+  "recherche": "langes mousseline coton bio 120x120",
+  "pourquoi": "Le cadeau utile que tous les jeunes parents adorent : couverture, bavoir, protège-épaule… on s'en sert partout.",
+  "tags": [
+   "b30",
+   "b50",
+   "enfant"
+  ],
+  "asin": "B0C6KSM7PS",
+  "modele": "Micu Micu lot de 3 langes 120 × 120 cm"
+ },
+ {
+  "nom": "Album de naissance à remplir",
+  "icone": "livre",
+  "prix": "≈ 15 à 25 €",
+  "recherche": "album naissance première année",
+  "pourquoi": "Pour noter les premières fois et coller les photos de la première année de bébé.",
+  "tags": [
+   "b20",
+   "b30",
+   "enfant",
+   "perso",
+   "livres"
+  ],
+  "asin": "B019DF887O",
+  "modele": "Mon album de naissance (L'imprévu)"
+ },
+ {
+  "nom": "Babyphone vidéo",
+  "icone": "cam",
+  "prix": "≈ 120 à 170 €",
+  "recherche": "babyphone vidéo philips avent",
+  "pourquoi": "Un vrai cadeau à plusieurs : les parents voient et entendent bébé de jour comme de nuit.",
+  "tags": [
+   "b200",
+   "enfant"
+  ],
+  "asin": "B07KS8MP5Y",
+  "modele": "Philips Avent SCD833/26"
+ },
+ {
+  "nom": "Cape de bain bébé avec gant",
+  "icone": "plaid",
+  "prix": "≈ 15 à 30 €",
+  "recherche": "cape de bain bébé capuche bambou",
+  "pourquoi": "Douce et absorbante, avec sa capuche pour garder bébé au chaud à la sortie du bain.",
+  "tags": [
+   "b20",
+   "b30",
+   "enfant"
+  ],
+  "asin": "B0BMTVRHPV",
+  "modele": "Cape de bain 90 × 90 cm coton et bambou + gant"
  }
 ]

@@ -229,5 +229,269 @@
       ],
       "cta": "Lire le guide"
     }
+  },
+  {
+    "id": "sport-cadeaux-pour-lui",
+    "date": "2026-12-15",
+    "tableau": "homme",
+    "page": "/guides/cadeau-sport-homme-femme/",
+    "titre": "Idées cadeaux sport pour homme",
+    "description": "Haltères réglables, barre de traction, sac de randonnée, pistolet de massage… Nos idées cadeaux de sport pour lui, bien notées et pour tous les budgets.",
+    "visuel": {
+      "theme": "homme",
+      "kick": "SPORT",
+      "titre": "Cadeaux de sport<br>pour lui",
+      "sousTitre": "Muscu, rando et récup",
+      "items": [
+        [
+          "haltere",
+          "Haltères réglables"
+        ],
+        [
+          "haltere",
+          "Barre de traction"
+        ],
+        [
+          "valise",
+          "Sac de randonnée"
+        ],
+        [
+          "batt",
+          "Pistolet de massage"
+        ]
+      ],
+      "cta": "Lire le guide"
+    }
+  },
+  {
+    "id": "sport-cadeaux-pour-elle",
+    "date": "2026-12-15",
+    "tableau": "femme",
+    "page": "/guides/cadeau-sport-homme-femme/",
+    "titre": "Idées cadeaux sport pour femme",
+    "description": "Tapis de yoga, mini stepper, bracelet connecté, gourde isotherme… Nos idées cadeaux de sport pour elle, pour bouger à la maison et bien récupérer.",
+    "visuel": {
+      "theme": "femme",
+      "kick": "SPORT",
+      "titre": "Cadeaux de sport<br>pour elle",
+      "sousTitre": "Yoga, cardio et bien-être",
+      "items": [
+        [
+          "plaid",
+          "Tapis de yoga"
+        ],
+        [
+          "velo",
+          "Mini stepper"
+        ],
+        [
+          "montre",
+          "Bracelet connecté"
+        ],
+        [
+          "gourde",
+          "Gourde isotherme"
+        ]
+      ],
+      "cta": "Lire le guide"
+    }
+  },
+  {
+    "id": "ado-cadeaux-high-tech",
+    "date": "2026-12-15",
+    "tableau": "homme",
+    "page": "/guides/idees-cadeaux-ado/",
+    "titre": "Idées cadeaux pour ado : high-tech et gaming",
+    "description": "Écouteurs sans fil, enceinte Bluetooth, casque gaming, manette… 14 idées cadeaux qui font vraiment plaisir aux ados, filles et garçons.",
+    "visuel": {
+      "theme": "homme",
+      "kick": "POUR ADO",
+      "titre": "Cadeaux qui plaisent<br>aux ados",
+      "sousTitre": "14 idées qui plaisent vraiment",
+      "items": [
+        [
+          "casque",
+          "Écouteurs sans fil"
+        ],
+        [
+          "son",
+          "Enceinte Bluetooth"
+        ],
+        [
+          "jeu",
+          "Manette sans fil"
+        ],
+        [
+          "drone",
+          "Mini drone"
+        ]
+      ],
+      "cta": "Lire le guide"
+    }
+  },
+  {
+    "id": "ado-cadeaux-chambre-style",
+    "date": "2026-12-15",
+    "tableau": "femme",
+    "page": "/guides/idees-cadeaux-ado/",
+    "titre": "Idées cadeaux ado fille et garçon",
+    "description": "Appareil photo instantané, ruban LED pour la chambre, sac banane, palette de maquillage… Nos idées cadeaux pour ado, des petits prix aux grands cadeaux.",
+    "visuel": {
+      "theme": "femme",
+      "kick": "POUR ADO",
+      "titre": "Idées cadeaux<br>pour ado",
+      "sousTitre": "Chambre, style et photos",
+      "items": [
+        [
+          "photo",
+          "Appareil photo instantané"
+        ],
+        [
+          "lampe",
+          "Ruban LED"
+        ],
+        [
+          "valise",
+          "Sac banane"
+        ],
+        [
+          "flacon",
+          "Palette maquillage"
+        ]
+      ],
+      "cta": "Lire le guide"
+    }
+  },
+  {
+    "id": "depart-collegue-petit-budget",
+    "date": "2026-12-15",
+    "tableau": "petits-prix",
+    "page": "/guides/cadeau-depart-collegue/",
+    "titre": "Cadeau de départ pour un collègue : idées à petit prix",
+    "description": "Carnet élégant, mug isotherme, coffret de thé, plante… Nos idées de cadeau de départ pour un collègue, à moins de 30 €, et nos conseils pour la cagnotte.",
+    "visuel": {
+      "theme": "prix",
+      "kick": "DÉPART",
+      "titre": "Cadeau de départ<br>d'un collègue",
+      "sousTitre": "13 idées, du petit prix à la cagnotte",
+      "items": [
+        [
+          "livre",
+          "Carnet élégant"
+        ],
+        [
+          "tasse",
+          "Mug isotherme"
+        ],
+        [
+          "tasse",
+          "Coffret de thé"
+        ],
+        [
+          "plante",
+          "Plante grasse"
+        ]
+      ],
+      "cta": "Lire le guide"
+    }
+  },
+  {
+    "id": "depart-collegue-retraite",
+    "date": "2026-12-15",
+    "tableau": "homme",
+    "page": "/guides/cadeau-depart-collegue/",
+    "titre": "Cadeau départ en retraite : idées pour un collègue",
+    "description": "Liseuse, jumelles, kit de jardinage, casque à réduction de bruit… Nos idées de cadeau pour le départ en retraite d'un collègue, à offrir avec la cagnotte de l'équipe.",
+    "visuel": {
+      "theme": "noel",
+      "kick": "RETRAITE",
+      "titre": "Cadeau de départ<br>en retraite",
+      "sousTitre": "Pour profiter du temps libre",
+      "items": [
+        [
+          "livre",
+          "Liseuse"
+        ],
+        [
+          "cam",
+          "Jumelles"
+        ],
+        [
+          "plante",
+          "Graines de fleurs"
+        ],
+        [
+          "casque",
+          "Casque sans fil"
+        ]
+      ],
+      "cta": "Lire le guide"
+    }
+  },
+  {
+    "id": "naissance-cadeaux-bebe",
+    "date": "2026-12-15",
+    "tableau": "femme",
+    "page": "/guides/cadeau-naissance/",
+    "titre": "Idées cadeaux de naissance pour bébé",
+    "description": "Sophie la girafe, doudou tout doux, tapis d'éveil, veilleuse musicale… Nos idées de cadeau de naissance bien notées pour souhaiter la bienvenue à bébé.",
+    "visuel": {
+      "theme": "meres",
+      "kick": "NAISSANCE",
+      "titre": "Cadeaux de naissance<br>pour bébé",
+      "sousTitre": "Doux, utiles et sûrs",
+      "items": [
+        [
+          "de",
+          "Sophie la girafe"
+        ],
+        [
+          "coeur",
+          "Doudou tout doux"
+        ],
+        [
+          "plaid",
+          "Tapis d'éveil"
+        ],
+        [
+          "lampe",
+          "Veilleuse musicale"
+        ]
+      ],
+      "cta": "Lire le guide"
+    }
+  },
+  {
+    "id": "naissance-cadeaux-parents",
+    "date": "2026-12-15",
+    "tableau": "petits-prix",
+    "page": "/guides/cadeau-naissance/",
+    "titre": "Cadeau de naissance utile pour les jeunes parents",
+    "description": "Langes en mousseline, cape de bain, kit d'empreintes, album de naissance… Les cadeaux de naissance que les jeunes parents utilisent vraiment, dès 15 €.",
+    "visuel": {
+      "theme": "paques",
+      "kick": "NAISSANCE",
+      "titre": "Cadeaux utiles<br>pour jeunes parents",
+      "sousTitre": "Souvenirs et indispensables",
+      "items": [
+        [
+          "plaid",
+          "Langes en mousseline"
+        ],
+        [
+          "plaid",
+          "Cape de bain"
+        ],
+        [
+          "photo",
+          "Kit d'empreintes"
+        ],
+        [
+          "livre",
+          "Album de naissance"
+        ]
+      ],
+      "cta": "Lire le guide"
+    }
   }
 ]

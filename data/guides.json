@@ -188,5 +188,351 @@
         "femme"
       ]
     ]
+  },
+  "cadeau-sport-homme-femme": {
+    "titre": "Cadeaux de sport : 14 idées pour lui et pour elle",
+    "titreGoogle": "Cadeau sport : 14 idées pour homme et femme",
+    "description": "Musculation, yoga, course, randonnée : 14 idées cadeaux de sport bien notées, pour lui, pour elle et à petit prix, avec nos conseils pour bien choisir.",
+    "date": "2026-12-15",
+    "intro": [
+      "Offrir un cadeau de sport, c'est offrir de la motivation. Encore faut-il tomber juste : le bon équipement dépend de la pratique, du niveau et de la place disponible à la maison.",
+      "Nous avons sélectionné 14 idées classées en trois familles : pour lui, pour elle et à petit prix. Chaque idée renvoie vers un modèle précis, parmi les mieux notés et les plus vendus."
+    ],
+    "sections": [
+      {
+        "titre": "Pour lui",
+        "texte": "Pour se muscler à la maison ou partir à l'aventure.",
+        "produits": [
+          "Haltères réglables",
+          "Barre de traction de porte",
+          "Sac à dos de randonnée",
+          "Lampe frontale rechargeable",
+          "Pistolet de massage"
+        ]
+      },
+      {
+        "titre": "Pour elle",
+        "texte": "Pour bouger chez soi, à son rythme, et bien récupérer.",
+        "produits": [
+          "Tapis de yoga épais",
+          "Mini stepper",
+          "Bracelet connecté sport",
+          "Ballon de gym",
+          "Gourde isotherme"
+        ]
+      },
+      {
+        "titre": "Petits prix, moins de 30 €",
+        "texte": "Des accessoires simples et efficaces, parfaits pour un petit cadeau.",
+        "produits": [
+          "Bandes élastiques de musculation",
+          "Corde à sauter avec compteur",
+          "Rouleau de massage",
+          "Roue abdominale"
+        ]
+      }
+    ],
+    "conseils": {
+      "titre": "Nos conseils pour choisir un cadeau de sport",
+      "liste": [
+        "Partez de la pratique de la personne : un coureur, un yogi et un adepte de musculation n'ont pas les mêmes besoins.",
+        "Pour un débutant, préférez un accessoire simple et polyvalent plutôt qu'un appareil encombrant.",
+        "Vérifiez la place disponible avant d'offrir un appareil de sport pour la maison.",
+        "Les cadeaux de récupération (massage, rouleau) plaisent à tous les sportifs, quel que soit leur niveau.",
+        "Gardez le ticket cadeau : une taille ou un poids peut devoir être échangé."
+      ]
+    },
+    "faq": [
+      {
+        "q": "Quel cadeau offrir à un sportif qui a déjà tout ?",
+        "r": "Misez sur la récupération : un pistolet de massage ou un rouleau de massage sont appréciés par tous les sportifs, même très équipés."
+      },
+      {
+        "q": "Quel cadeau de sport pour quelqu'un qui veut se (re)mettre au sport ?",
+        "r": "Un équipement simple pour la maison, comme des bandes élastiques, un tapis de yoga ou une corde à sauter, permet de commencer sans abonnement."
+      },
+      {
+        "q": "Quel cadeau de sport à moins de 30 € ?",
+        "r": "Bandes élastiques, corde à sauter avec compteur, rouleau de massage ou roue abdominale : des accessoires utiles et bien notés."
+      }
+    ],
+    "liens": [
+      [
+        "Toutes nos idées sport",
+        "sport"
+      ],
+      [
+        "Sport à la maison",
+        "sport-maison"
+      ],
+      [
+        "Cadeaux pour homme",
+        "homme"
+      ],
+      [
+        "Cadeaux pour femme",
+        "femme"
+      ]
+    ]
+  },
+  "idees-cadeaux-ado": {
+    "titre": "Idées cadeaux pour ado : 14 cadeaux qui font vraiment plaisir",
+    "titreGoogle": "Idées cadeaux ado : 14 cadeaux qui plaisent vraiment",
+    "description": "Pas facile de faire plaisir à un ado ! 14 idées cadeaux bien notées : high-tech, gaming, déco de chambre, style et jeux, pour fille et garçon.",
+    "date": "2026-12-15",
+    "intro": [
+      "Faire plaisir à un adolescent, c'est un vrai défi : ses goûts changent vite et il sait ce qu'il veut. Bonne nouvelle, certains cadeaux plaisent à presque tous les ados.",
+      "Voici 14 idées classées par univers : high-tech, gaming, chambre et style, jeux et lecture. Chaque idée renvoie vers un modèle précis, parmi les mieux notés et les plus vendus."
+    ],
+    "sections": [
+      {
+        "titre": "High-tech",
+        "texte": "Les incontournables pour la musique, les photos et le quotidien.",
+        "produits": [
+          "Écouteurs sans fil d'entrée de gamme",
+          "Enceinte Bluetooth étanche",
+          "Appareil photo instantané",
+          "Batterie externe 10 000 mAh"
+        ]
+      },
+      {
+        "titre": "Gaming",
+        "texte": "Pour les joueurs, sur PC ou sur console.",
+        "produits": [
+          "Casque gaming",
+          "Manette sans fil pour PC",
+          "Clavier mécanique gaming"
+        ]
+      },
+      {
+        "titre": "Chambre et style",
+        "texte": "Pour personnaliser sa chambre et son look.",
+        "produits": [
+          "Ruban LED gaming",
+          "Lampe projecteur ciel étoilé",
+          "Sac banane",
+          "Palette de maquillage"
+        ]
+      },
+      {
+        "titre": "Jeux et lecture",
+        "texte": "Pour décrocher des écrans, seul ou entre amis.",
+        "produits": [
+          "Jeu de société d'ambiance",
+          "Intégrale de bande dessinée",
+          "Mini drone pour débutant"
+        ]
+      }
+    ],
+    "conseils": {
+      "titre": "Nos conseils pour un cadeau d'ado réussi",
+      "liste": [
+        "Demandez discrètement à ses parents ou ses amis ce qui lui manque en ce moment.",
+        "Les cadeaux utiles au quotidien (écouteurs, batterie) sont rarement une erreur.",
+        "Pour un joueur, vérifiez sa plateforme (PC, PlayStation, Xbox) avant d'acheter un accessoire.",
+        "Évitez les vêtements trop marqués : les goûts changent très vite à cet âge.",
+        "Une carte cadeau en plus d'un petit objet laisse aussi le plaisir de choisir."
+      ]
+    },
+    "faq": [
+      {
+        "q": "Quel cadeau offrir à un ado de 15 ans ?",
+        "r": "Des écouteurs sans fil, une enceinte Bluetooth, un appareil photo instantané ou un ruban LED pour sa chambre font presque toujours plaisir."
+      },
+      {
+        "q": "Quel cadeau pour un ado qui n'aime que les jeux vidéo ?",
+        "r": "Un casque gaming, une manette ou un clavier mécanique : vérifiez simplement sur quelle plateforme il joue."
+      },
+      {
+        "q": "Quel cadeau pour un ado à petit prix ?",
+        "r": "Un sac banane, un ruban LED, un jeu d'ambiance ou une palette de maquillage restent sous les 30 € selon les offres."
+      }
+    ],
+    "liens": [
+      [
+        "Toutes nos idées pour ado",
+        "ado"
+      ],
+      [
+        "Cadeaux gamer",
+        "gamer"
+      ],
+      [
+        "High-tech",
+        "tech"
+      ],
+      [
+        "Cadeaux à moins de 30 €",
+        "budget-30"
+      ]
+    ]
+  },
+  "cadeau-depart-collegue": {
+    "titre": "Cadeau de départ pour un collègue : 13 idées pour bien lui dire au revoir",
+    "titreGoogle": "Cadeau départ collègue : 13 idées qui font plaisir",
+    "description": "Nouveau poste, mutation ou retraite ? 13 idées de cadeau de départ pour un collègue, du petit cadeau à la cagnotte, bien notées et faciles à offrir.",
+    "date": "2026-12-15",
+    "intro": [
+      "Un collègue s'en va et il faut trouver le cadeau de départ, souvent à plusieurs et avec un budget de cagnotte. L'idéal : un cadeau qui lui ressemble et qu'il utilisera vraiment.",
+      "Voici 13 idées classées selon la situation : petit cadeau, nouveau poste, retraite ou voyage, et grosse cagnotte. Chaque idée renvoie vers un modèle précis, parmi les mieux notés."
+    ],
+    "sections": [
+      {
+        "titre": "Petit cadeau, moins de 30 €",
+        "texte": "Une attention sympa, même avec un petit budget.",
+        "produits": [
+          "Carnet de notes élégant",
+          "Mug isotherme",
+          "Coffret de thés ou de cafés",
+          "Plante grasse en pot",
+          "Bougie parfumée artisanale"
+        ]
+      },
+      {
+        "titre": "Pour son nouveau poste",
+        "texte": "Des cadeaux utiles pour bien démarrer ailleurs.",
+        "produits": [
+          "Support pour ordinateur portable",
+          "Gourde isotherme",
+          "Traceur d'objets Bluetooth"
+        ]
+      },
+      {
+        "titre": "Pour la retraite ou les voyages",
+        "texte": "Pour profiter de son temps libre.",
+        "produits": [
+          "Jumelles compactes",
+          "Kit de graines de fleurs",
+          "Pèse-bagage numérique"
+        ]
+      },
+      {
+        "titre": "Grosse cagnotte",
+        "texte": "Quand toute l'équipe participe.",
+        "produits": [
+          "Liseuse numérique",
+          "Casque à réduction de bruit"
+        ]
+      }
+    ],
+    "conseils": {
+      "titre": "Nos conseils pour un cadeau de départ réussi",
+      "liste": [
+        "Lancez la cagnotte tôt pour laisser à chacun le temps de participer.",
+        "Pensez à ses passions en dehors du travail : c'est souvent là que se cache le bon cadeau.",
+        "Accompagnez le cadeau d'une carte signée par toute l'équipe.",
+        "Pour une retraite, privilégiez un cadeau tourné vers les loisirs plutôt que vers le travail.",
+        "Vérifiez la date de livraison pour recevoir le cadeau avant son dernier jour."
+      ]
+    },
+    "faq": [
+      {
+        "q": "Combien mettre pour un cadeau de départ ?",
+        "r": "Souvent entre 5 et 10 € par personne pour une cagnotte. Avec une équipe de 10 personnes, on peut viser un cadeau de 50 à 100 €."
+      },
+      {
+        "q": "Quel cadeau de départ pour un collègue qu'on connaît peu ?",
+        "r": "Un cadeau neutre et utile : coffret de thé, mug isotherme, carnet élégant ou plante. Ils plaisent presque à tout le monde."
+      },
+      {
+        "q": "Quel cadeau pour un départ à la retraite ?",
+        "r": "Un cadeau tourné vers les loisirs : liseuse, jumelles pour les balades, ou de quoi jardiner."
+      }
+    ],
+    "liens": [
+      [
+        "Secret Santa et collègues",
+        "secret-santa"
+      ],
+      [
+        "Télétravail",
+        "teletravail"
+      ],
+      [
+        "Cadeaux à moins de 30 €",
+        "budget-30"
+      ],
+      [
+        "Voyage",
+        "voyage"
+      ]
+    ]
+  },
+  "cadeau-naissance": {
+    "titre": "Cadeau de naissance : 9 idées pour bébé et ses parents",
+    "titreGoogle": "Cadeau de naissance : 9 idées pour bébé et les parents",
+    "description": "Une naissance à fêter ? 9 idées cadeaux bien notées : éveil de bébé, souvenirs à garder et cadeaux pratiques pour les jeunes parents.",
+    "date": "2026-12-15",
+    "intro": [
+      "Une naissance, c'est une grande joie, et le cadeau doit faire plaisir à bébé comme à ses parents. Le mieux est de choisir quelque chose d'utile, de doux ou de souvenir.",
+      "Voici 9 idées classées en trois familles : l'éveil de bébé, les souvenirs à garder et les cadeaux pratiques pour les parents. Chaque idée renvoie vers un modèle précis, parmi les mieux notés."
+    ],
+    "sections": [
+      {
+        "titre": "Pour l'éveil de bébé",
+        "texte": "Des jouets doux et sûrs pour les premiers mois.",
+        "produits": [
+          "Coffret naissance girafe de dentition",
+          "Doudou lapin tout doux",
+          "Tapis d'éveil musical",
+          "Veilleuse musicale projecteur"
+        ]
+      },
+      {
+        "titre": "Des souvenirs à garder",
+        "texte": "Pour se souvenir de ces premiers moments qui passent si vite.",
+        "produits": [
+          "Kit empreintes de bébé avec cadre",
+          "Album de naissance à remplir"
+        ]
+      },
+      {
+        "titre": "Pratiques pour les parents",
+        "texte": "Les cadeaux que les jeunes parents utilisent tous les jours.",
+        "produits": [
+          "Lot de langes en mousseline",
+          "Cape de bain bébé avec gant",
+          "Babyphone vidéo"
+        ]
+      }
+    ],
+    "conseils": {
+      "titre": "Nos conseils pour un cadeau de naissance",
+      "liste": [
+        "Demandez aux parents s'ils ont une liste de naissance, pour éviter les doublons.",
+        "Pour les vêtements, offrez une taille au-dessus : bébé grandit très vite.",
+        "Vérifiez que les jouets sont adaptés dès la naissance (indication 0 mois+).",
+        "Un cadeau souvenir, comme un kit d'empreintes, est souvent celui qu'on garde le plus longtemps.",
+        "Pour un gros cadeau comme un babyphone, proposez une cagnotte à plusieurs."
+      ]
+    },
+    "faq": [
+      {
+        "q": "Quel cadeau de naissance offrir à petit prix ?",
+        "r": "Un album de naissance, une cape de bain ou un lot de langes : des cadeaux utiles entre 15 et 35 €."
+      },
+      {
+        "q": "Quel cadeau de naissance original ?",
+        "r": "Un kit d'empreintes avec cadre ou un album à remplir : des souvenirs que les parents garderont toute leur vie."
+      },
+      {
+        "q": "Faut-il offrir un cadeau pour bébé ou pour les parents ?",
+        "r": "Les deux se font ! Les cadeaux pratiques (langes, babyphone) sont très appréciés des parents, souvent plus que les jouets."
+      }
+    ],
+    "liens": [
+      [
+        "Cadeaux pour enfant",
+        "enfant"
+      ],
+      [
+        "Cadeaux personnalisés",
+        "personnalise"
+      ],
+      [
+        "Cadeaux à moins de 50 €",
+        "budget-50"
+      ]
+    ]
   }
 }
