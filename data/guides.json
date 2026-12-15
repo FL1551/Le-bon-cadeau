@@ -12,22 +12,41 @@
       {
         "titre": "Moins de 30 €",
         "texte": "Pour un collègue, un hôte de réveillon ou un petit cadeau en plus : des valeurs sûres qui font toujours plaisir.",
-        "produits": ["Coffret de chocolats fins", "Bougie parfumée artisanale", "Coffret de thés ou de cafés", "Jeu de société d'ambiance", "Mug isotherme"]
+        "produits": [
+          "Coffret de chocolats fins",
+          "Bougie parfumée artisanale",
+          "Coffret de thés ou de cafés",
+          "Jeu de société d'ambiance",
+          "Mug isotherme"
+        ]
       },
       {
         "titre": "De 30 à 60 €",
         "texte": "Le budget idéal pour un vrai cadeau utile, qui servira bien après les fêtes.",
-        "produits": ["Plaid tout doux", "Batterie externe 10 000 mAh", "Enceinte Bluetooth étanche", "Coffret de soins pour le corps", "Appareil à raclette"]
+        "produits": [
+          "Plaid tout doux",
+          "Batterie externe 10 000 mAh",
+          "Enceinte Bluetooth étanche",
+          "Coffret de soins pour le corps",
+          "Appareil à raclette"
+        ]
       },
       {
         "titre": "De 60 à 100 €",
         "texte": "Pour faire plaisir à un proche avec un cadeau qui sort de l'ordinaire.",
-        "produits": ["Jeu de construction pour adultes", "Pistolet de massage", "Appareil photo instantané"]
+        "produits": [
+          "Jeu de construction pour adultes",
+          "Pistolet de massage",
+          "Appareil photo instantané"
+        ]
       },
       {
         "titre": "Plus de 100 €",
         "texte": "Le grand cadeau de l'année, pour un conjoint, un parent ou un ado.",
-        "produits": ["Liseuse numérique", "Casque à réduction de bruit"]
+        "produits": [
+          "Liseuse numérique",
+          "Casque à réduction de bruit"
+        ]
       }
     ],
     "conseils": {
@@ -55,11 +74,119 @@
       }
     ],
     "liens": [
-      ["Toutes nos idées de dernière minute", "derniere-minute"],
-      ["Nos idées cadeaux de Noël", "noel"],
-      ["Cadeaux à moins de 30 €", "budget-30"],
-      ["Cadeaux pour homme", "homme"],
-      ["Cadeaux pour femme", "femme"]
+      [
+        "Toutes nos idées de dernière minute",
+        "derniere-minute"
+      ],
+      [
+        "Nos idées cadeaux de Noël",
+        "noel"
+      ],
+      [
+        "Cadeaux à moins de 30 €",
+        "budget-30"
+      ],
+      [
+        "Cadeaux pour homme",
+        "homme"
+      ],
+      [
+        "Cadeaux pour femme",
+        "femme"
+      ]
+    ]
+  },
+  "idees-cadeaux-saint-valentin": {
+    "titre": "Idées cadeaux Saint-Valentin : 15 cadeaux pour elle, pour lui et à deux",
+    "titreGoogle": "Idées cadeaux Saint-Valentin : 15 idées pour lui et elle",
+    "description": "Le 14 février approche ? 15 idées cadeaux de Saint-Valentin bien notées, pour elle, pour lui, à vivre à deux ou personnalisées, avec nos conseils.",
+    "date": "2026-12-15",
+    "intro": [
+      "Trouver le bon cadeau de Saint-Valentin n'est pas toujours simple : il doit faire plaisir, montrer qu'on a pensé à l'autre, sans forcément coûter une fortune.",
+      "Nous avons réuni 15 idées classées en quatre familles : pour elle, pour lui, à partager à deux et personnalisées. Chaque idée renvoie vers un modèle précis, parmi les mieux notés et les plus vendus. Un clic sur le bouton vous mène directement à sa fiche Amazon."
+    ],
+    "sections": [
+      {
+        "titre": "Pour elle",
+        "texte": "Un bijou, un moment de douceur ou un souvenir à garder : des cadeaux qui touchent.",
+        "produits": [
+          "Collier avec prénom",
+          "Bracelet en acier inoxydable",
+          "Coffret de soins pour le corps",
+          "Appareil photo instantané"
+        ]
+      },
+      {
+        "titre": "Pour lui",
+        "texte": "Élégants et utiles, des cadeaux qu'il utilisera tous les jours.",
+        "produits": [
+          "Coffret eau de toilette homme",
+          "Portefeuille en cuir",
+          "Montre classique",
+          "Casque à réduction de bruit"
+        ]
+      },
+      {
+        "titre": "À vivre à deux",
+        "texte": "Le plus beau cadeau reste un moment passé ensemble.",
+        "produits": [
+          "Jeu de questions pour couple",
+          "Coffret d'huiles de massage",
+          "Lampe projecteur ciel étoilé",
+          "Coffret de chocolats fins"
+        ]
+      },
+      {
+        "titre": "Personnalisés",
+        "texte": "Des cadeaux uniques, qui racontent votre histoire.",
+        "produits": [
+          "Affiche du ciel étoilé d'une date",
+          "Carnet « Notre histoire » à remplir",
+          "Cadre photo numérique Wi-Fi"
+        ]
+      }
+    ],
+    "conseils": {
+      "titre": "Nos conseils pour réussir la Saint-Valentin",
+      "liste": [
+        "Commandez les cadeaux personnalisés tôt : leur fabrication ajoute souvent plusieurs jours avant l'expédition.",
+        "Pensez à ce que la personne aime vraiment, plutôt qu'au cadeau romantique « classique ».",
+        "Ajoutez un petit mot écrit à la main : il compte souvent plus que le prix du cadeau.",
+        "Un cadeau à partager, comme un jeu ou un coffret, prolonge le plaisir au-delà du 14 février.",
+        "Regardez la date de livraison affichée sur la fiche avant d'acheter."
+      ]
+    },
+    "faq": [
+      {
+        "q": "Quel cadeau offrir pour une première Saint-Valentin ?",
+        "r": "Restez simple et attentionné : une bougie parfumée, un coffret de chocolats ou un jeu pour couple. Ce sont des cadeaux qui font plaisir sans mettre de pression."
+      },
+      {
+        "q": "Quel budget prévoir pour un cadeau de Saint-Valentin ?",
+        "r": "Il n'y a pas de règle. Entre 20 et 50 €, on trouve déjà de très jolis cadeaux, surtout s'ils sont personnalisés ou bien choisis."
+      },
+      {
+        "q": "Quand commander un cadeau personnalisé ?",
+        "r": "Idéalement deux à trois semaines avant le 14 février, pour laisser le temps à la fabrication et à la livraison."
+      }
+    ],
+    "liens": [
+      [
+        "Toutes nos idées Saint-Valentin",
+        "saint-valentin"
+      ],
+      [
+        "Cadeaux personnalisés",
+        "personnalise"
+      ],
+      [
+        "Cadeaux pour homme",
+        "homme"
+      ],
+      [
+        "Cadeaux pour femme",
+        "femme"
+      ]
     ]
   }
 }
