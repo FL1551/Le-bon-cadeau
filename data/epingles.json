@@ -1,0 +1,47 @@
+[
+  {
+    "id": "secret-santa-petit-prix",
+    "date": "2026-12-15",
+    "tableau": "noel",
+    "page": "/idees-cadeaux/secret-santa/",
+    "titre": "Idées cadeaux Secret Santa à petit prix",
+    "description": "27 idées cadeaux pour un Secret Santa ou un collègue : bougie, coffret de thé, mug isotherme, jeu de cartes, puzzle… Des petits prix bien notés qui font toujours plaisir.",
+    "visuel": { "theme": "noel", "kick": "SECRET SANTA", "titre": "Secret Santa<br>à petit prix", "sousTitre": "27 idées pour collègues et amis", "items": [["lampe", "Bougie parfumée"], ["tasse", "Coffret de thé"], ["de", "Jeu de cartes"], ["gourde", "Gourde isotherme"]], "cta": "Voir les idées" }
+  },
+  {
+    "id": "saint-valentin-pour-lui",
+    "date": "2026-12-15",
+    "tableau": "saint-valentin",
+    "page": "/idees-cadeaux/saint-valentin/",
+    "titre": "Cadeau Saint-Valentin : idées pour lui et pour elle",
+    "description": "Trouvez le cadeau de Saint-Valentin qui fera vraiment plaisir : appareil photo instantané, cadre photo connecté, plaid, casque sans fil… Idées romantiques pour tous les budgets.",
+    "visuel": { "theme": "valentin", "kick": "14 FÉVRIER", "titre": "Cadeaux de<br>Saint-Valentin", "sousTitre": "Romantique, utile ou original", "items": [["photo", "Cadre photo connecté"], ["plaid", "Plaid tout doux"], ["casque", "Casque sans fil"], ["montre", "Montre connectée"]], "cta": "Voir les idées" }
+  },
+  {
+    "id": "cadeaux-high-tech",
+    "date": "2026-12-15",
+    "tableau": "homme",
+    "page": "/idees-cadeaux/tech/",
+    "titre": "Idées cadeaux high-tech pour homme",
+    "description": "39 idées cadeaux high-tech bien notées : enceinte Bluetooth, batterie externe, bracelet connecté, manette sans fil, chargeur 3 en 1… Pour les fans de gadgets, à tous les prix.",
+    "visuel": { "theme": "homme", "kick": "HIGH-TECH", "titre": "Cadeaux high-tech<br>qui font plaisir", "sousTitre": "39 gadgets bien notés", "items": [["son", "Enceinte Bluetooth"], ["jeu", "Manette sans fil"], ["montre", "Bracelet connecté"], ["batt", "Chargeur 3 en 1"]], "cta": "Voir les idées" }
+  },
+  {
+    "id": "cadeaux-beaute-bien-etre",
+    "date": "2026-12-15",
+    "tableau": "femme",
+    "page": "/idees-cadeaux/beaute/",
+    "titre": "Idées cadeaux beauté et bien-être",
+    "description": "Offrez un vrai moment de détente : coffret de soins, diffuseur d'huiles essentielles, masque de nuit en soie, peignoir tout doux… 17 idées cadeaux bien-être pour elle.",
+    "visuel": { "theme": "femme", "kick": "BIEN-ÊTRE", "titre": "Cadeaux beauté<br>et bien-être", "sousTitre": "17 idées pour se faire chouchouter", "items": [["flacon", "Coffret de soins"], ["flacon", "Diffuseur d'ambiance"], ["plaid", "Masque en soie"], ["plaid", "Peignoir tout doux"]], "cta": "Voir les idées" }
+  },
+  {
+    "id": "cadeaux-moins-de-20-euros",
+    "date": "2026-12-15",
+    "tableau": "petits-prix",
+    "page": "/idees-cadeaux/budget-20/",
+    "titre": "Idées cadeaux à moins de 20 €",
+    "description": "Plus de 60 idées cadeaux à moins de 20 € : bougie, coffret de thé, puzzle, jeu d'ambiance, kit de peinture… Parfait pour un petit cadeau, un Secret Santa ou un anniversaire.",
+    "visuel": { "theme": "prix", "kick": "MOINS DE 20 €", "titre": "Petits cadeaux<br>à moins de 20 €", "sousTitre": "Plus de 60 idées malines", "items": [["de", "Puzzle 1 000 pièces"], ["lampe", "Bougie parfumée"], ["crayon", "Peinture par numéros"], ["tasse", "Coffret de chocolats"]], "cta": "Voir les idées" }
+  }
+]

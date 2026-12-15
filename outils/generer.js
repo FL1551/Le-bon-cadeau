@@ -144,7 +144,7 @@ function construireGuides() {
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
 for (const f of ["script.js", "_headers"]) fs.copyFileSync(path.join(R, f), path.join(OUT, f));
-for (const d of ["data", "polices"]) fs.cpSync(path.join(R, d), path.join(OUT, d), { recursive: true });
+for (const d of ["data", "polices", "epingles"]) if (fs.existsSync(path.join(R, d))) fs.cpSync(path.join(R, d), path.join(OUT, d), { recursive: true });
 
 const urls = [];
 for (const k of [...Object.keys(pages), ...Object.keys(LEGAL)]) {
@@ -162,6 +162,22 @@ if (Object.keys(guides).length) {
     fs.writeFileSync(path.join(dir, "index.html"), contenu);
     urls.push({ loc: SITE + PATH(k), prio: k === "guides" ? "0.7" : "0.8" });
   }
+}
+
+// Flux RSS pour la publication automatique sur Pinterest : un flux par tableau, /flux/<tableau>.xml
+const epingles = fs.existsSync(path.join(R, "data/epingles.json")) ? JSON.parse(lire("data/epingles.json")) : [];
+const TABLEAUX = { "noel": "Idées cadeaux Noël", "saint-valentin": "Idées cadeaux Saint-Valentin", "homme": "Cadeaux pour homme", "femme": "Cadeaux pour femme", "petits-prix": "Cadeaux à moins de 30 €" };
+const xesc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&apos;" }[c]));
+fs.mkdirSync(path.join(OUT, "flux"), { recursive: true });
+for (const [t, nomT] of Object.entries(TABLEAUX)) {
+  const items = epingles.filter(e => e.tableau === t).sort((a, b) => (a.date < b.date ? 1 : -1)).slice(0, 50);
+  const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">\n<channel>\n<title>' + xesc("Le Bon Cadeau – " + nomT) + "</title>\n<link>" + SITE + "/</link>\n<description>" + xesc("Idées cadeaux de Le Bon Cadeau : " + nomT) + "</description>\n<language>fr-fr</language>\n" +
+    items.map(e => {
+      const img = SITE + "/epingles/" + e.id + ".jpg";
+      const taille = fs.statSync(path.join(R, "epingles", e.id + ".jpg")).size;
+      return "<item>\n<title>" + xesc(e.titre) + "</title>\n<link>" + SITE + e.page + "?epingle=" + e.id + "</link>\n<description>" + xesc(e.description) + "</description>\n<guid isPermaLink=\"false\">" + e.id + "</guid>\n<pubDate>" + new Date(e.date + "T08:00:00Z").toUTCString() + "</pubDate>\n<enclosure url=\"" + img + "\" length=\"" + taille + "\" type=\"image/jpeg\"/>\n<media:content url=\"" + img + "\" medium=\"image\" type=\"image/jpeg\"/>\n</item>";
+    }).join("\n") + "\n</channel>\n</rss>\n";
+  fs.writeFileSync(path.join(OUT, "flux", t + ".xml"), xml);
 }
 
 // Page 404

@@ -80,6 +80,25 @@ for (const [cle, g] of Object.entries(guides)) {
   if (/\b\d+([.,]\d+)?\s*(étoiles|\/5)\b|avis client/i.test(JSON.stringify(g))) erreurs.push(`${id} : pas de note ni d'avis inventé dans le texte`);
 }
 
+// Épingles Pinterest (publication automatique par flux RSS)
+let epingles = [];
+try { if (fs.existsSync(path.join(racine, "data/epingles.json"))) epingles = JSON.parse(lire("data/epingles.json")); }
+catch (e) { erreurs.push("data/epingles.json n'est pas un JSON valide : " + e.message); }
+const TABLEAUX = ["noel", "saint-valentin", "homme", "femme", "petits-prix"];
+const idsE = new Set();
+for (const e of epingles) {
+  const id = `Épingle « ${e.id} »`;
+  if (!/^[a-z0-9-]+$/.test(e.id || "")) erreurs.push(`${id} : « id » en minuscules, chiffres et tirets`);
+  if (idsE.has(e.id)) erreurs.push(`${id} : id en double`); idsE.add(e.id);
+  for (const c of ["date", "tableau", "page", "titre", "description"]) if (typeof e[c] !== "string" || !e[c].trim()) erreurs.push(`${id} : champ « ${c} » manquant`);
+  if (!TABLEAUX.includes(e.tableau)) erreurs.push(`${id} : tableau inconnu (${TABLEAUX.join(", ")})`);
+  const m = /^\/idees-cadeaux\/([a-z0-9-]+)\/$/.exec(e.page || ""), g = /^\/guides\/([a-z0-9-]+)\/$/.exec(e.page || "");
+  if (!(m && pages && pages[m[1]]) && !(g && guides[g[1]]) && e.page !== "/") erreurs.push(`${id} : la page « ${e.page} » n'existe pas`);
+  if ((e.titre || "").length > 100) erreurs.push(`${id} : titre trop long (100 caractères max)`);
+  if ((e.description || "").length > 500) erreurs.push(`${id} : description trop longue (500 caractères max)`);
+  if (!fs.existsSync(path.join(racine, "epingles", e.id + ".jpg"))) erreurs.push(`${id} : image epingles/${e.id}.jpg manquante (lancer python3 outils/epingles-images.py)`);
+}
+
 const html = lire("index.html");
 if (!html.includes('<script src="/script.js"></script>')) erreurs.push("index.html ne charge plus script.js");
 if (!/Programme Partenaires d'Amazon/.test(html)) erreurs.push("La mention Partenaires Amazon a disparu du pied de page");
@@ -89,4 +108,4 @@ if (erreurs.length) {
   console.error("\n" + erreurs.length + " erreur(s), ne pas publier :\n- " + erreurs.join("\n- "));
   process.exit(1);
 }
-console.log(`OK : ${produits.length} produits, ${Object.keys(pages).length} pages, ${Object.keys(guides).length} guide(s). Le site peut être publié.`);
+console.log(`OK : ${produits.length} produits, ${Object.keys(pages).length} pages, ${Object.keys(guides).length} guide(s), ${epingles.length} épingle(s). Le site peut être publié.`);
