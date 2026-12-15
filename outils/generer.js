@@ -24,8 +24,8 @@ const bloc = (debut, ouvre, ferme) => {
 const I = eval("(" + bloc("const I=", "{", "}") + ")");
 const LEGAL = eval("(" + bloc("const LEGAL=", "{", "}") + ")");
 const TAG = (script.match(/amazonTag:'([^']*)'/) || [])[1] || "";
-const LEGP = { apropos: "/a-propos/", mentions: "/mentions-legales/", transparence: "/transparence/", methode: "/notre-methode/" };
-const LEGT = { apropos: ["À propos", "Qui est derrière Le Bon Cadeau, ce que fait le site et comment les idées cadeaux sont choisies."], mentions: ["Mentions légales", "Éditeur, hébergeur, responsabilité et données personnelles du site Le Bon Cadeau."], transparence: ["Transparence et affiliation", "Comment Le Bon Cadeau est financé : liens affiliés, commissions et indépendance des sélections."], methode: ["Notre méthode", "Comment Le Bon Cadeau choisit ses idées cadeaux et met à jour ses sélections."] };
+const LEGP = { mentions: "/mentions-legales/", transparence: "/transparence/", methode: "/notre-methode/" };
+const LEGT = { mentions: ["Mentions légales", "Éditeur, hébergeur, responsabilité et données personnelles du site Le Bon Cadeau."], transparence: ["Transparence et affiliation", "Comment Le Bon Cadeau est financé : liens affiliés, commissions et indépendance des sélections."], methode: ["Notre méthode", "Comment Le Bon Cadeau choisit ses idées cadeaux et met à jour ses sélections."] };
 const PATH = k => (k === "accueil" ? "/" : k === "guides" ? "/guides/" : k.startsWith("guide:") ? "/guides/" + k.slice(6) + "/" : LEGP[k] || "/idees-cadeaux/" + k + "/");
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
