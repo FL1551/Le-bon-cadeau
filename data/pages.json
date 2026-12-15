@@ -1,9 +1,9 @@
 {
  "accueil": {
   "titre": "Des idées cadeaux qui font vraiment plaisir",
-  "intro": "Des sélections par budget, par personne et par occasion. Chaque idée explique pour qui elle est faite, avec un lien direct vers un produit bien noté.",
-  "filtre": "noel",
-  "sousTitre": "La sélection de Noël",
+  "intro": "Choisissez pour qui, votre budget et un univers : on vous montre les idées qui correspondent, chacune avec un lien direct vers un produit bien noté.",
+  "filtre": "tous",
+  "sousTitre": "Trouver mon cadeau",
   "conseils": [
    "Commencez par fixer votre budget, puis pensez aux passions de la personne plutôt qu'à ce qui est à la mode.",
    "Un cadeau utile au quotidien est souvent celui dont on se souvient le plus longtemps.",

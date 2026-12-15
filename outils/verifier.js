@@ -49,7 +49,7 @@ if (pages && typeof pages === "object") {
     if (!/^[a-z0-9-]+$/.test(cle)) erreurs.push(`Page « ${cle} » : l'adresse ne doit contenir que des minuscules, chiffres et tirets`);
     for (const champ of ["titre", "intro", "filtre", "sousTitre"])
       if (typeof p[champ] !== "string" || !p[champ].trim()) erreurs.push(`Page « ${cle} » : champ « ${champ} » manquant`);
-    const n = Array.isArray(produits) ? produits.filter(x => (x.tags || []).includes(p.filtre)).length : 0;
+    const n = Array.isArray(produits) ? produits.filter(x => p.filtre === "tous" || (x.tags || []).includes(p.filtre)).length : 0;
     if (n < 3) erreurs.push(`Page « ${cle} » : seulement ${n} produit(s) avec le tag « ${p.filtre} » (minimum 3)`);
   }
 }

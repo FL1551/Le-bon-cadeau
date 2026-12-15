@@ -62,14 +62,14 @@ function construire(k) {
   ];
   let liste = [];
   if (!legal) {
-    liste = tri.filter(x => x.tags.includes(p.filtre));
+    liste = tri.filter(x => p.filtre === "tous" || x.tags.includes(p.filtre));
     const ld = k === "accueil"
       ? { "@context": "https://schema.org", "@type": "WebSite", name: "Le Bon Cadeau", url: SITE + "/", inLanguage: "fr-FR" }
       : { "@context": "https://schema.org", "@type": "ItemList", name: titre, url, numberOfItems: liste.length, itemListElement: liste.map((x, i) => ({ "@type": "ListItem", position: i + 1, name: x.nom })) };
     meta.push('<script type="application/ld+json">' + JSON.stringify(ld).replace(/</g, "\\u003c") + "</script>");
   }
   h = remplace(h, /<title>[^<]*<\/title>/, "<title>" + esc(titreDoc) + "</title>\n" + meta.join("\n"));
-  h = remplace(h, /<div class="glist" id="gtiles"><\/div>/, '<div class="glist" id="gtiles">' + Object.entries(guides).map(([g, v]) => '<a class="gcard" href="' + PATH("guide:" + g) + '"><strong>' + esc(v.titre) + "</strong><span>" + esc(v.description) + "</span><em>Lire le guide →</em></a>").join("") + "</div>");
+  h = remplace(h, /<div class="glist" id="gtiles"><\/div>/, '<div class="glist" id="gtiles">' + Object.entries(guides).sort((a, b) => (a[1].date < b[1].date ? 1 : a[1].date > b[1].date ? -1 : 0)).slice(0, 3).map(([g, v]) => '<a class="gcard" href="' + PATH("guide:" + g) + '"><strong>' + esc(v.titre) + "</strong><span>" + esc(v.description) + "</span><em>Lire le guide →</em></a>").join("") + "</div>");
   h = remplace(h, /<body>/, '<body data-page="' + k + '"' + (k === "accueil" ? "" : ' class="inner"') + ">");
   h = remplace(h, /<h1 id="ptitle">[^<]*<\/h1>/, '<h1 id="ptitle">' + esc(legal ? titre : p.titre) + "</h1>");
   h = remplace(h, /<p id="pintro">[^<]*<\/p>/, '<p id="pintro">' + esc(legal ? "Qui nous sommes et comment le site fonctionne." : p.intro) + "</p>");

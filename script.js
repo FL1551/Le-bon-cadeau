@@ -55,23 +55,58 @@ const L=(u,t,c)=>'<a class="btn'+(c?' '+c:'')+'" href="'+esc(u)+'" target="_blan
 const card=x=>'<article class="card"><div class="ic"><svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true">'+(I[x.ic]||I.maison)+'</svg></div>'+(x.b?'<span class="badge">'+esc(x.b)+'</span>':'')+'<h3>'+esc(x.n)+'</h3>'+(x.m?'<div class="pick">Notre choix : '+esc(x.m)+'</div>':'')+'<div class="price">'+esc(x.p)+'</div><p>'+esc(x.w)+'</p><div class="shops">'+(x.li?L(lienP(x),'Voir sur '+esc(x.bo)):x.a?L(amzP(x.a),'Voir le produit sur Amazon'):L(amz(x.q),'Voir les modèles sur Amazon'))+(AFF.fnac.actif?L(fnac(x.q),'Fnac','o'):'')+(AFF.darty.actif&&/\b(tech|maison)\b/.test(x.t)?L(darty(x.q),'Darty','o'):'')+'</div></article>';
 
 const $=id=>document.getElementById(id);
-$('btiles').innerHTML=[['budget-20','20 €'],['budget-30','30 €'],['budget-50','50 €'],['budget-100','100 €'],['budget-200','200 €']].map(([h,v])=>'<a class="tile" href="'+PATH(h)+'">Moins de<span>'+v+'</span></a>').join('');
-$('utiles').innerHTML=[['tech','High-tech'],['maison','Maison et cuisine'],['beaute','Beauté et bien-être'],['sport','Sport et plein air'],['jeux','Jeux et loisirs'],['gourmand','Gourmand'],['voyage','Voyage'],['nature','Nature et jardin'],['animaux','Animaux'],['ecolo','Écolo'],['personnalise','Personnalisé'],['original','Original'],['sport-maison','Sport à la maison'],['livres','Livres'],['hygiene','Hygiène et soin'],['mode','Mode']].map(([h,v])=>'<a class="tile" href="'+PATH(h)+'">'+v+'</a>').join('');
-$('ptiles').innerHTML=[['homme','Homme'],['femme','Femme'],['ado','Ado'],['gamer','Gamer'],['enfant','Enfant'],['grands-parents','Grands-parents'],['teletravail','Télétravail'],['secret-santa','Secret Santa'],['saint-valentin','Saint-Valentin'],['derniere-minute','Dernière minute']].map(([h,v])=>'<a class="tile" href="'+PATH(h)+'">'+v+'</a>').join('');
-
-let CUR=PG.accueil,B='';
+let CUR=PG.accueil,B='',SP=new Set(),SU=new Set(),SHOW=12,UMORE=false;
+const POUR=[['homme','Homme'],['femme','Femme'],['ado','Ado'],['enfant','Enfant'],['grandsparents','Grands-parents']];
+const UNIV=[['tech','High-tech'],['maison','Maison'],['beaute','Beauté'],['sport','Sport'],['jeux','Jeux'],['gourmand','Gourmand'],['mode','Mode'],['livres','Livres'],['voyage','Voyage'],['perso','Personnalisé'],['original','Original'],['nature','Nature'],['ecolo','Écolo'],['animaux','Animaux']];
 const BUD=[['','Tous les prix'],['b20','− 20 €'],['b30','− 30 €'],['b50','− 50 €'],['b100','− 100 €'],['b200','− 200 €']];
 const norm=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
-function draw(){
- const q=norm($('q').value.trim());
- const r=P.filter(x=>{const t=x.t.split(' ');return t.includes(CUR.f)&&(!B||t.includes(B))&&(!q||norm(x.n+' '+x.w).includes(q))});
- $('grid').innerHTML=r.length?r.map(card).join(''):'<p class="empty">Aucune idée ne correspond. Essayez un autre mot ou un autre budget.</p>';
- $('tips').innerHTML=CUR.c&&CUR.c.length?'<h3>Nos conseils pour bien choisir</h3><ul>'+CUR.c.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul>':'';$('tips').hidden=!(CUR.c&&CUR.c.length);
- $('count').textContent=r.length+(r.length>1?' idées':' idée');
- $('chips').innerHTML=BUD.map(([k,v])=>'<button type="button" data-b="'+k+'" aria-pressed="'+(k===B)+'">'+v+'</button>').join('');
+const chip=(g,k,v,on)=>'<button type="button" data-g="'+g+'" data-v="'+k+'" aria-pressed="'+on+'">'+v+'</button>';
+const qs=document.querySelector.bind(document);
+function filtres(){
+ const f=CUR.f||'tous';
+ qs('#fg-pour').hidden=POUR.some(([k])=>k===f);
+ qs('#fg-budget').hidden=BUD.some(([k])=>k&&k===f);
+ const uHide=UNIV.some(([k])=>k===f);
+ qs('#affiner').hidden=uHide;
+ if(f==='tous')qs('#affiner').open=true;
+ qs('[data-g=pour]').innerHTML=POUR.map(([k,v])=>chip('pour',k,v,SP.has(k))).join('');
+ qs('[data-g=budget]').innerHTML=BUD.map(([k,v])=>chip('budget',k,v,k===B)).join('');
+ const uv=UMORE?UNIV:UNIV.slice(0,8).concat(UNIV.slice(8).filter(([k])=>SU.has(k)));
+ qs('[data-g=univers]').innerHTML=uv.map(([k,v])=>chip('univers',k,v,SU.has(k))).join('')+(UMORE?'':'<button type="button" class="plus" data-g="plus">+ autres</button>');
 }
-$('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;B=b.dataset.b;draw();});
-$('q').addEventListener('input',draw);
+function etat(){
+ const p=new URLSearchParams();
+ if(SP.size)p.set('pour',[...SP].join(','));if(B)p.set('budget',B);if(SU.size)p.set('univers',[...SU].join(','));
+ const q=$('q').value.trim();if(q)p.set('q',q);
+ const u=location.pathname+(p.toString()?'?'+p.toString():'')+location.hash;
+ try{history.replaceState(null,'',u)}catch(e){}
+}
+function lireEtat(){
+ const p=new URLSearchParams(location.search);
+ SP=new Set((p.get('pour')||'').split(',').filter(k=>POUR.some(x=>x[0]===k)));
+ SU=new Set((p.get('univers')||'').split(',').filter(k=>UNIV.some(x=>x[0]===k)));
+ B=BUD.some(x=>x[0]===p.get('budget'))?p.get('budget'):'';
+ $('q').value=p.get('q')||'';
+ if(SU.size)qs('#affiner').open=true;
+}
+function draw(keep){
+ if(!keep)SHOW=12;
+ const q=norm($('q').value.trim()),f=CUR.f||'tous';
+ const r=P.filter(x=>{const t=x.t.split(' ');return (f==='tous'||t.includes(f))&&(!B||t.includes(B))&&(!SP.size||t.some(k=>SP.has(k)))&&(!SU.size||t.some(k=>SU.has(k)))&&(!q||norm(x.n+' '+x.w+' '+x.m).includes(q))});
+ $('grid').innerHTML=r.length?r.slice(0,SHOW).map(card).join(''):'<p class="empty">Aucune idée ne correspond à tous ces critères. Retirez un filtre pour voir plus d\'idées.</p>';
+ $('count').textContent=r.length+(r.length>1?' idées':' idée');
+ const reste=r.length-SHOW;$('more').hidden=reste<=0;$('more').textContent='Voir plus d\'idées ('+Math.max(reste,0)+')';
+ $('reset').hidden=!(SP.size||SU.size||B||q);
+ $('tips').innerHTML=CUR.c&&CUR.c.length?'<h3>Nos conseils pour bien choisir</h3><ul>'+CUR.c.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul>':'';$('tips').hidden=!(CUR.c&&CUR.c.length);
+ filtres();etat();
+}
+qs('.finder').addEventListener('click',e=>{const b=e.target.closest('button[data-g]');if(!b)return;const g=b.dataset.g,v=b.dataset.v;
+ if(g==='plus'){UMORE=true;filtres();return;}
+ if(g==='budget')B=v;else{const S=g==='pour'?SP:SU;S.has(v)?S.delete(v):S.add(v);}
+ draw();});
+$('q').addEventListener('input',()=>draw());
+$('more').addEventListener('click',()=>{SHOW+=12;draw(true);});
+$('reset').addEventListener('click',()=>{SP.clear();SU.clear();B='';$('q').value='';draw();});
 function route(){
  const k=document.body.dataset.page||'accueil';
  if(k==='guide'||k==='guides')return;
@@ -81,7 +116,7 @@ function route(){
  else{
   const g=PG[k]||PG.accueil;
   $('legal').hidden=true;$('list').hidden=false;$('home').hidden=k!=='accueil';
-  CUR=g;B='';$('q').value='';draw();
+  CUR=g;lireEtat();draw();
  }
 }
 
