@@ -146,7 +146,7 @@ function construireGuides() {
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
 for (const f of ["script.js", "_headers"]) fs.copyFileSync(path.join(R, f), path.join(OUT, f));
-for (const d of ["data", "polices", "epingles"]) if (fs.existsSync(path.join(R, d))) fs.cpSync(path.join(R, d), path.join(OUT, d), { recursive: true });
+for (const d of ["data", "polices", "epingles", "tableau-de-bord"]) if (fs.existsSync(path.join(R, d))) fs.cpSync(path.join(R, d), path.join(OUT, d), { recursive: true });
 
 const urls = [];
 for (const k of [...Object.keys(pages), ...Object.keys(LEGAL)]) {
@@ -190,6 +190,6 @@ fs.writeFileSync(path.join(OUT, "404.html"), p404);
 
 const jour = new Date().toISOString().slice(0, 10);
 fs.writeFileSync(path.join(OUT, "sitemap.xml"), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls.map(u => "  <url><loc>" + u.loc + "</loc><lastmod>" + jour + "</lastmod><priority>" + u.prio + "</priority></url>").join("\n") + "\n</urlset>\n");
-fs.writeFileSync(path.join(OUT, "robots.txt"), "User-agent: *\nAllow: /\n\nSitemap: " + SITE + "/sitemap.xml\n");
+fs.writeFileSync(path.join(OUT, "robots.txt"), "User-agent: *\nAllow: /\nDisallow: /tableau-de-bord/\nDisallow: /api/\n\nSitemap: " + SITE + "/sitemap.xml\n");
 
 console.log("Pages générées : " + urls.length + " (+ 404, sitemap.xml, robots.txt) dans _site/");
