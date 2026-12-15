@@ -24,8 +24,8 @@ const bloc = (debut, ouvre, ferme) => {
 const I = eval("(" + bloc("const I=", "{", "}") + ")");
 const LEGAL = eval("(" + bloc("const LEGAL=", "{", "}") + ")");
 const TAG = (script.match(/amazonTag:'([^']*)'/) || [])[1] || "";
-const LEGP = { mentions: "/mentions-legales/", transparence: "/transparence/", methode: "/notre-methode/" };
-const LEGT = { mentions: ["Mentions légales", "Éditeur, hébergeur, responsabilité et données personnelles du site Le Bon Cadeau."], transparence: ["Transparence et affiliation", "Comment Le Bon Cadeau est financé : liens affiliés, commissions et indépendance des sélections."], methode: ["Notre méthode", "Comment Le Bon Cadeau choisit ses idées cadeaux et met à jour ses sélections."] };
+const LEGP = { apropos: "/a-propos/", mentions: "/mentions-legales/", transparence: "/transparence/", methode: "/notre-methode/" };
+const LEGT = { apropos: ["À propos", "Qui est derrière Le Bon Cadeau, ce que fait le site et comment les idées cadeaux sont choisies."], mentions: ["Mentions légales", "Éditeur, hébergeur, responsabilité et données personnelles du site Le Bon Cadeau."], transparence: ["Transparence et affiliation", "Comment Le Bon Cadeau est financé : liens affiliés, commissions et indépendance des sélections."], methode: ["Notre méthode", "Comment Le Bon Cadeau choisit ses idées cadeaux et met à jour ses sélections."] };
 const PATH = k => (k === "accueil" ? "/" : k === "guides" ? "/guides/" : k.startsWith("guide:") ? "/guides/" + k.slice(6) + "/" : LEGP[k] || "/idees-cadeaux/" + k + "/");
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -83,6 +83,8 @@ function construire(k) {
     h = remplace(h, /<h2 id="ltitle">[^<]*<\/h2>/, '<h2 id="ltitle">' + esc(p.sousTitre) + "</h2>");
     h = remplace(h, /<p class="count" id="count" aria-live="polite"><\/p>/, '<p class="count" id="count" aria-live="polite">' + liste.length + (liste.length > 1 ? " idées" : " idée") + "</p>");
     h = remplace(h, /<div class="grid" id="grid"><\/div>/, '<div class="grid" id="grid">' + liste.map(card).join("") + "</div>");
+    const gl = Object.entries(guides).filter(([, v]) => (v.liens || []).some(([, c]) => c === k)).sort((a, b) => (a[1].date < b[1].date ? 1 : -1));
+    if (gl.length && k !== "accueil") h = remplace(h, /<div class="glist" id="gliens" hidden><\/div>/, '<h2 class="gtitre">Nos guides sur ce thème</h2><div class="glist" id="gliens">' + gl.map(([g, v]) => '<a class="gcard" href="' + PATH("guide:" + g) + '"><strong>' + esc(v.titre) + "</strong><span>" + esc(v.description) + "</span><em>Lire le guide →</em></a>").join("") + "</div>");
     if (p.conseils && p.conseils.length)
       h = remplace(h, /<aside class="tips" id="tips" hidden><\/aside>/, '<aside class="tips" id="tips"><h3>Nos conseils pour bien choisir</h3><ul>' + p.conseils.map(t => "<li>" + esc(t) + "</li>").join("") + "</ul></aside>");
   }
