@@ -107,3 +107,7 @@ Pour ajouter une épingle : ajouter une entrée dans data/epingles.json (id uniq
 - L'accueil affiche l'outil « Trouver mon cadeau » (filtres Pour qui / Budget / Univers, combinables, dans script.js : listes POUR, BUD, UNIV), puis « Les occasions du moment » et les 3 derniers guides.
 - « Les occasions du moment » (index.html, bloc .otiles) : garder 6 tuiles maximum, tournées vers les fêtes des 8 prochaines semaines. Chaque lundi, retirer une fête passée (ex. Noël après le 25 décembre) et ajouter la suivante (page /idees-cadeaux/<clé>/ ou guide /guides/<clé>/).
 - Menu latéral : 4 groupes repliables (<details class="dsec">) : Occasions, Par budget, Pour qui ?, Univers. Une nouvelle rubrique va dans le bon groupe ; les guides restent dans le bloc séparé « Nos guides cadeaux ».
+
+## Mesure d'audience (Umami, sans cookie)
+
+index.html charge https://cloud.umami.is/script.js (website-id 3dc29333-e596-4555-b773-b707fd8bf994) et la politique de sécurité (_headers + balise meta) autorise cloud.umami.is et api-gateway.umami.dev. Ne jamais retirer ni modifier ces lignes. Événements envoyés par script.js : clic-amazon et clic-boutique (produit, page), filtre (groupe, valeur, page), recherche (texte, page), voir-plus (page).
