@@ -110,4 +110,4 @@ Pour ajouter une épingle : ajouter une entrée dans data/epingles.json (id uniq
 
 ## Mesure d'audience (Umami, sans cookie)
 
-index.html charge https://cloud.umami.is/script.js (website-id 3dc29333-e596-4555-b773-b707fd8bf994) et la politique de sécurité (_headers + balise meta) autorise cloud.umami.is et api-gateway.umami.dev. Ne jamais retirer ni modifier ces lignes. Événements envoyés par script.js : clic-amazon et clic-boutique (produit, page), filtre (groupe, valeur, page), recherche (texte, page), voir-plus (page).
+index.html charge https://cloud.umami.is/script.js (website-id 3dc29333-e596-4555-b773-b707fd8bf994) et la politique de sécurité (_headers + balise meta) autorise cloud.umami.is, gateway.umami.is et api-gateway.umami.dev. Ne jamais retirer ni modifier ces lignes. Événements envoyés par script.js : clic-amazon et clic-boutique (produit, page), filtre (groupe, valeur, page), recherche (texte, page), voir-plus (page).
